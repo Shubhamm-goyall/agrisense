@@ -1,0 +1,99 @@
+%==============================================================
+% AgriSense: Capstone Project Report (End Semester Evaluation)
+% Built on the TIET Capstone Report Format (Dec 2025) template and the
+% department Report Format Guidelines (A4, Times, 1.5 spacing,
+% margins 1in top/bottom/right and 1.5in left, captions 10pt).
+% Compile: pdflatex AgriSense_Capstone_Report.tex  (run three times)
+%==============================================================
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\usepackage[a4paper,left=1.5in,right=1in,top=1in,bottom=1in]{geometry}
+\usepackage{graphicx,xcolor,array,tabularx,multirow,colortbl,tikz,amsmath}
+\usepackage{newtxtext,newtxmath} % Times New Roman for text and maths (guidelines: Times throughout)
+\usepackage{longtable,makecell,setspace,enumitem,pdfpages,float,ragged2e}
+\usepackage[export]{adjustbox}
+\usepackage{needspace}
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}
+\usepackage[none]{hyphenat}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.multipart,fit,calc,backgrounds}
+\graphicspath{{figures/}}
+\setlength{\parindent}{0pt}
+\setlength{\JustifyingParindent}{0pt} % justified table cells (references) start flush, as in the template
+\setlength{\parskip}{6pt}
+\onehalfspacing
+% justified text without hyphenation: give TeX room to stretch instead of overflowing
+\tolerance=2500 \emergencystretch=3em \hbadness=10000
+\renewcommand{\arraystretch}{1.0}
+\definecolor{red}{RGB}{255,0,0}
+\newcommand{\R}[1]{\textcolor{red}{#1}}
+\newcommand{\B}[1]{\textbf{#1}}
+\setlist{nosep,leftmargin=1.6em,itemsep=2pt,topsep=4pt}
+
+% ---- Right-aligned bold heading + thick black rule (front-matter & chapter pages), as in the template
+\newlength{\ruleoff}\setlength{\ruleoff}{8pt}
+\newlength{\aftergap}\setlength{\aftergap}{24pt}
+\newcommand{\pghead}[1]{%
+  \vspace*{0pt}%
+  {\raggedleft\fontsize{16}{18}\selectfont\bfseries #1\par}%
+  \vspace{5pt}\noindent\hspace*{-\ruleoff}\rlap{\rule{\dimexpr\textwidth+\ruleoff+6pt\relax}{3pt}}\par\vspace{\aftergap}}
+% ---- Centered bold 14pt section heading, as on the template Introduction page
+\newcommand{\sech}[1]{\par\needspace{6\baselineskip}\vspace{10pt}{\centering\fontsize{14}{16}\selectfont\bfseries #1\par}\vspace{4pt}}
+\newcommand{\subh}[1]{\par\needspace{4\baselineskip}\vspace{6pt}{\fontsize{14}{16}\selectfont\bfseries #1\par}\vspace{2pt}}
+\newcommand{\subsubh}[1]{\par\needspace{3\baselineskip}\vspace{4pt}{\fontsize{14}{16}\selectfont\bfseries #1\par}\vspace{1pt}}
+
+% ---- Table of contents in the template's dot-leader style (generated automatically)
+\newcommand{\tocl}[3]{\noindent\hspace*{\dimexpr#1-6pt}#2\dotfill #3\par}
+\makeatletter
+\newcommand*\l@tF[2]{{\fontsize{11}{14}\selectfont\B{\tocl{0pt}{#1}{#2}}}}
+\newcommand*\l@tA[2]{\vspace{4pt}{\fontsize{11}{14}\selectfont\tocl{4pt}{\B{#1}}{\B{#2}}}}
+\newcommand*\l@tB[2]{{\fontsize{11}{14}\selectfont\tocl{18pt}{#1}{#2}}}
+\newcommand*\l@tC[2]{{\fontsize{11}{14}\selectfont\tocl{32pt}{#1}{#2}}}
+\newcommand*\l@tD[2]{{\fontsize{11}{14}\selectfont\tocl{46pt}{#1}{#2}}}
+% chapter / section helpers: heading + TOC entry
+\newcommand{\frontpage}[1]{\pghead{#1}\addcontentsline{toc}{tF}{#1}}
+\newcommand{\chapterpage}[2]{\clearpage\setlength{\ruleoff}{31pt}\setlength{\aftergap}{34pt}\pghead{#2}\addcontentsline{toc}{tA}{#1}}
+\newcommand{\tochead}{\vspace{10pt}{\fontsize{11}{14}\selectfont\B{\tocl{0pt}{CHAPTER}{Page No.}}}\vspace{14pt}}
+\newcommand{\sect}[1]{\sech{#1}\addcontentsline{toc}{tB}{#1}}
+\newcommand{\subsect}[1]{\subh{#1}\addcontentsline{toc}{tC}{#1}}
+\newcommand{\subsubsect}[1]{\subsubh{#1}\addcontentsline{toc}{tD}{#1}}
+% list of tables / figures as template-style tables, read from the .lot/.lof files of the previous run
+\newcommand{\readlist}[1]{\IfFileExists{\jobname.#1}{\@@input \jobname.#1 }{}}
+\newcommand{\openlist}[1]{\expandafter\newwrite\csname tf@#1\endcsname\immediate\openout\csname tf@#1\endcsname\jobname.#1\relax}
+\newcommand*\l@tabx[2]{#1 & #2\\ \hline}
+\newcommand*\l@figx[2]{#1 & #2\\ \hline}
+\makeatother
+% ---- captions: TABLE n above (10pt, centred), FIGURE n below (10pt, centred); numbered through the report
+\newcommand{\tcap}[2]{\refstepcounter{table}\label{#1}%
+  \addcontentsline{lot}{tabx}{Table \thetable & \raggedright #2}%
+  \begin{center}{\fontsize{10}{12}\selectfont TABLE \thetable: #2}\end{center}\vspace{-9pt}}
+\newcommand{\fcap}[2]{\refstepcounter{figure}\label{#1}%
+  \addcontentsline{lof}{figx}{Figure \thefigure & \raggedright #2}%
+  \par\vspace{2pt}{\centering\fontsize{10}{12}\selectfont FIGURE \thefigure: #2\par}}
+% a figure and its caption always stay on the same page
+\newcommand{\fig}[4][]{\par\noindent\begin{minipage}{\linewidth}\begin{center}\includegraphics[#1]{#2}\end{center}\vspace{-8pt}\fcap{#3}{#4}\end{minipage}\par\vspace{8pt}}
+% table body font 10pt, single spaced
+% a table and its caption always stay on the same page
+\newenvironment{tbl}{\par\noindent\begin{minipage}{\linewidth}\begin{singlespace}\fontsize{10}{12}\selectfont\renewcommand{\arraystretch}{1.25}}{\end{singlespace}\end{minipage}\par\vspace{6pt}}
+\renewcommand{\thealgorithm}{\arabic{algorithm}}
+\algrenewcommand\algorithmicrequire{\textbf{Input:}}
+\algrenewcommand\algorithmicensure{\textbf{Output:}}
+\makeatletter\renewcommand{\ALG@name}{ALGORITHM}\makeatother
+
+% long tables are numbered by hand where they carry a caption
+\makeatletter\def\LTcaptype{}\makeatother
+\pagestyle{plain}
+
+\begin{document}
+\pagenumbering{gobble}
+\input{chapters/00_front}
+\input{chapters/01_introduction}
+\input{chapters/02_requirements}
+\input{chapters/03_methodology}
+\input{chapters/04_design}
+\input{chapters/05_implementation}
+\input{chapters/06_conclusions}
+\input{chapters/07_metrics}
+\input{chapters/08_appendix}
+\end{document}

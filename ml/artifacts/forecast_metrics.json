@@ -1,0 +1,356 @@
+{
+ "data": {
+  "rows": 94385,
+  "districts": 627,
+  "crops": 20,
+  "years": "1997-2023"
+ },
+ "features": [
+  "dT_win",
+  "dT_early",
+  "dT_late",
+  "dP_win",
+  "dP_early",
+  "dS_win",
+  "hot35_win",
+  "hot35_late",
+  "hot40_win",
+  "frost_win",
+  "T_norm",
+  "P_norm",
+  "irrigation",
+  "crop_code"
+ ],
+ "time_forward": {
+  "train": "crop years <= 2015",
+  "test": "2016-2022",
+  "model": {
+   "rmse": 0.3483,
+   "skill_vs_normal_year": 0.0172,
+   "corr": 0.0815,
+   "n": 23467
+  },
+  "ridge": {
+   "rmse": 0.3489,
+   "skill_vs_normal_year": 0.0141,
+   "corr": 0.0274,
+   "n": 23467
+  },
+  "normal_year": {
+   "rmse": 0.3514,
+   "skill_vs_normal_year": 0.0,
+   "corr": null,
+   "n": 23467
+  },
+  "punjab": {
+   "rmse": 0.2421,
+   "skill_vs_normal_year": -0.0074,
+   "corr": 0.0739,
+   "n": 568
+  },
+  "per_crop": {
+   "wheat": {
+    "rmse": 0.2623,
+    "skill_vs_normal_year": -0.0207,
+    "corr": 0.0435,
+    "n": 2574
+   },
+   "rice": {
+    "rmse": 0.3063,
+    "skill_vs_normal_year": 0.0198,
+    "corr": 0.0806,
+    "n": 3174
+   },
+   "maize": {
+    "rmse": 0.3546,
+    "skill_vs_normal_year": 0.0437,
+    "corr": 0.1641,
+    "n": 2181
+   },
+   "cotton": {
+    "rmse": 0.4193,
+    "skill_vs_normal_year": -0.0752,
+    "corr": 0.1525,
+    "n": 952
+   },
+   "mustard": {
+    "rmse": 0.2888,
+    "skill_vs_normal_year": 0.0197,
+    "corr": 0.1312,
+    "n": 1850
+   },
+   "gram": {
+    "rmse": 0.3618,
+    "skill_vs_normal_year": 0.0867,
+    "corr": 0.2138,
+    "n": 1533
+   },
+   "bajra": {
+    "rmse": 0.3337,
+    "skill_vs_normal_year": -0.0525,
+    "corr": 0.0129,
+    "n": 941
+   },
+   "sugarcane": {
+    "rmse": 0.376,
+    "skill_vs_normal_year": -0.03,
+    "corr": -0.1129,
+    "n": 1295
+   }
+  }
+ },
+ "leave_years_out": {
+  "model": {
+   "rmse": 0.2655,
+   "skill_vs_normal_year": 0.0157,
+   "corr": 0.1692,
+   "n": 94385
+  },
+  "normal_year": {
+   "rmse": 0.2677,
+   "skill_vs_normal_year": 0.0,
+   "corr": null,
+   "n": 94385
+  },
+  "punjab": {
+   "rmse": 0.1789,
+   "skill_vs_normal_year": -0.1068,
+   "corr": -0.0082,
+   "n": 2751
+  },
+  "per_crop": {
+   "wheat": {
+    "rmse": 0.1867,
+    "skill_vs_normal_year": 0.0086,
+    "corr": 0.1659,
+    "n": 9758
+   },
+   "rice": {
+    "rmse": 0.2282,
+    "skill_vs_normal_year": 0.0238,
+    "corr": 0.1789,
+    "n": 12291
+   },
+   "maize": {
+    "rmse": 0.2803,
+    "skill_vs_normal_year": -0.0266,
+    "corr": 0.0496,
+    "n": 8680
+   },
+   "cotton": {
+    "rmse": 0.3665,
+    "skill_vs_normal_year": 0.056,
+    "corr": 0.2168,
+    "n": 3783
+   },
+   "mustard": {
+    "rmse": 0.214,
+    "skill_vs_normal_year": -0.0255,
+    "corr": 0.0501,
+    "n": 7064
+   },
+   "gram": {
+    "rmse": 0.2502,
+    "skill_vs_normal_year": 0.0126,
+    "corr": 0.1822,
+    "n": 5853
+   },
+   "bajra": {
+    "rmse": 0.2723,
+    "skill_vs_normal_year": 0.0366,
+    "corr": 0.2374,
+    "n": 3927
+   },
+   "sugarcane": {
+    "rmse": 0.2347,
+    "skill_vs_normal_year": -0.0146,
+    "corr": 0.0236,
+    "n": 5304
+   },
+   "moong": {
+    "rmse": 0.3548,
+    "skill_vs_normal_year": 0.046,
+    "corr": 0.222,
+    "n": 3138
+   }
+  }
+ },
+ "calibration": {
+  "_all": 0.585,
+  "arhar": 0.573,
+  "bajra": 0.619,
+  "groundnut": 0.473,
+  "jowar": 0.727,
+  "maize": 0.27,
+  "rice": 0.647,
+  "sugarcane": 0.301,
+  "sunflower": 0.0,
+  "cotton": 0.708,
+  "sesamum": 0.661,
+  "urad": 0.587,
+  "gram": 0.555,
+  "moong": 0.684,
+  "mustard": 0.232,
+  "wheat": 0.546,
+  "masoor": 0.691,
+  "peas": 0.281,
+  "barley": 0.227,
+  "soybean": 0.608,
+  "guar": 0.858,
+  "punjab": {
+   "cotton": 0.0,
+   "maize": 0.0,
+   "mustard": 0.0,
+   "rice": 0.293,
+   "sugarcane": 0.854,
+   "wheat": 0.0,
+   "barley": 0.133
+  }
+ },
+ "leave_districts_out": {
+  "model": {
+   "rmse": 0.2511,
+   "skill_vs_normal_year": 0.1201,
+   "corr": 0.3436,
+   "n": 94385
+  },
+  "normal_year": {
+   "rmse": 0.2677,
+   "skill_vs_normal_year": 0.0,
+   "corr": null,
+   "n": 94385
+  }
+ },
+ "learned": {
+  "wheat_late_season_temp": [
+   {
+    "value": -1.5,
+    "yield_change_pct": 2.78
+   },
+   {
+    "value": -1,
+    "yield_change_pct": 3.38
+   },
+   {
+    "value": -0.5,
+    "yield_change_pct": 1.1
+   },
+   {
+    "value": 0,
+    "yield_change_pct": 0.0
+   },
+   {
+    "value": 0.5,
+    "yield_change_pct": -0.32
+   },
+   {
+    "value": 1,
+    "yield_change_pct": -0.72
+   },
+   {
+    "value": 1.5,
+    "yield_change_pct": -2.21
+   },
+   {
+    "value": 2,
+    "yield_change_pct": -2.38
+   }
+  ],
+  "rice_season_rain": [
+   {
+    "value": -0.4,
+    "yield_change_pct": -2.38
+   },
+   {
+    "value": -0.2,
+    "yield_change_pct": -1.0
+   },
+   {
+    "value": 0,
+    "yield_change_pct": 0.0
+   },
+   {
+    "value": 0.2,
+    "yield_change_pct": 0.12
+   },
+   {
+    "value": 0.4,
+    "yield_change_pct": -0.23
+   }
+  ],
+  "bajra_season_rain": [
+   {
+    "value": -0.4,
+    "yield_change_pct": -1.75
+   },
+   {
+    "value": -0.2,
+    "yield_change_pct": -0.85
+   },
+   {
+    "value": 0,
+    "yield_change_pct": 0.0
+   },
+   {
+    "value": 0.2,
+    "yield_change_pct": 0.22
+   },
+   {
+    "value": 0.4,
+    "yield_change_pct": -0.84
+   }
+  ],
+  "mustard_season_temp": [
+   {
+    "value": -1,
+    "yield_change_pct": 6.46
+   },
+   {
+    "value": -0.5,
+    "yield_change_pct": 2.85
+   },
+   {
+    "value": 0,
+    "yield_change_pct": 0.0
+   },
+   {
+    "value": 0.5,
+    "yield_change_pct": -0.42
+   },
+   {
+    "value": 1,
+    "yield_change_pct": -2.28
+   },
+   {
+    "value": 1.5,
+    "yield_change_pct": -3.62
+   }
+  ],
+  "wheat_late_hot_days": [
+   {
+    "value": 0,
+    "yield_change_pct": 0.0
+   },
+   {
+    "value": 2,
+    "yield_change_pct": 0.0
+   },
+   {
+    "value": 4,
+    "yield_change_pct": 0.03
+   },
+   {
+    "value": 6,
+    "yield_change_pct": -0.67
+   },
+   {
+    "value": 8,
+    "yield_change_pct": -0.88
+   },
+   {
+    "value": 10,
+    "yield_change_pct": -0.88
+   }
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+%================== COVER PAGE (absolute positioning, as in the template) ==================
+\thispagestyle{empty}
+\newgeometry{a4paper,margin=1in}
+\begin{tikzpicture}[remember picture,overlay,shift={(current page.north west)}]
+ \def\cx{297.6pt}
+ \node[font=\bfseries\fontsize{18}{22}\selectfont,align=center,text width=440pt] at (\cx,-118pt)
+   {AgriSense: AI-Assisted Decision-Support System for Climate-Aware Crop Planning and Intercropping in Punjab};
+ \node[font=\bfseries\fontsize{15}{17}\selectfont] at (\cx,-196pt) {Capstone Project Report};
+ \node[font=\bfseries\fontsize{15}{17}\selectfont] at (\cx,-225pt) {End-Semester Evaluation};
+ \node[font=\bfseries\fontsize{14}{16}\selectfont] at (\cx,-278pt) {Submitted by:};
+ \node[font=\bfseries\fontsize{12}{14}\selectfont] at (\cx,-305pt) {(102303604) KUNSH GARG};
+ \node[font=\bfseries\fontsize{12}{14}\selectfont] at (\cx,-329pt) {(102303849) SHUBHAM GOYAL};
+ \node[font=\bfseries\fontsize{12}{14}\selectfont] at (\cx,-353pt) {(102303851) YUVRAJ GOYAL};
+ \node[font=\bfseries\fontsize{12}{14}\selectfont] at (\cx,-377pt) {(102315168) AAGAM JAIN};
+ \node[font=\bfseries\fontsize{12}{14}\selectfont] at (\cx,-401pt) {(102315016) ABHIVEER KANSAL};
+ \node[font=\bfseries\fontsize{14}{16}\selectfont] at (\cx,-432pt) {BE Fourth Year-BE CoE/ENC};
+ \node[font=\bfseries\fontsize{14}{16}\selectfont] at (\cx,-460pt) {CPG 2026-232};
+ \node[font=\fontsize{14}{16}\selectfont] at (\cx,-492pt) {Under the Mentorship of};
+ \node[font=\fontsize{14}{16}\selectfont] at (\cx,-519pt) {Dr. Tarunpreet Bhatia};
+ \node[font=\fontsize{14}{16}\selectfont] at (\cx,-546pt) {Associate Professor};
+ \node at (\cx,-618pt) {\includegraphics[width=135pt,height=65pt,keepaspectratio]{tiet_logo.png}};
+ \node[font=\bfseries\fontsize{13}{15}\selectfont,align=center] at (\cx,-702pt)
+   {Computer Science and Engineering Department\\Thapar Institute of Engineering and Technology\\December 2026};
+\end{tikzpicture}
+\restoregeometry
+\clearpage
+
+%================== ABSTRACT (i) ==================
+\pagenumbering{roman}
+\frontpage{ABSTRACT}
+Farmers in Punjab choose crops largely by habit, and the cost of that habit is visible in falling water tables, flat incomes and heavy dependence on the wheat and paddy cycle. Existing advisory tools either restate extension booklets without looking at the farmer's own field, or report impressive accuracy from datasets that do not survive a fair test. AgriSense is a web application that starts from the field itself. The farmer marks the plot on a satellite map, and the system reads the soil (SoilGrids, 1 km), thirty years of climate (NASA POWER), the ECMWF six month seasonal forecast, the Sentinel-2 vegetation signal and nearby Soil Health Card results, and then ranks the crops that suit that plot for the current date.
+
+The ranking comes from a gradient boosting model trained on Government of India crop statistics for 664 districts and scored only on districts it never saw during training. In a nested cross-validation comparison with logistic regression, k-nearest neighbours, a multilayer perceptron and random forests, gradient boosting tied with random forests for the best average precision (0.88) and reached a precision at three of 0.93, against 0.71 for a national prevalence baseline. For each crop the system gives the expected yield range, profit at MSP, an FAO-56 water budget, the PAU sowing window for the current date, a dated fertiliser and irrigation plan, water-saving methods with litres saved, and alternative crops tested against official Agmarknet prices.
+
+After sowing, a saved field becomes a crop diary with Kisan Sahayak, an assistant built on Gemini that answers questions asked by voice, photo or text in Hindi, Punjabi or English. It grounds each answer in the field's facts and the PAU Package of Practices, speaks the answer back through ElevenLabs, and keeps every conversation for later reference. The whole system is covered by 60 automated tests. The project shows that honest validation, local guidelines and plain spoken language matter as much as model accuracy when building decision support for small farmers.
+\clearpage
+
+%================== DECLARATION (ii) ==================
+\frontpage{DECLARATION}
+\noindent We hereby declare that the design principles and working prototype model of the project entitled ``AgriSense: AI-Assisted Decision-Support System for Climate-Aware Crop Planning and Intercropping in Punjab'' is an authentic record of our own work carried out in the Computer Science and Engineering Department, TIET, Patiala, under the guidance of Dr. Tarunpreet Bhatia during the 7th semester (2026).
+
+\vspace{35pt}
+Date:
+
+\vspace{36pt}
+\begin{singlespace}
+\noindent{\renewcommand{\arraystretch}{1.3}\begin{tabular}{|>{\centering\arraybackslash}p{110pt}|>{\raggedright\arraybackslash}p{140pt}|>{\centering\arraybackslash}p{110pt}|}
+\hline
+\B{Roll No.} & \centering\B{Name} & \B{Signature}\tabularnewline \hline
+102303604 & Kunsh Garg & \\ \hline
+102303849 & Shubham Goyal & \\ \hline
+102303851 & Yuvraj Goyal & \\ \hline
+102315168 & Aagam Jain & \\ \hline
+102315016 & Abhiveer Kansal & \\ \hline
+\end{tabular}}
+\end{singlespace}
+
+\vspace{40pt}
+{\itshape Counter Signed By:}
+
+\vspace{14pt}
+\begin{singlespace}
+\noindent\begin{tabular}{@{}l@{}}
+Mentor:\\[26pt]
+Dr. Tarunpreet Bhatia\\[8pt]
+Designation: Associate Professor\\
+Computer Science \& Engineering Department\\
+TIET, Patiala\\
+\end{tabular}
+\end{singlespace}
+\clearpage
+
+%================== ACKNOWLEDGEMENT (iii) ==================
+\frontpage{ACKNOWLEDGEMENT}
+\noindent We would like to express our thanks to our mentor, Dr. Tarunpreet Bhatia. Dr. Bhatia has been of great help in our venture and an indispensable source of technical knowledge. The insistence that every claim in this project be backed by data that can be checked shaped the way we built and tested AgriSense, and we could not have asked for a better mentor.
+
+\vspace{6pt}
+\noindent We are also thankful to Dr. Neeraj Kumar, Head, Computer Science and Engineering Department, the entire faculty and staff of the Computer Science and Engineering Department, and our friends who devoted their valuable time and helped us in all possible ways towards the successful completion of this project. We also acknowledge Punjab Agricultural University, whose Package of Practices is the agronomic backbone of this system, and the public agencies whose open data made it possible. We thank all those who have contributed either directly or indirectly towards this project.
+
+\vspace{6pt}
+\noindent Lastly, we would also like to thank our families for their unyielding love and encouragement. They always wanted the best for us and we admire their determination and sacrifice.
+
+\vspace{30pt}
+Date:
+
+\vspace{22pt}
+\begin{singlespace}
+\noindent{\renewcommand{\arraystretch}{1.3}\begin{tabular}{|>{\centering\arraybackslash}p{110pt}|>{\raggedright\arraybackslash}p{140pt}|>{\centering\arraybackslash}p{110pt}|}
+\hline
+\B{Roll No.} & \centering\B{Name} & \B{Signature}\tabularnewline \hline
+102303604 & Kunsh Garg & \\ \hline
+102303849 & Shubham Goyal & \\ \hline
+102303851 & Yuvraj Goyal & \\ \hline
+102315168 & Aagam Jain & \\ \hline
+102315016 & Abhiveer Kansal & \\ \hline
+\end{tabular}}
+\end{singlespace}
+\clearpage
+
+%================== TABLE OF CONTENTS ==================
+\pghead{TABLE OF CONTENTS}\vspace{-7pt}
+\begin{singlespace}
+\makeatletter\@starttoc{toc}\makeatother
+\end{singlespace}
+\clearpage
+
+%================== LIST OF FIGURES ==================
+\frontpage{LIST OF FIGURES}\vspace{-6pt}
+\begin{singlespace}\fontsize{11}{13}\selectfont\renewcommand{\arraystretch}{1.5}
+\noindent\begin{longtable}{>{\raggedright\arraybackslash}p{0.85in}>{\raggedright\arraybackslash}p{3.6in}>{\raggedleft\arraybackslash}p{0.65in}}
+\hline
+\B{Figure No.} & \centering\B{Caption} & \B{Page No.}\\ \hline
+\endhead
+\readlist{lof}
+\end{longtable}
+\end{singlespace}
+\openlist{lof}
+\clearpage
+
+%================== LIST OF TABLES ==================
+\frontpage{LIST OF TABLES}\vspace{-6pt}
+\begin{singlespace}\fontsize{11}{13}\selectfont\renewcommand{\arraystretch}{1.5}
+\noindent\begin{longtable}{>{\raggedright\arraybackslash}p{0.85in}>{\raggedright\arraybackslash}p{3.6in}>{\raggedleft\arraybackslash}p{0.65in}}
+\hline
+\B{Table No.} & \centering\B{Caption} & \B{Page No.}\\ \hline
+\endhead
+\readlist{lot}
+\end{longtable}
+\end{singlespace}
+\openlist{lot}
+\clearpage
+
+%================== LIST OF ABBREVIATIONS ==================
+\frontpage{LIST OF ABBREVIATIONS}\vspace{-6pt}
+\begin{singlespace}\renewcommand{\arraystretch}{1.45}
+\noindent\begin{longtable}{@{}p{0.95in}p{4.45in}}
+\hline
+\B{AI} & Artificial Intelligence\\ \hline
+\B{API} & Application Programming Interface\\ \hline
+\B{AP} & Average Precision\\ \hline
+\B{APY} & Area, Production and Yield statistics (Directorate of Economics and Statistics)\\ \hline
+\B{AUC} & Area Under the Receiver Operating Characteristic Curve\\ \hline
+\B{CPG} & Capstone Project Group\\ \hline
+\B{CSV} & Comma Separated Values\\ \hline
+\B{ECE} & Expected Calibration Error\\ \hline
+\B{ECMWF} & European Centre for Medium-Range Weather Forecasts\\ \hline
+\B{ERA5} & Fifth generation ECMWF atmospheric reanalysis\\ \hline
+\B{ET$_0$} & Reference evapotranspiration\\ \hline
+\B{FAO} & Food and Agriculture Organization of the United Nations\\ \hline
+\B{GAEZ} & Global Agro-Ecological Zones (FAO/IIASA)\\ \hline
+\B{GIS} & Geographic Information System\\ \hline
+\B{HGB} & Histogram-based Gradient Boosting\\ \hline
+\B{ICRISAT} & International Crops Research Institute for the Semi-Arid Tropics\\ \hline
+\B{JSON} & JavaScript Object Notation\\ \hline
+\B{KVK} & Krishi Vigyan Kendra (district farm science centre)\\ \hline
+\B{kNN} & k-Nearest Neighbours\\ \hline
+\B{LLM} & Large Language Model\\ \hline
+\B{MAE} & Mean Absolute Error\\ \hline
+\B{MLP} & Multilayer Perceptron\\ \hline
+\B{MSP} & Minimum Support Price\\ \hline
+\B{NASA POWER} & NASA Prediction Of Worldwide Energy Resources\\ \hline
+\B{NDVI} & Normalised Difference Vegetation Index\\ \hline
+\B{PAU} & Punjab Agricultural University\\ \hline
+\B{P@3} & Precision at three (share of the top three ranked crops that a district really grows)\\ \hline
+\B{PWA} & Progressive Web Application\\ \hline
+\B{REST} & Representational State Transfer\\ \hline
+\B{RMSE} & Root Mean Square Error\\ \hline
+\B{SDG} & Sustainable Development Goal\\ \hline
+\B{SEAS5} & ECMWF seasonal forecast system, version 5\\ \hline
+\B{SHAP} & SHapley Additive exPlanations\\ \hline
+\B{SHC} & Soil Health Card\\ \hline
+\B{SRS} & Software Requirements Specification\\ \hline
+\B{TTS} & Text to Speech\\ \hline
+\B{UI} & User Interface\\ \hline
+\B{WBS} & Work Breakdown Structure\\ \hline
+\B{WP} & Complex Engineering Problem characteristic (Washington Accord)\\ \hline
+\end{longtable}
+\end{singlespace}
+\clearpage

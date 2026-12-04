@@ -1,0 +1,194 @@
+[
+ {
+  "main": "sugarcane",
+  "with": "moong",
+  "en": "Spring sugarcane + summer moong / mash",
+  "hi": "गन्ना + गर्मी मूंग / उड़द",
+  "pa": "ਗੰਨਾ + ਗਰਮੀ ਰੁੱਤ ਮੂੰਗੀ / ਮਾਂਹ",
+  "layout": "1 row of moong or mash between two cane rows",
+  "seed": "Moong 4 kg/acre · mash 5 kg/acre",
+  "when": "20 Mar – 10 Apr (moong) · 15 Mar – 7 Apr (mash)",
+  "benefit": "Extra 1.5–2 q/acre of pulse grain; cane yield not affected; improves soil fertility.",
+  "ref": "PAU-R p79",
+  "rows": [
+   1,
+   1
+  ]
+ },
+ {
+  "main": "sugarcane",
+  "with": "wheat",
+  "en": "Autumn sugarcane + wheat",
+  "hi": "शरद गन्ना + गेहूं",
+  "pa": "ਪਤਝੜ ਗੰਨਾ + ਕਣਕ",
+  "layout": "2 rows of wheat 20 cm apart between cane rows",
+  "seed": "Wheat 16 kg/acre",
+  "when": "Last week Oct – 15 Nov",
+  "benefit": "Higher total productivity and net profit per unit area and time; extra 25 kg N/acre for wheat.",
+  "ref": "PAU-R p82–83 (Table 1)",
+  "rows": [
+   1,
+   2
+  ]
+ },
+ {
+  "main": "sugarcane",
+  "with": "mustard",
+  "en": "Autumn sugarcane + gobhi sarson / toria",
+  "hi": "शरद गन्ना + सरसों",
+  "pa": "ਪਤਝੜ ਗੰਨਾ + ਸਰ੍ਹੋਂ",
+  "layout": "1–2 rows of sarson 30 cm apart between cane rows",
+  "seed": "As recommended for the variety",
+  "when": "10–31 Oct (gobhi sarson) · 20–30 Sep (toria)",
+  "benefit": "Oilseed income from the cane inter-row space during winter.",
+  "ref": "PAU-R p83 (Table 1)",
+  "rows": [
+   1,
+   2
+  ]
+ },
+ {
+  "main": "maize",
+  "with": "soybean",
+  "en": "Maize + soybean",
+  "hi": "मक्का + सोयाबीन",
+  "pa": "ਮੱਕੀ + ਸੋਇਆਬੀਨ",
+  "layout": "1 line of soybean between two maize lines sown at 60 cm",
+  "seed": "Recommended rates, fertiliser on area basis",
+  "when": "With maize, last week May – end June",
+  "benefit": "Higher productivity and monetary returns than sole maize.",
+  "ref": "PAU-K p39, p82",
+  "rows": [
+   1,
+   1
+  ]
+ },
+ {
+  "main": "maize",
+  "with": "groundnut",
+  "en": "Maize + groundnut",
+  "hi": "मक्का + मूंगफली",
+  "pa": "ਮੱਕੀ + ਮੂੰਗਫਲੀ",
+  "layout": "1 row of groundnut in maize sown at 60 cm row spacing",
+  "seed": "Recommended rates, fertiliser on area basis",
+  "when": "With maize",
+  "benefit": "Higher productivity and monetary returns than sole maize.",
+  "ref": "PAU-K p39",
+  "rows": [
+   1,
+   1
+  ]
+ },
+ {
+  "main": "cotton",
+  "with": "maize",
+  "en": "Cotton + maize / cowpea fodder",
+  "hi": "कपास + मक्का / लोबिया चारा",
+  "pa": "ਨਰਮਾ + ਮੱਕੀ / ਰਵਾਂਹ ਚਾਰਾ",
+  "layout": "1 row of fodder maize or cowpea in cotton sown at 67.5 cm",
+  "seed": "Fertiliser to both on area basis",
+  "when": "With cotton; harvest fodder 45–55 days after sowing",
+  "benefit": "Higher income than sole cotton plus green fodder for livestock.",
+  "ref": "PAU-K p56",
+  "rows": [
+   1,
+   1
+  ]
+ },
+ {
+  "main": "cotton",
+  "with": "sunnhemp",
+  "en": "Cotton + sunnhemp green manure",
+  "hi": "कपास + सनई हरी खाद",
+  "pa": "ਨਰਮਾ + ਸਣ ਹਰੀ ਖਾਦ",
+  "layout": "2 rows of sunnhemp at 22.5 cm between wide cotton rows (67.5 cm)",
+  "seed": "Sunnhemp 13 kg/acre",
+  "when": "At cotton sowing; incorporate at 35–40 days",
+  "benefit": "Raises cotton yield and improves soil physical properties.",
+  "ref": "PAU-K p56",
+  "rows": [
+   1,
+   2
+  ]
+ },
+ {
+  "main": "arhar",
+  "with": "moong",
+  "en": "Arhar + moong",
+  "hi": "अरहर + मूंग",
+  "pa": "ਅਰਹਰ + ਮੂੰਗੀ",
+  "layout": "Moong rows between arhar rows",
+  "seed": "Recommended rates",
+  "when": "With arhar, 2nd fortnight May",
+  "benefit": "About 1.2 q/acre of moong without reducing arhar yield.",
+  "ref": "PAU-K p79",
+  "rows": [
+   1,
+   1
+  ]
+ },
+ {
+  "main": "urad",
+  "with": "maize",
+  "en": "Mash + maize",
+  "hi": "उड़द + मक्का",
+  "pa": "ਮਾਂਹ + ਮੱਕੀ",
+  "layout": "Maize at every 5th row; rows 30 cm apart, north–south",
+  "seed": "Fertilise as for mash",
+  "when": "Late June – early July",
+  "benefit": "Makes mash cultivation more economical.",
+  "ref": "PAU-K p76",
+  "rows": [
+   4,
+   1
+  ]
+ },
+ {
+  "main": "gram",
+  "with": "linseed",
+  "en": "Gram + linseed (pest guard)",
+  "hi": "चना + अलसी",
+  "pa": "ਛੋਲੇ + ਅਲਸੀ",
+  "layout": "2 rows of linseed (30 cm apart) after every 20 rows of gram",
+  "seed": "Recommended rates",
+  "when": "With gram, 25 Oct – 10 Nov",
+  "benefit": "Reduces gram pod borer (Helicoverpa) damage — a cultural pest control.",
+  "ref": "PAU-R p44–45",
+  "rows": [
+   20,
+   2
+  ]
+ },
+ {
+  "main": "mustard",
+  "with": "oats",
+  "en": "Gobhi sarson + oats fodder",
+  "hi": "सरसों + जई चारा",
+  "pa": "ਗੋਭੀ ਸਰ੍ਹੋਂ + ਜਵੀ ਚਾਰਾ",
+  "layout": "2 rows of oats in gobhi sarson sown at 60 cm (plant spacing 7.5 cm)",
+  "seed": "Oats 16 kg/acre + 22 kg urea, 33 kg SSP extra",
+  "when": "10–30 Oct",
+  "benefit": "Higher productivity and monetary returns than sole gobhi sarson.",
+  "ref": "PAU-R p59",
+  "rows": [
+   1,
+   2
+  ]
+ },
+ {
+  "main": "sunflower",
+  "with": "mentha",
+  "en": "Sunflower + mentha",
+  "hi": "सूरजमुखी + मेंथा",
+  "pa": "ਸੂਰਜਮੁਖੀ + ਮੈਂਥਾ",
+  "layout": "2 rows of mentha between sunflower rows at 120 × 15 cm, north–south",
+  "seed": "Mentha suckers 150 kg/acre",
+  "when": "End January",
+  "benefit": "Aromatic oil crop income from the wide sunflower rows.",
+  "ref": "PAU-R p69",
+  "rows": [
+   1,
+   2
+  ]
+ }
+]

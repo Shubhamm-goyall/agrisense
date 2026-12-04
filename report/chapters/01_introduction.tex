@@ -1,0 +1,184 @@
+%================== CHAPTER 1 : INTRODUCTION ==================
+\newgeometry{a4paper,left=1.5in,right=1in,top=1in,bottom=1in}
+\setlength{\ruleoff}{8pt}\setlength{\aftergap}{24pt}
+\pagenumbering{arabic}
+\setcounter{table}{0}\setcounter{figure}{0}% longtables in the front matter step the table counter
+\addtocontents{toc}{\protect\tochead}
+\chapterpage{1- INTRODUCTION}{INTRODUCTION}
+\vspace{-14pt}
+\sect{1.1 Project Overview}
+Punjab produces close to a fifth of India's wheat and about a tenth of its rice from roughly 1.5 percent of the country's land. That output rests on two things that are now under strain: a wheat and paddy rotation that has hardly changed in fifty years, and groundwater that is pumped far faster than it is recharged. The Central Ground Water Board places most of the state's assessment blocks in the over-exploited category [25], and satellite gravimetry has shown the same decline from space [16]. At the same time, a farmer who wants to try something different has little to go on. Extension booklets are written for the whole state, mandi prices change every week, and the weather of the coming season is unknown at the time of sowing.
+
+AgriSense is our response to that gap. It is a web application that a farmer, or anyone advising a farmer, can open on a phone. The farmer marks the field on a satellite map, and the system reads everything it can about that exact plot: the soil from SoilGrids [15], thirty years of climate from NASA POWER [30], the ECMWF seasonal forecast for the next six months [10], the latest Sentinel-2 vegetation signal [13], and the Soil Health Card results of nearby villages [32]. A machine learning model trained on Government of India crop statistics for 664 districts [28] then ranks the crops that suit the plot, and a planner turns the ranking into concrete advice: expected yield, profit at MSP, water need, the PAU sowing window for today's date, a dated fertiliser and irrigation plan, water-saving methods and, where it makes sense, an alternative crop on part of the field.
+
+The project grew in two stages. Up to the mid-semester review we built and tested the data foundation and the district model. After the review we rebuilt the planner around the current date and the seasonal forecast, added the alternatives engine with official monthly mandi prices, made the interface work for a first-time farmer in Punjabi and Hindi, and added Kisan Sahayak, a voice and photo assistant that answers questions about a sown crop and keeps a diary of the season. This report describes the final system.
+
+\subsect{1.1.1 Technical terminology}
+Table~\ref{tab:terms} explains the technical terms used in the rest of this report.
+\begin{tbl}
+\tcap{tab:terms}{Technical terms used in this report}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.45in}|>{\raggedright\arraybackslash}X|}
+\hline
+\B{Term} & \B{Meaning in this project}\\ \hline
+Established crop & A crop that occupies at least one percent of a district's gross cropped area in the APY statistics for 2012-13 to 2022-23. This is the classification target of the district model.\\ \hline
+Gradient boosting & An ensemble of shallow decision trees in which each new tree corrects the errors of the previous ones [3]. We use the histogram based variant in scikit-learn [4][5].\\ \hline
+Grouped cross-validation & Splitting data so that all rows of one district stay together. Every score is then measured on districts the model never saw [19].\\ \hline
+Precision at three (P@3) & For each held-out district, the share of the three highest ranked crops that the district really grows. It measures what a farmer sees first.\\ \hline
+Reference evapotranspiration (ET$_0$) & The water a well watered grass surface would lose in a given climate. Crop water need is ET$_0$ multiplied by a crop coefficient [1].\\ \hline
+FAO-56 water budget & The daily soil water balance of FAO Irrigation Paper 56, used to estimate irrigation need and irrigation dates [1].\\ \hline
+NDVI & A vegetation index from red and near infrared reflectance [14]. High values mean green, growing crop.\\ \hline
+Seasonal forecast anomaly & The difference between the forecast monthly temperature or rainfall and its normal. We apply anomalies from ECMWF SEAS5 [10] to the long-term climate of the field.\\ \hline
+SHAP value & The contribution of one input to one prediction, computed from cooperative game theory [9].\\ \hline
+Climate twin & A district outside Punjab whose climate, soil and irrigation are closest to the farmer's field, used to show which other crops farmers grow in similar conditions.\\ \hline
+Package of Practices & PAU's official crop guide for each season [26][27]: varieties, sowing dates, fertiliser, irrigation and plant protection.\\ \hline
+Grounding & Giving a language model trusted reference text and data at question time so that its answer rests on that material [17].\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\subsect{1.1.2 Problem statement}
+A Punjab farmer who has to decide what to sow, and later has to deal with whatever goes wrong in the crop, does not have a single place that answers questions about his own field. State level advice ignores the soil, water and climate of the plot. Market prices and the coming season's weather are not part of the decision at all. Machine learning crop recommenders that exist in the literature are usually trained on small tabular datasets with random splits and report accuracies that do not hold on new locations. After sowing, help is limited to calling a helpline or visiting the Krishi Vigyan Kendra, which is difficult for a small farmer during the busy season, and most digital advice is written in English or in technical language that a farmer with little schooling cannot follow.
+
+\subsect{1.1.3 Goal}
+The goal of the project is to build a working decision support system that tells a Punjab farmer, for his own field and for today's date, which crops suit the plot, what each is likely to yield and earn, how much water it needs and how to save some of it, and then stays with the farmer through the season by answering questions in his own language, by voice or photo, using the field's data and the PAU guidelines.
+
+\subsect{1.1.4 Solution}
+AgriSense has four connected parts. The \B{field reader} turns a drawn polygon into soil, climate, forecast, satellite and soil test inputs within a few seconds, with a disk cache so that the application keeps working when a public service is down. The \B{district model} is a gradient boosting classifier and regressor trained on 13,280 district and crop rows and validated on unseen districts, which estimates whether a crop is established practice for the conditions and what yield it reaches. The \B{planner} combines the model with PAU sowing windows for the current date, the seasonal forecast, an FAO-56 water budget, MSP economics and a catalogue of water-saving methods, and ranks the crops according to the farmer's goal (balanced, profit, water or low cost). The \B{crop diary and Kisan Sahayak} take over after sowing: the farmer records the sowing date on a saved field, and can then ask questions by voice, photo or text in a chat that is saved for the season. Answers come from Gemini, grounded in the field's facts and the crop's whole PAU chapter, written in simple village language and read aloud by ElevenLabs.
+
+\sect{1.2 Need Analysis}
+The need for this work comes from four observations, each backed by public evidence.
+
+\B{Groundwater is running out.} Punjab's paddy is grown almost entirely on tubewell irrigation. The Central Ground Water Board's assessment shows extraction well above annual recharge in most blocks of the state [25], and GRACE satellite measurements estimated a loss of about 4 cm of water per year over northwest India in the 2000s [16]. Any advice that ignores water is incomplete.
+
+\B{The climate is shifting.} Global analyses have found that warming since 1980 has already reduced wheat yields relative to a world without it [12]. In Punjab the main risk is heat during grain filling in March. A farmer who knows that the coming March is forecast to be warmer can sow on time, choose a suitable variety and keep a light irrigation ready.
+
+\B{Advice is generic and hard to use.} The PAU Package of Practices [26][27] is an excellent document, but it runs to more than 390 pages across two books, is written for extension staff, and cannot account for the soil test of one village or the forecast of one season. Digital tools that exist mostly present it as static pages.
+
+\B{Fair evaluation is rare.} Reviews of machine learning in agriculture [6][7][8] note that most crop prediction studies use small datasets and random train and test splits. For spatial data this leaks information between neighbouring samples and inflates accuracy [19]. A tool that farmers might act on needs to be tested the way it will be used: on places it has not seen.
+
+AgriSense addresses all four. It brings water and the seasonal forecast into the crop decision, adapts PAU advice to the field and the date, explains itself in plain language and voice, and reports its accuracy on unseen districts only.
+
+\sect{1.3 Research Gaps}
+\begin{enumerate}[leftmargin=1.8em,itemsep=4pt]
+\item \B{Random splits overstate accuracy.} Typical crop recommendation studies train classifiers on small tabular soil and weather datasets and evaluate them on random splits of the same data [44][45]. Roberts \textit{et al.} [19] show that random partitioning of spatially structured data leaks information. There is a gap for models validated on held-out locations against simple baselines.
+\item \B{Field conditions and economics are treated separately.} Yield prediction studies [6] rarely produce a decision a farmer can use, and agronomic advisories rarely include profit, cost and market risk. We found no open tool for Punjab that ranks crops by suitability, profit and water together for a specific plot.
+\item \B{Seasonal forecasts are not used in crop choice.} Seasonal forecasts such as SEAS5 [10] are freely available but are almost never part of crop advice, and where weather is used it is the past climate. Equally, few studies test whether the forecast actually changes yield for irrigated crops before using it.
+\item \B{Water is missing from crop recommendations.} Despite the groundwater crisis [16][25], recommenders rarely quantify the irrigation a crop needs on a given field, or the water a method such as bed planting would save. FAO-56 [1] provides the method, but it is seldom connected to the recommendation.
+\item \B{Language models in agriculture are not grounded or checked.} General language models can answer farming questions, but they can produce confident errors [18], including wrong pesticide doses. Retrieval and grounding [17] reduce this risk, yet we found few farm assistants that ground answers in the local extension guide and the farmer's own field data, and fewer that check the doses they give.
+\item \B{Low literacy and local language are not designed for.} Most digital advisory tools assume a reader who is comfortable with English text. Voice input, spoken answers and simple Punjabi or Hindi are rare, even though they decide whether a small farmer can use the tool at all.
+\end{enumerate}
+
+\sect{1.4 Problem Definition and Scope}
+\B{Problem definition.} Given a field polygon inside Punjab, the current date and the farmer's goal, produce a ranked list of suitable crops with expected yield, profit, water need, sowing window and a dated season plan, and, once a crop is sown, answer the farmer's questions about that crop in his language, grounded in the field's data and PAU guidance.
+
+\B{In scope.}
+\begin{itemize}
+\item Fields inside the state of Punjab (enforced by a boundary check on the map, on the server and on saved fields).
+\item Twenty field crops in the district model (wheat, rice, maize, cotton, sugarcane, mustard, gram, barley, bajra, moong, urad, arhar, masoor, groundnut, sesamum, sunflower, peas, jowar, soybean and guar) and horticultural alternatives such as potato, onion and garlic in the alternatives engine.
+\item Rabi, Kharif and spring (Zaid) seasons, with sowing windows tied to the current date.
+\item Punjabi, Hindi and English, with voice input and spoken answers.
+\item A web application that works on low cost smartphones and can be installed.
+\end{itemize}
+\B{Out of scope.} Field trials and on-farm validation, livestock and orchards, credit and insurance products, and automated control of irrigation hardware.
+
+\sect{1.5 Assumptions and Constraints}
+Table~\ref{tab:assume} lists the assumptions behind the system and Table~\ref{tab:constraints} the constraints we worked under.
+\begin{tbl}
+\tcap{tab:assume}{Assumptions}
+\noindent\begin{tabular}{|c|p{4.95in}|}
+\hline
+\B{S. No.} & \centering\B{Assumptions}\tabularnewline \hline
+\B{1} & District level statistics describe established practice well enough to learn which crops suit a set of climate and soil conditions. A field inherits the conditions of its location through 1 km soil maps and point climate data.\\ \hline
+\B{2} & The PAU Package of Practices for Rabi 2025-26 and Kharif 2026 is the trusted local reference for sowing dates, fertiliser and plant protection, and its recommendations are current.\\ \hline
+\B{3} & The farmer, or a helper, has a smartphone with a browser and an internet connection at least when asking a question or analysing a field. Saved pages of the application shell work offline.\\ \hline
+\B{4} & The sowing date entered by the farmer is correct. The crop diary and the assistant use it to work out the crop stage and the next tasks.\\ \hline
+\B{5} & Public data services (Open-Meteo, NASA POWER, SoilGrids, Sentinel-2 via public tiles, data.gov.in) remain available. When one is not, the last good response from the disk cache is acceptable for advice.\\ \hline
+\B{6} & Minimum Support Price [43] is a reasonable price for crops under government procurement, and the median of official monthly Agmarknet prices for 2021 to 2026 [33] is a reasonable price for crops without it.\\ \hline
+\end{tabular}
+\end{tbl}
+
+\begin{tbl}
+\tcap{tab:constraints}{Constraints}
+\noindent\begin{tabular}{|c|p{4.95in}|}
+\hline
+\B{S. No.} & \centering\B{Constraints}\tabularnewline \hline
+\B{1} & Training data is district level. The model cannot see differences between two fields in the same village beyond those in the 1 km soil grid and the Soil Health Card summaries.\\ \hline
+\B{2} & Only 18 of Punjab's 23 districts could be matched to boundaries and soil pixels; newer districts carved out after 2010 share data with their parent districts.\\ \hline
+\B{3} & The Gemini free tier limits the number of requests per minute and per day, so the application limits each user to 5 questions per minute and 60 per day.\\ \hline
+\B{4} & ElevenLabs voice output uses paid credits; every spoken answer is cached so that a replay costs nothing.\\ \hline
+\B{5} & Seasonal forecast skill over north India is modest, and the weather to yield model shows that weather explains little of the year to year change in irrigated Punjab yields. The forecast therefore adjusts water and risk advice but is not allowed to change wheat yield.\\ \hline
+\B{6} & No field trial or farmer study could be carried out within the semester. Validation is statistical and against published PAU guidance.\\ \hline
+\end{tabular}
+\end{tbl}
+
+\sect{1.6 Standards}
+The standards in Table~\ref{tab:standards} guided the design, documentation and evaluation of the project.
+\begin{tbl}
+\tcap{tab:standards}{Standards followed}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.7in}|>{\raggedright\arraybackslash}X|}
+\hline
+\B{Standard} & \B{Where it is applied}\\ \hline
+IEEE Std 830-1998 [36] & Structure of the Software Requirements Specification in Section 2.3.\\ \hline
+ISO/IEC 25010:2011 [37] & Quality attributes used for the non-functional requirements: performance efficiency, reliability, usability, security and maintainability.\\ \hline
+FAO Irrigation and Drainage Paper 56 [1] & Crop coefficients, growth stage lengths and the daily soil water balance used for irrigation need and dates.\\ \hline
+RFC 7946 GeoJSON [39] & Format of field polygons exchanged between the map, the API and the database.\\ \hline
+W3C WCAG 2.1 [38] & Large touch targets, text contrast, readable font sizes, language attributes for Gurmukhi and Devanagari text, and text alternatives through spoken output.\\ \hline
+OWASP Top 10 (2021) [41] & Salted PIN hashes, signed and expiring tokens, per-user data scoping, rate limits, secrets kept out of source control, input validation on every route.\\ \hline
+Digital Personal Data Protection Act, 2023 [40] & Minimal personal data (name and phone number only), purpose limited use, no sharing with third parties beyond the AI services needed to answer a question.\\ \hline
+ISO 8601 & All dates in the API and database (sowing dates, plan dates, forecast months).\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\sect{1.7 Objectives}
+The objectives O1 to O7 were approved by the mentor and panel at the mid-semester evaluation and are reproduced unchanged. The panel's feedback, and our own findings while building the system, led us to take up three further objectives after the review (O8 to O10). Table~\ref{tab:objectives} lists all ten, and Section 5.7 validates each of them.
+\begin{tbl}
+\tcap{tab:objectives}{Objectives of the project}
+\noindent\begin{tabularx}{\textwidth}{|c|X|}
+\hline
+\B{No.} & \B{Objective}\\ \hline
+O1 & Establish whether the available data can support field-level agronomic claims, and record the finding.\\ \hline
+O2 & Build a Punjab-specific data foundation from primary sources with full provenance.\\ \hline
+O3 & Rebuild the yield model at district resolution and quantify the improvement against a state-resolution comparator.\\ \hline
+O4 & Express uncertainty and evidence sufficiency in every recommendation, and refuse to answer where evidence is absent.\\ \hline
+O5 & Provide deterministic, source-traceable reasoning for nutrients, water, economics and feasibility.\\ \hline
+O6 & Deliver a map-first farmer interface with minimal input and a spatial planting plan.\\ \hline
+O7 & Validate the system with practising farmers or a qualified agronomist.\\ \hline
+\multicolumn{2}{|l|}{\B{Taken up after the mid-semester review}}\\ \hline
+O8 & Make every recommendation date aware and use the six month seasonal forecast wherever it measurably improves the advice.\\ \hline
+O9 & Quantify the water need of each crop on the field and the saving from practical water-saving methods, and test lower water alternative crops against official market prices.\\ \hline
+O10 & Support the farmer after sowing with a voice and photo assistant in Punjabi and Hindi that is grounded in the field's data and the PAU Package of Practices, and keep a saved record of the season.\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\sect{1.8 Methodology Used}
+We followed an experimental, evidence first method in short build and test cycles.
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+\item \B{Data gathering with provenance.} Every dataset is fetched by a script from its official source and cached, so that every number in the system can be traced and regenerated (Section 5.2.1).
+\item \B{Baselines first.} Before any model was trained we computed what a farmer would get from national or state prevalence alone. A model is only kept if it beats these baselines on unseen districts.
+\item \B{Model comparison with nested cross-validation.} Five model families were compared under identical district folds, with hyperparameters chosen only on training districts (Section 5.2.2).
+\item \B{Domain rules from published agronomy.} Water need follows FAO-56, sowing windows and fertiliser follow PAU, and economics follow MSP and official prices. These parts are deterministic and unit tested.
+\item \B{Critic review of every new input.} When the seasonal forecast was added, we tested whether it improved yield prediction; it did not for irrigated wheat, so its effect on wheat yield was set to zero and its role limited to water and risk warnings.
+\item \B{User centred interface work.} The interface was tested on phone sized screens, in Punjabi and Hindi, for a farmer using it for the first time.
+\item \B{Grounded AI with safety checks.} Assistant answers were checked against the PAU text for every dose they contained before the feature was accepted.
+\end{enumerate}
+
+\sect{1.9 Project Outcomes and Deliverables}
+\begin{itemize}[itemsep=3pt]
+\item A working web application (Flask API and React interface) that analyses any field in Punjab in about five seconds and works on phones in Punjabi, Hindi and English.
+\item A district crop model with a published model card (the Lab page), compared against four other model families and two baselines on unseen districts.
+\item A weather to yield anomaly model and an honest finding about the limits of weather based yield adjustment in irrigated Punjab.
+\item A planner with date aware PAU sowing windows, a twelve month crop plan, FAO-56 water budgets, a water-saving catalogue and MSP economics.
+\item An alternatives engine using climate twins, FAO GAEZ attainable yields and 72 months of official Agmarknet prices.
+\item Kisan Sahayak, a voice and photo assistant with a saved crop diary for every field, grounded in 392 pages of the PAU Package of Practices.
+\item Sixty automated tests, reproducible data and training scripts, this report, the poster and the presentation.
+\end{itemize}
+
+\sect{1.10 Novelty of Work}
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+\item \B{Honest, location level validation.} Every score is measured on districts the model never saw, next to simple baselines, which is uncommon in crop recommendation work.
+\item \B{Forecast use decided by evidence.} The seasonal forecast is used for water and risk advice, and for yield only where a calibrated model shows it helps. For irrigated wheat in Punjab the measured effect is zero and the system says so.
+\item \B{Date awareness.} Recommendations change with the calendar: a crop whose PAU window has passed is shown with its next window, and late sowing carries the PAU yield penalty.
+\item \B{Water in litres and pump hours.} Each crop's irrigation need and each method's saving are shown in units a farmer understands.
+\item \B{Alternatives on part of the field.} Instead of asking a farmer to abandon wheat, the system tests a share of the field under an alternative, with good year and bad year profit computed from official prices.
+\item \B{A grounded, voice first farm assistant.} Kisan Sahayak answers in simple village Hindi or Punjabi, keeps technical details separate for the KVK officer, gives pesticide doses only from PAU, speaks the answer back, and keeps the conversation in the field's diary.
+\end{enumerate}
+\restoregeometry

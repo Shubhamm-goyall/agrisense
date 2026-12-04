@@ -1,0 +1,224 @@
+{
+ "ablation": [
+  {
+   "group": "Climate only",
+   "n_features": 12,
+   "roc_auc": 0.9363110677200955,
+   "avg_precision": 0.8770364107332485,
+   "precision_at_3": 0.9248366013071897,
+   "top1_is_main_crop": 0.6199095022624435
+  },
+  {
+   "group": "Soil only",
+   "n_features": 8,
+   "roc_auc": 0.8839986821084592,
+   "avg_precision": 0.7863723501395586,
+   "precision_at_3": 0.8569632981397687,
+   "top1_is_main_crop": 0.5987933634992458
+  },
+  {
+   "group": "Irrigation only",
+   "n_features": 1,
+   "roc_auc": 0.7794214522746555,
+   "avg_precision": 0.6356563872438639,
+   "precision_at_3": 0.7375565610859729,
+   "top1_is_main_crop": 0.5113122171945701
+  },
+  {
+   "group": "Climate + soil",
+   "n_features": 20,
+   "roc_auc": 0.9365489111629557,
+   "avg_precision": 0.8765244270256047,
+   "precision_at_3": 0.9228255404725992,
+   "top1_is_main_crop": 0.6410256410256411
+  },
+  {
+   "group": "Climate + irrigation",
+   "n_features": 13,
+   "roc_auc": 0.9368459663622081,
+   "avg_precision": 0.8780613168060581,
+   "precision_at_3": 0.9291101055806938,
+   "top1_is_main_crop": 0.6334841628959276
+  },
+  {
+   "group": "All agro-climate features",
+   "n_features": 21,
+   "roc_auc": 0.937653405608257,
+   "avg_precision": 0.8792470525947274,
+   "precision_at_3": 0.9303670186023126,
+   "top1_is_main_crop": 0.6395173453996983
+  }
+ ],
+ "calibration": {
+  "model": "model_state",
+  "brier": 0.086714887510488,
+  "brier_baseline": 0.20770906857853103,
+  "ece": 0.006457288583652037,
+  "reliability": [
+   {
+    "bin": 0,
+    "predicted": 0.01774769857359391,
+    "observed": 0.022586359610274578,
+    "n": 6774
+   },
+   {
+    "bin": 1,
+    "predicted": 0.14552297051901636,
+    "observed": 0.15584415584415584,
+    "n": 1001
+   },
+   {
+    "bin": 2,
+    "predicted": 0.24910756998658498,
+    "observed": 0.265474552957359,
+    "n": 727
+   },
+   {
+    "bin": 3,
+    "predicted": 0.3487813840711404,
+    "observed": 0.35889070146818924,
+    "n": 613
+   },
+   {
+    "bin": 4,
+    "predicted": 0.4496412603971513,
+    "observed": 0.449820788530466,
+    "n": 558
+   },
+   {
+    "bin": 5,
+    "predicted": 0.5512514897386833,
+    "observed": 0.5448028673835126,
+    "n": 558
+   },
+   {
+    "bin": 6,
+    "predicted": 0.6501737320390736,
+    "observed": 0.6593625498007968,
+    "n": 502
+   },
+   {
+    "bin": 7,
+    "predicted": 0.7528596923320737,
+    "observed": 0.7594433399602386,
+    "n": 503
+   },
+   {
+    "bin": 8,
+    "predicted": 0.8486521809032986,
+    "observed": 0.8514285714285714,
+    "n": 525
+   },
+   {
+    "bin": 9,
+    "predicted": 0.9766082380264127,
+    "observed": 0.9690585911784069,
+    "n": 1519
+   }
+  ]
+ },
+ "time_transfer": {
+  "train_period": "2012-13 to 2017-18",
+  "test_period": "2018-19 to 2023-24",
+  "model_auc_on_late": 0.9239280821244104,
+  "model_ap_on_late": 0.8449418910287609,
+  "label_change_rate": 0.06814759036144578,
+  "persistence_accuracy": 0.9318524096385542,
+  "note": "Persistence uses the district's own early labels, so it is an upper bound the model (which never saw the district) is not expected to reach."
+ },
+ "shap_global": {
+  "method": "permutation SHAP on log-odds, 100-row background",
+  "additivity_max_error": 1.5987211554602254e-14,
+  "features": [
+   {
+    "feature": "crop_code",
+    "mean_abs_shap": 1.3206498951815084
+   },
+   {
+    "feature": "ann_rain",
+    "mean_abs_shap": 0.30476278578355864
+   },
+   {
+    "feature": "cec",
+    "mean_abs_shap": 0.23439701744511643
+   },
+   {
+    "feature": "win_rh",
+    "mean_abs_shap": 0.2213457002462107
+   },
+   {
+    "feature": "win_solar",
+    "mean_abs_shap": 0.18955693207477842
+   },
+   {
+    "feature": "win_temp",
+    "mean_abs_shap": 0.1868392963748268
+   },
+   {
+    "feature": "coldest",
+    "mean_abs_shap": 0.17305528527187472
+   },
+   {
+    "feature": "hottest",
+    "mean_abs_shap": 0.16476127177370112
+   },
+   {
+    "feature": "monsoon_share",
+    "mean_abs_shap": 0.14943506464416723
+   },
+   {
+    "feature": "win_tmax",
+    "mean_abs_shap": 0.14379404108968255
+   },
+   {
+    "feature": "irrigation",
+    "mean_abs_shap": 0.14144661239844247
+   },
+   {
+    "feature": "win_rain",
+    "mean_abs_shap": 0.12221304026597532
+   },
+   {
+    "feature": "phh2o",
+    "mean_abs_shap": 0.11784526199140188
+   },
+   {
+    "feature": "win_tmin",
+    "mean_abs_shap": 0.1040616406441622
+   },
+   {
+    "feature": "sand",
+    "mean_abs_shap": 0.09232140025133057
+   },
+   {
+    "feature": "soc",
+    "mean_abs_shap": 0.08890362836775827
+   },
+   {
+    "feature": "bdod",
+    "mean_abs_shap": 0.06929467708767983
+   },
+   {
+    "feature": "ann_temp",
+    "mean_abs_shap": 0.06691637446599094
+   },
+   {
+    "feature": "silt",
+    "mean_abs_shap": 0.062249972936181994
+   },
+   {
+    "feature": "clay",
+    "mean_abs_shap": 0.04438335565339924
+   },
+   {
+    "feature": "nitrogen",
+    "mean_abs_shap": 0.04159701726487596
+   },
+   {
+    "feature": "win_months",
+    "mean_abs_shap": 0.007673681101141944
+   }
+  ]
+ },
+ "generated_at": "2026-12-03T23:00:44"
+}

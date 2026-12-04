@@ -1,0 +1,81 @@
+\begin{tbl}
+\tcap{tab:hpspace}{Hyperparameter search space (inner grouped cross-validation, 3 folds)}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.25in}|>{\raggedright\arraybackslash}p{0.75in}|X|}
+\hline
+\B{Model family} & \B{Task} & \B{Values searched}\\ \hline
+Logistic regression & Suitability & C $\in$ \{0.05, 0.5, 5\}\\ \hline
+k-nearest neighbours & Suitability & k $\in$ \{15, 31, 61\}, distance weighting\\ \hline
+Multilayer perceptron & Suitability & hidden layers $\in$ \{(64), (128, 64)\}, alpha $\in$ \{10$^{-4}$, 10$^{-2}$\}, early stopping\\ \hline
+Random forest & Suitability & 300 trees, max depth $\in$ \{12, none\}, min samples per leaf $\in$ \{1, 5\}\\ \hline
+Gradient boosting (histogram) & Suitability & 400 iterations, learning rate $\in$ \{0.03, 0.05, 0.1\}, max leaves $\in$ \{15, 31, 63\}, L2 $\in$ \{0, 1\}\\ \hline
+Ridge regression & Yield & alpha $\in$ \{0.1, 1, 10\}\\ \hline
+k-nearest neighbours & Yield & k $\in$ \{5, 15, 31\}, distance weighting\\ \hline
+Random forest & Yield & 300 trees, max depth $\in$ \{12, none\}, min samples per leaf $\in$ \{1, 5\}\\ \hline
+Gradient boosting (histogram) & Yield & 400 iterations, learning rate $\in$ \{0.03, 0.05, 0.1\}, max leaves $\in$ \{15, 31, 63\}, L2 $\in$ \{0, 1\}\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\begin{tbl}
+\tcap{tab:hpchosen}{Hyperparameters chosen on the training districts of each outer fold}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.35in}|>{\raggedright\arraybackslash}p{0.7in}|X|}
+\hline
+\B{Model} & \B{Task} & \B{Setting chosen (outer folds 1 to 5)}\\ \hline
+Logistic regression & Suitability & fold 1: C 0.5; fold 2: C 5.0; fold 3: C 0.5; fold 4: C 5.0; fold 5: C 0.5\\ \hline
+k-nearest neighbours & Suitability & all folds: k 15\\ \hline
+Multilayer perceptron & Suitability & folds 1 to 3: hidden layers (128, 64), alpha 0.01; folds 4 and 5: hidden layers (128, 64), alpha 0.0001\\ \hline
+Random forest & Suitability & all folds: max depth none, min leaf 1\\ \hline
+Gradient boosting (histogram) & Suitability & folds 1 and 2: learning rate 0.1, max leaves 63, L2 0.0; folds 3 and 4: learning rate 0.1, max leaves 63, L2 1.0; fold 5: learning rate 0.05, max leaves 63, L2 1.0\\ \hline
+Ridge regression & Yield & fold 1: alpha 10.0; folds 2 to 4: alpha 0.1; fold 5: alpha 10.0\\ \hline
+k-nearest neighbours & Yield & all folds: k 5\\ \hline
+Random forest & Yield & all folds: max depth none, min leaf 1\\ \hline
+Gradient boosting (histogram) & Yield & folds 1 and 2: learning rate 0.05, max leaves 63, L2 0.0; fold 3: learning rate 0.1, max leaves 31, L2 0.0; fold 4: learning rate 0.05, max leaves 63, L2 0.0; fold 5: learning rate 0.05, max leaves 63, L2 1.0\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\begin{tbl}
+\tcap{tab:hpgrid}{Gradient boosting grid: inner average precision, mean over the five outer folds}
+\noindent\begin{tabularx}{\textwidth}{|c|c|X|X|}
+\hline
+\B{Learning rate} & \B{Max leaves} & \B{AP with L2 = 0} & \B{AP with L2 = 1}\\ \hline
+0.03 & 15 & 0.845 & 0.844\\ \hline
+0.03 & 31 & 0.866 & 0.866\\ \hline
+0.03 & 63 & 0.874 & 0.876\\ \hline
+0.05 & 15 & 0.856 & 0.857\\ \hline
+0.05 & 31 & 0.871 & 0.872\\ \hline
+0.05 & 63 & 0.878 & 0.878\\ \hline
+0.1 & 15 & 0.866 & 0.868\\ \hline
+0.1 & 31 & 0.874 & 0.876\\ \hline
+0.1 & 63 & 0.878 & \B{0.879}\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\begin{tbl}
+\tcap{tab:clfcompare}{Suitability models on unseen districts (outer grouped cross-validation, 664 districts, 13,280 rows)}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|c|c|c|c|c|}
+\hline
+\B{Model} & \B{ROC AUC} & \B{AP} & \B{P@3} & \B{Top-1} & \B{Punjab P@3}\\ \hline
+National prevalence (baseline) & 0.748 & 0.581 & 0.712 & 0.535 & 0.694\\ \hline
+Same-state prevalence (baseline) & 0.914 & 0.826 & 0.888 & 0.490 & 0.907\\ \hline
+Logistic regression & 0.806 & 0.639 & 0.757 & 0.535 & 0.815\\ \hline
+k-nearest neighbours & 0.923 & 0.852 & 0.904 & 0.561 & 0.926\\ \hline
+Multilayer perceptron & 0.919 & 0.845 & 0.905 & 0.647 & 0.898\\ \hline
+Random forest & 0.939 & \B{0.883} & 0.932 & 0.599 & 1.000\\ \hline
+Gradient boosting (histogram) & 0.940 & \B{0.883} & 0.934 & 0.640 & 0.926\\ \hline
+Served model: gradient boosting with state prior & 0.941 & 0.882 & 0.919 & 0.617 & 0.981\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\begin{tbl}
+\tcap{tab:regcompare}{Yield models on unseen districts (5,830 district and crop rows where the crop is grown)}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|c|c|c|c|}
+\hline
+\B{Model} & \B{Median error} & \B{Within 20\%} & \B{MAE (t/ha)} & \B{Punjab median error}\\ \hline
+National crop median (baseline) & 25.8\% & 40\% & 1.62 & 39.6\%\\ \hline
+Same-state median (baseline) & 14.3\% & 62\% & 0.73 & 5.1\%\\ \hline
+Ridge regression & 24.3\% & 42\% & 1.47 & 22.9\%\\ \hline
+k-nearest neighbours & 16.6\% & 57\% & 0.91 & 7.3\%\\ \hline
+Random forest & 16.1\% & 59\% & 0.94 & 9.5\%\\ \hline
+Gradient boosting (histogram) & 16.7\% & 57\% & 0.97 & 9.4\%\\ \hline
+Served model: gradient boosting with state prior & 14.5\% & 64\% & n/a & 8.0\%\\ \hline
+\end{tabularx}
+\end{tbl}

@@ -1,0 +1,272 @@
+{
+ "light_soil_sand": 65,
+ "methods": [
+  {
+   "id": "laser",
+   "cost": "medium",
+   "name": {
+    "en": "Laser land levelling",
+    "pa": "ਲੇਜ਼ਰ ਕਰਾਹੇ ਨਾਲ ਖੇਤ ਪੱਧਰਾ ਕਰਨਾ",
+    "hi": "लेज़र लैंड लेवलर से खेत समतल करना"
+   },
+   "how": {
+    "en": "Level the field with a laser leveller (custom hiring) before sowing. Water spreads evenly and is not lost in low spots.",
+    "pa": "ਬਿਜਾਈ ਤੋਂ ਪਹਿਲਾਂ ਲੇਜ਼ਰ ਕਰਾਹੇ (ਕਿਰਾਏ ’ਤੇ) ਨਾਲ ਖੇਤ ਪੱਧਰਾ ਕਰੋ। ਪਾਣੀ ਬਰਾਬਰ ਫੈਲਦਾ ਹੈ ਅਤੇ ਨੀਵੇਂ ਥਾਵਾਂ ’ਤੇ ਬਰਬਾਦ ਨਹੀਂ ਹੁੰਦਾ।",
+    "hi": "बुवाई से पहले लेज़र लेवलर (किराये पर) से खेत समतल करें। पानी बराबर फैलता है और निचली जगहों पर बर्बाद नहीं होता।"
+   },
+   "crops": {
+    "rice": {
+     "pct": [
+      0.28,
+      0.28
+     ],
+     "ref": "Punjab farm survey 2011-12 (LLL-PB)"
+    },
+    "wheat": {
+     "pct": [
+      0.12,
+      0.12
+     ],
+     "ref": "Punjab farm survey 2011-12 (LLL-PB)"
+    },
+    "*": {
+     "pct": [
+      0.12,
+      0.25
+     ],
+     "ref": "Punjab farm survey 2011-12; Jat et al. NW India trials"
+    }
+   },
+   "ref": "PAU-K p12, p32 (recommended before sowing)",
+   "soil": null
+  },
+  {
+   "id": "dsr",
+   "cost": "low",
+   "soil": "not_light",
+   "name": {
+    "en": "Direct seeded rice (DSR)",
+    "pa": "ਝੋਨੇ ਦੀ ਸਿੱਧੀ ਬਿਜਾਈ (DSR)",
+    "hi": "धान की सीधी बुवाई (DSR)"
+   },
+   "how": {
+    "en": "Sow paddy with a seed drill in the first fortnight of June instead of puddling and transplanting. Medium-to-heavy soils only.",
+    "pa": "ਕੱਦੂ ਕਰਕੇ ਲੁਆਈ ਦੀ ਥਾਂ ਜੂਨ ਦੇ ਪਹਿਲੇ ਪੰਦਰਵਾੜੇ ਡਰਿੱਲ ਨਾਲ ਸਿੱਧੀ ਬਿਜਾਈ ਕਰੋ। ਸਿਰਫ਼ ਦਰਮਿਆਨੀਆਂ ਤੋਂ ਭਾਰੀਆਂ ਜ਼ਮੀਨਾਂ ਵਿੱਚ।",
+    "hi": "कद्दू करके रोपाई की जगह जून के पहले पखवाड़े में ड्रिल से सीधी बुवाई करें। केवल मध्यम से भारी मिट्टी में।"
+   },
+   "crops": {
+    "rice": {
+     "pct": [
+      0.1,
+      0.2
+     ],
+     "ref": "PAU-K p32, p35"
+    }
+   }
+  },
+  {
+   "id": "no_ponding",
+   "cost": "low",
+   "name": {
+    "en": "Stop continuous flooding (tensiometer)",
+    "pa": "ਲਗਾਤਾਰ ਪਾਣੀ ਖੜ੍ਹਾ ਨਾ ਰੱਖੋ (ਟੈਂਸ਼ੀਓਮੀਟਰ)",
+    "hi": "लगातार पानी खड़ा न रखें (टेंशियोमीटर)"
+   },
+   "how": {
+    "en": "Keep water standing only for 2 weeks after transplanting. Then irrigate 2 days after the water has soaked in, or when the PAU tensiometer reaches the yellow strip. Do not let the field crack.",
+    "pa": "ਲੁਆਈ ਤੋਂ ਬਾਅਦ ਸਿਰਫ਼ 2 ਹਫ਼ਤੇ ਪਾਣੀ ਖੜ੍ਹਾ ਰੱਖੋ। ਫਿਰ ਪਾਣੀ ਜ਼ੀਰਨ ਤੋਂ 2 ਦਿਨ ਬਾਅਦ, ਜਾਂ ਟੈਂਸ਼ੀਓਮੀਟਰ ਦੀ ਪੀਲੀ ਪੱਟੀ ਆਉਣ ’ਤੇ ਪਾਣੀ ਲਾਓ। ਖੇਤ ਵਿੱਚ ਤਰੇੜਾਂ ਨਾ ਪੈਣ ਦਿਓ।",
+    "hi": "रोपाई के बाद केवल 2 हफ्ते पानी खड़ा रखें। फिर पानी रिसने के 2 दिन बाद, या टेंशियोमीटर की पीली पट्टी आने पर सिंचाई करें। खेत में दरारें न पड़ने दें।"
+   },
+   "crops": {
+    "rice": {
+     "pct": null,
+     "ref": "PAU-K p19"
+    }
+   },
+   "soil": null
+  },
+  {
+   "id": "short_variety",
+   "cost": "low",
+   "name": {
+    "en": "Short-duration variety (e.g. PR 126)",
+    "pa": "ਘੱਟ ਸਮੇਂ ਵਾਲੀ ਕਿਸਮ (ਜਿਵੇਂ PR 126)",
+    "hi": "कम अवधि वाली किस्म (जैसे PR 126)"
+   },
+   "how": {
+    "en": "Grow PAU short-duration varieties. Pusa 44 and Peeli Pusa need 15–20% more water.",
+    "pa": "PAU ਦੀਆਂ ਘੱਟ ਸਮੇਂ ਵਾਲੀਆਂ ਕਿਸਮਾਂ ਲਾਓ। ਪੂਸਾ 44 ਅਤੇ ਪੀਲੀ ਪੂਸਾ 15–20% ਵੱਧ ਪਾਣੀ ਲੈਂਦੀਆਂ ਹਨ।",
+    "hi": "PAU की कम अवधि वाली किस्में लगाएं। पूसा 44 और पीली पूसा 15–20% ज़्यादा पानी लेती हैं।"
+   },
+   "crops": {
+    "rice": {
+     "pct": [
+      0.13,
+      0.17
+     ],
+     "ref": "PAU-K p9 (vs Pusa 44: 15–20% more water)"
+    }
+   },
+   "soil": null
+  },
+  {
+   "id": "beds",
+   "cost": "low",
+   "soil": "not_light",
+   "name": {
+    "en": "Bed / ridge sowing, water in furrows",
+    "pa": "ਬੈੱਡਾਂ / ਵੱਟਾਂ ’ਤੇ ਬਿਜਾਈ, ਖਾਲਾਂ ਵਿੱਚ ਪਾਣੀ",
+    "hi": "बेड / मेड़ पर बुवाई, नालियों में सिंचाई"
+   },
+   "how": {
+    "en": "Sow on 67.5 cm beds (37.5 cm top, 30 cm furrow) with the PAU bed planter, or on ridges for cotton, and irrigate only the furrows. Medium-to-heavy soils.",
+    "pa": "PAU ਬੈੱਡ ਪਲਾਂਟਰ ਨਾਲ 67.5 ਸੈ.ਮੀ. ਬੈੱਡਾਂ (37.5 ਸੈ.ਮੀ. ਉੱਪਰ, 30 ਸੈ.ਮੀ. ਖਾਲ) ’ਤੇ, ਜਾਂ ਨਰਮੇ ਲਈ ਵੱਟਾਂ ’ਤੇ ਬੀਜੋ ਅਤੇ ਪਾਣੀ ਸਿਰਫ਼ ਖਾਲਾਂ ਵਿੱਚ ਲਾਓ।",
+    "hi": "PAU बेड प्लांटर से 67.5 सेमी बेड (37.5 सेमी ऊपर, 30 सेमी नाली) पर, या कपास के लिए मेड़ों पर बोएं और पानी केवल नालियों में दें।"
+   },
+   "crops": {
+    "wheat": {
+     "pct": [
+      0.18,
+      0.2
+     ],
+     "ref": "PAU-R p14-15; saving: IARI trial"
+    },
+    "soybean": {
+     "pct": [
+      0.2,
+      0.3
+     ],
+     "ref": "PAU-K p82"
+    },
+    "mustard": {
+     "pct": [
+      0.2,
+      0.25
+     ],
+     "ref": "PAU-R p59"
+    },
+    "moong": {
+     "pct": null,
+     "ref": "PAU-K p73"
+    },
+    "arhar": {
+     "pct": null,
+     "ref": "PAU-K p79"
+    },
+    "cotton": {
+     "pct": null,
+     "ref": "PAU-K p56, p58"
+    }
+   }
+  },
+  {
+   "id": "zero_till",
+   "cost": "low",
+   "name": {
+    "en": "Zero-till / Happy Seeder sowing",
+    "pa": "ਜ਼ੀਰੋ ਟਿੱਲ / ਹੈਪੀ ਸੀਡਰ ਨਾਲ ਬਿਜਾਈ",
+    "hi": "ज़ीरो टिल / हैप्पी सीडर से बुवाई"
+   },
+   "how": {
+    "en": "Sow wheat into the paddy stubble without ploughing. The straw keeps moisture and the first irrigation needs less water.",
+    "pa": "ਵਾਹੇ ਬਿਨਾਂ ਝੋਨੇ ਦੇ ਨਾੜ ਵਿੱਚ ਕਣਕ ਬੀਜੋ। ਪਰਾਲੀ ਨਮੀ ਸਾਂਭਦੀ ਹੈ ਅਤੇ ਪਹਿਲਾ ਪਾਣੀ ਘੱਟ ਲੱਗਦਾ ਹੈ।",
+    "hi": "बिना जुताई धान के अवशेष में गेहूं बोएं। पराली नमी बचाती है और पहली सिंचाई में कम पानी लगता है।"
+   },
+   "crops": {
+    "wheat": {
+     "pct": null,
+     "ref": "PAU-R p15"
+    }
+   },
+   "soil": null
+  },
+  {
+   "id": "drip",
+   "cost": "high",
+   "name": {
+    "en": "Drip irrigation with fertigation",
+    "pa": "ਤੁਪਕਾ ਸਿੰਚਾਈ ਨਾਲ ਖਾਦ (ਫਰਟੀਗੇਸ਼ਨ)",
+    "hi": "टपक (ड्रिप) सिंचाई और फर्टिगेशन"
+   },
+   "how": {
+    "en": "Water and fertiliser go straight to the roots through drip lines. Higher setup cost; subsidy under PMKSY ‘Per Drop More Crop’.",
+    "pa": "ਪਾਈਪਾਂ ਰਾਹੀਂ ਪਾਣੀ ਅਤੇ ਖਾਦ ਸਿੱਧੇ ਜੜ੍ਹਾਂ ਤੱਕ ਜਾਂਦੇ ਹਨ। ਲਾਗਤ ਵੱਧ; PMKSY ‘ਪਰ ਡ੍ਰੌਪ ਮੋਰ ਕ੍ਰੌਪ’ ਹੇਠ ਸਬਸਿਡੀ ਮਿਲਦੀ ਹੈ।",
+    "hi": "ड्रिप लाइनों से पानी और खाद सीधे जड़ों तक जाते हैं। लागत ज़्यादा; PMKSY ‘पर ड्रॉप मोर क्रॉप’ के तहत सब्सिडी मिलती है।"
+   },
+   "crops": {
+    "sugarcane": {
+     "pct": [
+      0.23,
+      0.4
+     ],
+     "ref": "PAU-R p81; saving: ICAR-SBI 2023, ICAR-IISR"
+    },
+    "maize": {
+     "pct": [
+      0.53,
+      0.53
+     ],
+     "ref": "PAU-K p154 (maize–wheat on permanent beds, whole system)"
+    },
+    "rice": {
+     "pct": [
+      0.47,
+      0.47
+     ],
+     "ref": "PAU-K p153 (sub-surface drip, zero-till DSR–wheat, whole system)"
+    },
+    "cotton": {
+     "pct": null,
+     "ref": "PAU-K p58"
+    },
+    "sunflower": {
+     "pct": null,
+     "ref": "PAU-R p70"
+    }
+   },
+   "soil": null
+  },
+  {
+   "id": "trench",
+   "cost": "medium",
+   "name": {
+    "en": "Trench planting (paired rows)",
+    "pa": "ਖਾਈ ਵਿਧੀ ਨਾਲ ਬਿਜਾਈ (ਜੋੜੀਦਾਰ ਕਤਾਰਾਂ)",
+    "hi": "ट्रेंच विधि से बुवाई (जोड़ीदार कतारें)"
+   },
+   "how": {
+    "en": "Plant two cane rows 30 cm apart in 20–25 cm deep trenches, 90 cm between trenches (PAU trencher). Saves water and reduces lodging.",
+    "pa": "20–25 ਸੈ.ਮੀ. ਡੂੰਘੀਆਂ ਖਾਈਆਂ ਵਿੱਚ 30 ਸੈ.ਮੀ. ਦੀ ਵਿੱਥ ’ਤੇ ਦੋ ਕਤਾਰਾਂ ਲਾਓ, ਖਾਈਆਂ ਵਿਚਕਾਰ 90 ਸੈ.ਮੀ.। ਪਾਣੀ ਬਚਦਾ ਹੈ ਅਤੇ ਗੰਨਾ ਘੱਟ ਡਿੱਗਦਾ ਹੈ।",
+    "hi": "20–25 सेमी गहरी खाइयों में 30 सेमी दूरी पर दो कतारें लगाएं, खाइयों के बीच 90 सेमी। पानी बचता है और गन्ना कम गिरता है।"
+   },
+   "crops": {
+    "sugarcane": {
+     "pct": null,
+     "ref": "PAU-R p78"
+    }
+   },
+   "soil": null
+  },
+  {
+   "id": "mulch",
+   "cost": "low",
+   "name": {
+    "en": "Paddy-straw mulch",
+    "pa": "ਪਰਾਲੀ ਦੀ ਮਲਚ",
+    "hi": "पराली की मल्च"
+   },
+   "how": {
+    "en": "Spread about 30 quintals of paddy straw per acre at sowing to keep the soil moist.",
+    "pa": "ਬਿਜਾਈ ਵੇਲੇ ਲਗਭਗ 30 ਕੁਇੰਟਲ ਪਰਾਲੀ ਪ੍ਰਤੀ ਏਕੜ ਵਿਛਾਓ ਤਾਂ ਜੋ ਜ਼ਮੀਨ ਵਿੱਚ ਨਮੀ ਰਹੇ।",
+    "hi": "बुवाई के समय लगभग 30 क्विंटल पराली प्रति एकड़ बिछाएं ताकि मिट्टी में नमी रहे।"
+   },
+   "crops": {
+    "maize": {
+     "pct": null,
+     "ref": "PAU-R p37 (spring maize)"
+    }
+   },
+   "soil": null
+  }
+ ]
+}

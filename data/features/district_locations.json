@@ -1,0 +1,4581 @@
+{
+ "Andhra Pradesh|Ananthapuramu": null,
+ "Andhra Pradesh|Chittoor": {
+  "lat": 13.294741153717041,
+  "lon": 78.97625610441804,
+  "source": "polygon",
+  "match": "Chittoor, Andhra Pradesh"
+ },
+ "Andhra Pradesh|East Godavari": {
+  "lat": 17.17121505737316,
+  "lon": 82.04993321476687,
+  "source": "polygon",
+  "match": "East Godavari, Andhra Pradesh"
+ },
+ "Andhra Pradesh|Guntur": {
+  "lat": 16.284495353698787,
+  "lon": 80.16828979771817,
+  "source": "polygon",
+  "match": "Guntur, Andhra Pradesh"
+ },
+ "Andhra Pradesh|Krishna": {
+  "lat": 16.42724037170416,
+  "lon": 81.04366864723607,
+  "source": "polygon",
+  "match": "Krishna, Andhra Pradesh"
+ },
+ "Andhra Pradesh|Kurnool": {
+  "lat": 15.565720558166532,
+  "lon": 77.89725417393015,
+  "source": "polygon",
+  "match": "Kurnool, Andhra Pradesh"
+ },
+ "Andhra Pradesh|Prakasam": {
+  "lat": 15.60193586349493,
+  "lon": 79.50716168441866,
+  "source": "polygon",
+  "match": "Prakasam, Andhra Pradesh"
+ },
+ "Andhra Pradesh|Sri Potti Sriramulu Nellore": {
+  "lat": 14.557001,
+  "lon": 79.7234781,
+  "match": "Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, India",
+  "query": "Sri Potti Sriramulu Nellore district, Andhra Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Srikakulam": {
+  "lat": 18.63658046722412,
+  "lon": 83.97315579394328,
+  "source": "polygon",
+  "match": "Srikakulam, Andhra Pradesh"
+ },
+ "Assam|Marigaon": {
+  "lat": 26.28620433807376,
+  "lon": 92.28234017744734,
+  "source": "polygon",
+  "match": "Marigaon, Assam"
+ },
+ "Andhra Pradesh|Visakhapatnam": {
+  "lat": 17.890781402587947,
+  "lon": 82.5541220793551,
+  "source": "polygon",
+  "match": "Vishakhapatnam, Andhra Pradesh"
+ },
+ "Andhra Pradesh|Vizianagaram": {
+  "lat": 18.47073554992687,
+  "lon": 83.30231302191353,
+  "source": "polygon",
+  "match": "Vizianagaram, Andhra Pradesh"
+ },
+ "Andhra Pradesh|West Godavari": {
+  "lat": 16.89177036285409,
+  "lon": 81.34954409556855,
+  "source": "polygon",
+  "match": "West Godavari, Andhra Pradesh"
+ },
+ "Andhra Pradesh|Y.S.R. Kadapa": {
+  "lat": 14.4632276,
+  "lon": 78.8322637,
+  "match": "Y.S.Nagar, Kadapa, Kadapa Mandal, YSR  Kadapa District, Andhra Pradesh, 516004, India",
+  "query": "Y.S.R. Kadapa district, Andhra Pradesh, India",
+  "class": "place",
+  "source": "geocode_in_state"
+ },
+ "Arunachal Pradesh|Changlang": {
+  "lat": 27.286635398864803,
+  "lon": 96.09690345245437,
+  "source": "polygon",
+  "match": "Changlang, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|Dibang Valley": {
+  "lat": 29.01646518707281,
+  "lon": 95.71423461362397,
+  "source": "polygon",
+  "match": "Upper Dibang Valley, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|East Kameng": {
+  "lat": 27.311715126037683,
+  "lon": 93.06163456117272,
+  "source": "polygon",
+  "match": "East Kameng, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|East Siang": {
+  "lat": 28.164805412292452,
+  "lon": 95.40455455621338,
+  "source": "polygon",
+  "match": "East Siang, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|Lohit": {
+  "lat": 28.00511550903323,
+  "lon": 96.69530353274428,
+  "source": "polygon",
+  "match": "Lohit, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|Lower Subansiri": {
+  "lat": 27.690519332885742,
+  "lon": 93.86047096588501,
+  "source": "polygon",
+  "match": "Lower Subansiri, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|Papum Pare": {
+  "lat": 27.272370338440055,
+  "lon": 93.59744710625876,
+  "source": "polygon",
+  "match": "Papum Pare, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|Tawang": {
+  "lat": 27.663015365600614,
+  "lon": 91.91955332170454,
+  "source": "polygon",
+  "match": "Tawang, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|Tirap": {
+  "lat": 26.965561866760282,
+  "lon": 95.44440184364068,
+  "source": "polygon",
+  "match": "Tirap, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|Upper Siang": {
+  "lat": 28.767016410827694,
+  "lon": 94.99955617492887,
+  "source": "polygon",
+  "match": "Upper Siang, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|Upper Subansiri": {
+  "lat": 28.22051429748535,
+  "lon": 94.10679878455585,
+  "source": "polygon",
+  "match": "Upper Subansiri, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|West Kameng": {
+  "lat": 27.42609882354742,
+  "lon": 92.4250698669774,
+  "source": "polygon",
+  "match": "West Kameng, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|West Siang": {
+  "lat": 28.27842617034915,
+  "lon": 94.66026696900427,
+  "source": "polygon",
+  "match": "West Siang, Arunachal Pradesh"
+ },
+ "Assam|Barpeta": {
+  "lat": 26.468959808349638,
+  "lon": 91.03490653966045,
+  "source": "polygon",
+  "match": "Barpeta, Assam"
+ },
+ "Assam|Bongaigaon": {
+  "lat": 26.46753597259527,
+  "lon": 90.6338753771407,
+  "source": "polygon",
+  "match": "Bongaigaon, Assam"
+ },
+ "Assam|Cachar": {
+  "lat": 24.767024040222196,
+  "lon": 92.88758192590649,
+  "source": "polygon",
+  "match": "Cachar, Assam"
+ },
+ "Assam|Darrang": {
+  "lat": 26.55552005767828,
+  "lon": 92.0683605247572,
+  "source": "polygon",
+  "match": "Darrang, Assam"
+ },
+ "Assam|Dhemaji": {
+  "lat": 27.585549354553336,
+  "lon": 94.69937883095841,
+  "source": "polygon",
+  "match": "Dhemaji, Assam"
+ },
+ "Bihar|Araria": {
+  "lat": 26.27889060974138,
+  "lon": 87.35621900721117,
+  "source": "polygon",
+  "match": "Araria, Bihar"
+ },
+ "Assam|Dhubri": {
+  "lat": 25.978560447692985,
+  "lon": 90.0089347751476,
+  "source": "polygon",
+  "match": "Dhuburi, Assam"
+ },
+ "Assam|Dibrugarh": {
+  "lat": 27.404345512390137,
+  "lon": 94.99912502292734,
+  "source": "polygon",
+  "match": "Dibrugarh, Assam"
+ },
+ "Assam|Dima Hasao": {
+  "lat": 25.4003625,
+  "lon": 93.0752292,
+  "match": "Dima Hasao, Assam, India",
+  "query": "Dima Hasao district, Assam, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Assam|Goalpara": {
+  "lat": 26.05067634582528,
+  "lon": 90.59146300733256,
+  "source": "polygon",
+  "match": "Goalpara, Assam"
+ },
+ "Assam|Golaghat": {
+  "lat": 26.367700576782227,
+  "lon": 94.01106498898913,
+  "source": "polygon",
+  "match": "Golaghat, Assam"
+ },
+ "Assam|Hailakandi": {
+  "lat": 24.503106117248592,
+  "lon": 92.63251643568866,
+  "source": "polygon",
+  "match": "Hailakandi, Assam"
+ },
+ "Bihar|Banka": {
+  "lat": 24.83889007568365,
+  "lon": 86.8118692147674,
+  "source": "polygon",
+  "match": "Banka, Bihar"
+ },
+ "Assam|Jorhat": {
+  "lat": 26.77432537078863,
+  "lon": 94.24903372149582,
+  "source": "polygon",
+  "match": "Jorhat, Assam"
+ },
+ "Assam|Kamrup": {
+  "lat": 26.258234977722168,
+  "lon": 91.59943488937768,
+  "source": "polygon",
+  "match": "Kamrup, Assam"
+ },
+ "Assam|Karbi Anglong": {
+  "lat": 25.847554206848258,
+  "lon": 92.58868730016384,
+  "source": "polygon",
+  "match": "Karbi Anglong, Assam"
+ },
+ "Assam|Kokrajhar": {
+  "lat": 26.5986461639404,
+  "lon": 90.21330624150221,
+  "source": "polygon",
+  "match": "Kokrajhar, Assam"
+ },
+ "Assam|Lakhimpur": {
+  "lat": 27.179679870605554,
+  "lon": 94.1948970073957,
+  "source": "polygon",
+  "match": "Lakhimpur, Assam"
+ },
+ "Assam|Nagaon": {
+  "lat": 26.205959320068416,
+  "lon": 92.6556715832501,
+  "source": "polygon",
+  "match": "Nagaon, Assam"
+ },
+ "Assam|Nalbari": {
+  "lat": 26.46371555328372,
+  "lon": 91.40520089188024,
+  "source": "polygon",
+  "match": "Nalbari, Assam"
+ },
+ "Assam|Sivasagar": {
+  "lat": 26.998580932617244,
+  "lon": 94.79859412630333,
+  "source": "polygon",
+  "match": "Sibsagar, Assam"
+ },
+ "Bihar|Bhojpur": {
+  "lat": 25.45697021484372,
+  "lon": 84.55893516567141,
+  "source": "polygon",
+  "match": "Bhojpur, Bihar"
+ },
+ "Assam|Sonitpur": {
+  "lat": 26.767560005188074,
+  "lon": 92.99367095119112,
+  "source": "polygon",
+  "match": "Sonitpur, Assam"
+ },
+ "Assam|Sribhumi": null,
+ "Assam|Tinsukia": {
+  "lat": 27.613209724426383,
+  "lon": 95.55858202868029,
+  "source": "polygon",
+  "match": "Tinsukia, Assam"
+ },
+ "Bihar|Gaya": {
+  "lat": 24.68985462188718,
+  "lon": 85.0106417476806,
+  "source": "polygon",
+  "match": "Gaya, Bihar"
+ },
+ "Bihar|Aurangabad": {
+  "lat": 24.81739616394043,
+  "lon": 84.40736236962847,
+  "source": "polygon",
+  "match": "Aurangabad, Bihar"
+ },
+ "Bihar|Begusarai": {
+  "lat": 25.51208591461176,
+  "lon": 86.0944250738479,
+  "source": "polygon",
+  "match": "Begusarai, Bihar"
+ },
+ "Bihar|Bhagalpur": {
+  "lat": 25.288394927978516,
+  "lon": 87.12999769470852,
+  "source": "polygon",
+  "match": "Bhagalpur, Bihar"
+ },
+ "Bihar|Buxar": {
+  "lat": 25.49620532989502,
+  "lon": 84.09903660992259,
+  "source": "polygon",
+  "match": "Buxar, Bihar"
+ },
+ "Bihar|Darbhanga": {
+  "lat": 26.159826278686637,
+  "lon": 86.01630436902467,
+  "source": "polygon",
+  "match": "Darbhanga, Bihar"
+ },
+ "Bihar|Gopalganj": {
+  "lat": 26.408490180969324,
+  "lon": 84.38097918143202,
+  "source": "polygon",
+  "match": "Gopalganj, Bihar"
+ },
+ "Bihar|Jehanabad": {
+  "lat": 25.158590316772433,
+  "lon": 84.82173300020648,
+  "source": "polygon",
+  "match": "Jehanabad, Bihar"
+ },
+ "Bihar|Jamui": {
+  "lat": 24.75992965698248,
+  "lon": 86.27060910312325,
+  "source": "polygon",
+  "match": "Jamui, Bihar"
+ },
+ "Bihar|Kaimur (Bhabua)": null,
+ "Bihar|Katihar": {
+  "lat": 25.545660018920927,
+  "lon": 87.63769399791619,
+  "source": "polygon",
+  "match": "Katihar, Bihar"
+ },
+ "Bihar|Munger": {
+  "lat": 25.217400550842342,
+  "lon": 86.526263409656,
+  "source": "polygon",
+  "match": "Munger, Bihar"
+ },
+ "Bihar|Khagaria": {
+  "lat": 25.490475654602136,
+  "lon": 86.69613996290798,
+  "source": "polygon",
+  "match": "Khagaria, Bihar"
+ },
+ "Bihar|Kishanganj": {
+  "lat": 26.241809844970845,
+  "lon": 87.90317630853373,
+  "source": "polygon",
+  "match": "Kishanganj, Bihar"
+ },
+ "Bihar|Lakhisarai": {
+  "lat": 25.155335426330623,
+  "lon": 86.18365524147521,
+  "source": "polygon",
+  "match": "Lakhisarai, Bihar"
+ },
+ "Bihar|Madhepura": {
+  "lat": 25.780015945434542,
+  "lon": 86.92953347432488,
+  "source": "polygon",
+  "match": "Madhepura, Bihar"
+ },
+ "Bihar|Madhubani": {
+  "lat": 26.355545043945312,
+  "lon": 86.22204765612193,
+  "source": "polygon",
+  "match": "Madhubani, Bihar"
+ },
+ "Bihar|Muzaffarpur": {
+  "lat": 26.155681610107536,
+  "lon": 85.32108757959722,
+  "source": "polygon",
+  "match": "Muzaffarpur, Bihar"
+ },
+ "Bihar|Patna": {
+  "lat": 25.467749595642175,
+  "lon": 85.19249738017565,
+  "source": "polygon",
+  "match": "Patna, Bihar"
+ },
+ "Bihar|Nalanda": {
+  "lat": 25.20779991149908,
+  "lon": 85.44310642567798,
+  "source": "polygon",
+  "match": "Nalanda, Bihar"
+ },
+ "Bihar|Nawada": {
+  "lat": 24.816146850585966,
+  "lon": 85.51975023335217,
+  "source": "polygon",
+  "match": "Nawada, Bihar"
+ },
+ "Bihar|Pashchim Champaran": {
+  "lat": 27.057893753051957,
+  "lon": 84.32968817220686,
+  "source": "polygon",
+  "match": "Pashchim Champaran, Bihar"
+ },
+ "Bihar|Purbi Champaran": {
+  "lat": 26.64418029785162,
+  "lon": 84.89557783397355,
+  "source": "polygon",
+  "match": "Purba Champaran, Bihar"
+ },
+ "Bihar|Purnia": {
+  "lat": 25.774300575256376,
+  "lon": 87.40840799531361,
+  "source": "polygon",
+  "match": "Purnia, Bihar"
+ },
+ "Bihar|Rohtas": {
+  "lat": 24.95177936553958,
+  "lon": 84.01625621530732,
+  "source": "polygon",
+  "match": "Rohtas, Bihar"
+ },
+ "Bihar|Saharsa": {
+  "lat": 25.836865425109863,
+  "lon": 86.60914767426272,
+  "source": "polygon",
+  "match": "Saharsa, Bihar"
+ },
+ "Bihar|Samastipur": {
+  "lat": 25.780815124511776,
+  "lon": 86.00283444312306,
+  "source": "polygon",
+  "match": "Samastipur, Bihar"
+ },
+ "Bihar|Saran": {
+  "lat": 25.909440040588464,
+  "lon": 84.77149614723044,
+  "source": "polygon",
+  "match": "Saran, Bihar"
+ },
+ "Bihar|Sheikhpura": {
+  "lat": 25.122734069824332,
+  "lon": 85.7751817347461,
+  "source": "polygon",
+  "match": "Sheikhpura, Bihar"
+ },
+ "Bihar|Sheohar": {
+  "lat": 26.471575736999597,
+  "lon": 85.31860410479774,
+  "source": "polygon",
+  "match": "Sheohar, Bihar"
+ },
+ "Bihar|Sitamarhi": {
+  "lat": 26.58690357208266,
+  "lon": 85.58694382504537,
+  "source": "polygon",
+  "match": "Sitamarhi, Bihar"
+ },
+ "Bihar|Siwan": {
+  "lat": 26.137294769287166,
+  "lon": 84.38578285938712,
+  "source": "polygon",
+  "match": "Siwan, Bihar"
+ },
+ "Bihar|Supaul": {
+  "lat": 26.282899856567468,
+  "lon": 86.77965585378928,
+  "source": "polygon",
+  "match": "Supaul, Bihar"
+ },
+ "Bihar|Vaishali": {
+  "lat": 25.738910675048857,
+  "lon": 85.39616774280941,
+  "source": "polygon",
+  "match": "Vaishali, Bihar"
+ },
+ "Chhattisgarh|Bastar": {
+  "lat": 19.398340225219727,
+  "lon": 81.49073388134073,
+  "source": "polygon",
+  "match": "Bastar, Chhattisgarh"
+ },
+ "Chhattisgarh|Bilaspur": {
+  "lat": 22.41495609283453,
+  "lon": 81.82938466654869,
+  "source": "polygon",
+  "match": "Bilaspur, Chhattisgarh"
+ },
+ "Chhattisgarh|Durg": {
+  "lat": 21.185756683349695,
+  "lon": 81.40428484133798,
+  "source": "polygon",
+  "match": "Durg, Chhattisgarh"
+ },
+ "Chhattisgarh|Raipur": {
+  "lat": 20.83949565887454,
+  "lon": 82.12093108923402,
+  "source": "polygon",
+  "match": "Raipur, Chhattisgarh"
+ },
+ "Chhattisgarh|Rajnandgaon": {
+  "lat": 20.97170066833513,
+  "lon": 80.68993014821942,
+  "source": "polygon",
+  "match": "Raj Nandgaon, Chhattisgarh"
+ },
+ "Chhattisgarh|Surguja": {
+  "lat": 23.366180419921903,
+  "lon": 83.34878235731006,
+  "source": "polygon",
+  "match": "Surguja, Chhattisgarh"
+ },
+ "Goa|North Goa": {
+  "lat": 15.527261257171716,
+  "lon": 74.01778929024876,
+  "source": "polygon",
+  "match": "North Goa, Goa"
+ },
+ "Goa|South Goa": {
+  "lat": 15.203635215759363,
+  "lon": 74.12306643367768,
+  "source": "polygon",
+  "match": "South Goa, Goa"
+ },
+ "Gujarat|Ahmedabad": {
+  "lat": 22.767020225524988,
+  "lon": 72.29987798658395,
+  "source": "polygon",
+  "match": "Ahmadabad, Gujarat"
+ },
+ "Gujarat|Amreli": {
+  "lat": 21.41331386566165,
+  "lon": 71.2930502997169,
+  "source": "polygon",
+  "match": "Amreli, Gujarat"
+ },
+ "Gujarat|Banas Kantha": {
+  "lat": 24.268160820007353,
+  "lon": 72.1738709178228,
+  "source": "polygon",
+  "match": "Banas Kantha, Gujarat"
+ },
+ "Gujarat|Bharuch": {
+  "lat": 21.833705902099723,
+  "lon": 72.87674197472572,
+  "source": "polygon",
+  "match": "Bharuch, Gujarat"
+ },
+ "Gujarat|Jamnagar": {
+  "lat": 22.326388359069966,
+  "lon": 70.07052272352323,
+  "source": "polygon",
+  "match": "Jamnagar, Gujarat"
+ },
+ "Gujarat|Bhavnagar": {
+  "lat": 21.687045097351103,
+  "lon": 71.94573321391651,
+  "source": "polygon",
+  "match": "Bhavnagar, Gujarat"
+ },
+ "Gujarat|Dangs": {
+  "lat": 20.75,
+  "lon": 73.75,
+  "match": "The D\u0101ngs, Dang, Gujarat, India",
+  "query": "Dangs district, Gujarat, India",
+  "class": "place",
+  "source": "geocode_in_state"
+ },
+ "Gujarat|Mahesana": {
+  "lat": 23.554332733154325,
+  "lon": 72.40050586262741,
+  "source": "polygon",
+  "match": "Mahesana, Gujarat"
+ },
+ "Gujarat|Gandhinagar": {
+  "lat": 23.22073459625244,
+  "lon": 72.719112742894,
+  "source": "polygon",
+  "match": "Gandhinagar, Gujarat"
+ },
+ "Gujarat|Junagadh": {
+  "lat": 21.193831443786706,
+  "lon": 70.43051333177671,
+  "source": "polygon",
+  "match": "Junagadh, Gujarat"
+ },
+ "Gujarat|Valsad": {
+  "lat": 20.46170520782485,
+  "lon": 73.15796230137347,
+  "source": "polygon",
+  "match": "Valsad, Gujarat"
+ },
+ "Gujarat|Kachchh": {
+  "lat": 23.704405784606934,
+  "lon": 69.80925764713095,
+  "source": "polygon",
+  "match": "Kachchh, Gujarat"
+ },
+ "Gujarat|Kheda": {
+  "lat": 22.89595031738287,
+  "lon": 73.04666054265518,
+  "source": "polygon",
+  "match": "Kheda, Gujarat"
+ },
+ "Gujarat|Panch Mahals": {
+  "lat": 22.876180648803683,
+  "lon": 73.63621038147176,
+  "source": "polygon",
+  "match": "Panch Mahals, Gujarat"
+ },
+ "Haryana|Ambala": {
+  "lat": 30.383301734924316,
+  "lon": 77.0916119466063,
+  "source": "polygon",
+  "match": "Ambala, Haryana"
+ },
+ "Gujarat|Rajkot": {
+  "lat": 22.341094970703182,
+  "lon": 70.78238000392624,
+  "source": "polygon",
+  "match": "Rajkot, Gujarat"
+ },
+ "Gujarat|Sabar Kantha": {
+  "lat": 23.773000717163143,
+  "lon": 73.08925218652595,
+  "source": "polygon",
+  "match": "Sabar Kantha, Gujarat"
+ },
+ "Gujarat|Surat": {
+  "lat": 21.188455581665096,
+  "lon": 73.22623229677811,
+  "source": "polygon",
+  "match": "Surat, Gujarat"
+ },
+ "Haryana|Karnal": {
+  "lat": 29.72817039489763,
+  "lon": 76.90178459290563,
+  "source": "polygon",
+  "match": "Karnal, Haryana"
+ },
+ "Gujarat|Surendranagar": {
+  "lat": 22.81311988830572,
+  "lon": 71.50653835019065,
+  "source": "polygon",
+  "match": "Surendranagar, Gujarat"
+ },
+ "Gujarat|Vadodara": {
+  "lat": 22.315510749816895,
+  "lon": 73.35829317350259,
+  "source": "polygon",
+  "match": "Vadodara, Gujarat"
+ },
+ "Haryana|Bhiwani": {
+  "lat": 28.729220390319824,
+  "lon": 75.95773149468417,
+  "source": "polygon",
+  "match": "Bhiwani, Haryana"
+ },
+ "Haryana|Faridabad": {
+  "lat": 28.170764923095703,
+  "lon": 77.3323260607732,
+  "source": "polygon",
+  "match": "Faridabad, Haryana"
+ },
+ "Haryana|Fatehabad": {
+  "lat": 29.533843994140625,
+  "lon": 75.56284993546485,
+  "source": "polygon",
+  "match": "Fatehabad, Haryana"
+ },
+ "Haryana|Gurugram": {
+  "lat": 28.098846435546932,
+  "lon": 77.03910897498616,
+  "source": "polygon",
+  "match": "Gurgaon, Haryana"
+ },
+ "Haryana|Hisar": {
+  "lat": 29.245285034179773,
+  "lon": 75.80083998678825,
+  "source": "polygon",
+  "match": "Hisar, Haryana"
+ },
+ "Haryana|Jhajjar": {
+  "lat": 28.595626831054688,
+  "lon": 76.63984781566278,
+  "source": "polygon",
+  "match": "Jhajjar, Haryana"
+ },
+ "Haryana|Jind": {
+  "lat": 29.4590806961061,
+  "lon": 76.36270059563046,
+  "source": "polygon",
+  "match": "Jind, Haryana"
+ },
+ "Haryana|Kaithal": {
+  "lat": 29.858975410461426,
+  "lon": 76.45069263727038,
+  "source": "polygon",
+  "match": "Kaithal, Haryana"
+ },
+ "Haryana|Kurukshetra": {
+  "lat": 30.060470581054858,
+  "lon": 76.8015161317751,
+  "source": "polygon",
+  "match": "Kurukshetra, Haryana"
+ },
+ "Haryana|Mahendragarh": {
+  "lat": 28.13646030426034,
+  "lon": 76.16356756110602,
+  "source": "polygon",
+  "match": "Mahendragarh, Haryana"
+ },
+ "Haryana|Panchkula": {
+  "lat": 30.72717571258545,
+  "lon": 76.96532582893026,
+  "source": "polygon",
+  "match": "Panchkula, Haryana"
+ },
+ "Haryana|Panipat": {
+  "lat": 29.31742000579834,
+  "lon": 76.89019971382588,
+  "source": "polygon",
+  "match": "Panipat, Haryana"
+ },
+ "Haryana|Rewari": {
+  "lat": 28.180046081543082,
+  "lon": 76.56115735376014,
+  "source": "polygon",
+  "match": "Rewari, Haryana"
+ },
+ "Haryana|Rohtak": {
+  "lat": 28.88802051544198,
+  "lon": 76.54926018416825,
+  "source": "polygon",
+  "match": "Rohtak, Haryana"
+ },
+ "Haryana|Sirsa": {
+  "lat": 29.618315696716394,
+  "lon": 74.88753684535,
+  "source": "polygon",
+  "match": "Sirsa, Haryana"
+ },
+ "Haryana|Sonipat": {
+  "lat": 29.050089836120577,
+  "lon": 76.90183153882269,
+  "source": "polygon",
+  "match": "Sonepat, Haryana"
+ },
+ "Haryana|Yamunanagar": {
+  "lat": 30.264811515808105,
+  "lon": 77.32126448125936,
+  "source": "polygon",
+  "match": "Yamuna Nagar, Haryana"
+ },
+ "Jammu And Kashmir|Anantnag": {
+  "lat": 33.73068,
+  "lon": 75.15418,
+  "match": "Anantnag, Anantnag, Jammu and Kashmir",
+  "query": "open-meteo:Anantnag",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Baramulla": {
+  "lat": 34.1774032,
+  "lon": 74.3150048,
+  "match": "Baramulla, Jammu and Kashmir, India",
+  "query": "Baramulla district, Jammu And Kashmir, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Budgam": {
+  "lat": 33.9098746,
+  "lon": 74.6270357,
+  "match": "Budgam, Jammu and Kashmir, India",
+  "query": "Budgam district, Jammu And Kashmir, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Doda": {
+  "lat": 33.548290252685604,
+  "lon": 76.04939009600969,
+  "source": "polygon",
+  "match": "Doda, Jammu and Kashmir"
+ },
+ "Jammu And Kashmir|Jammu": {
+  "lat": 32.729570388793945,
+  "lon": 74.94973213556585,
+  "source": "polygon",
+  "match": "Jammu, Jammu and Kashmir"
+ },
+ "Jammu And Kashmir|Kathua": {
+  "lat": 32.57139015197757,
+  "lon": 75.62762376266903,
+  "source": "polygon",
+  "match": "Kathua, Jammu and Kashmir"
+ },
+ "Jammu And Kashmir|Kupwara": {
+  "lat": 34.52856,
+  "lon": 74.26396,
+  "match": "Kopawor, Kupwara District, Jammu and Kashmir",
+  "query": "open-meteo:Kupwara",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Poonch": {
+  "lat": 33.77033,
+  "lon": 74.09254,
+  "match": "P\u016bnch, Poonch District, Jammu and Kashmir",
+  "query": "open-meteo:Poonch",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Pulwama": {
+  "lat": 33.83992958068848,
+  "lon": 75.08247133339597,
+  "source": "polygon",
+  "match": "Pulwama, Jammu and Kashmir"
+ },
+ "Jammu And Kashmir|Rajouri": {
+  "lat": 33.264661788940515,
+  "lon": 74.42914663366619,
+  "source": "polygon",
+  "match": "Rajauri, Jammu and Kashmir"
+ },
+ "Jammu And Kashmir|Srinagar": {
+  "lat": 34.236860275268526,
+  "lon": 75.07824740583368,
+  "source": "polygon",
+  "match": "Srinagar, Jammu and Kashmir"
+ },
+ "Jammu And Kashmir|Udhampur": {
+  "lat": 33.07809829711917,
+  "lon": 75.05947251966194,
+  "source": "polygon",
+  "match": "Udhampur, Jammu and Kashmir"
+ },
+ "Jharkhand|Bokaro": {
+  "lat": 23.684510231018237,
+  "lon": 85.99226042033327,
+  "source": "polygon",
+  "match": "Bokaro, Jharkhand"
+ },
+ "Jharkhand|Chatra": {
+  "lat": 24.106639862060604,
+  "lon": 84.86056460502392,
+  "source": "polygon",
+  "match": "Chatra, Jharkhand"
+ },
+ "Jharkhand|Garhwa": {
+  "lat": 24.056290626525907,
+  "lon": 83.6486600729215,
+  "source": "polygon",
+  "match": "Garhwa, Jharkhand"
+ },
+ "Jharkhand|Deoghar": {
+  "lat": 24.342750549316435,
+  "lon": 86.70789786376871,
+  "source": "polygon",
+  "match": "Deoghar, Jharkhand"
+ },
+ "Jharkhand|Dhanbad": {
+  "lat": 23.844035148620605,
+  "lon": 86.4578000267613,
+  "source": "polygon",
+  "match": "Dhanbad, Jharkhand"
+ },
+ "Jharkhand|Dumka": {
+  "lat": 24.310596466064567,
+  "lon": 87.29925124248857,
+  "source": "polygon",
+  "match": "Dumka, Jharkhand"
+ },
+ "Jharkhand|East Singhbum": null,
+ "Jharkhand|Giridih": {
+  "lat": 24.333000183105497,
+  "lon": 86.15855976167127,
+  "source": "polygon",
+  "match": "Giridih, Jharkhand"
+ },
+ "Jharkhand|Godda": {
+  "lat": 24.868195533752527,
+  "lon": 87.30593685508325,
+  "source": "polygon",
+  "match": "Godda, Jharkhand"
+ },
+ "Jharkhand|Gumla": {
+  "lat": 23.160340309143123,
+  "lon": 84.45935635579893,
+  "source": "polygon",
+  "match": "Gumla, Jharkhand"
+ },
+ "Jharkhand|Hazaribagh": {
+  "lat": 23.973814010620146,
+  "lon": 85.5605199414754,
+  "source": "polygon",
+  "match": "Hazaribag, Jharkhand"
+ },
+ "Jharkhand|Koderma": {
+  "lat": 24.55866050720215,
+  "lon": 85.66865558849558,
+  "source": "polygon",
+  "match": "Koderma, Jharkhand"
+ },
+ "Karnataka|Kolar": {
+  "lat": 13.349225997924918,
+  "lon": 78.0616617239133,
+  "source": "polygon",
+  "match": "Kolar, Karnataka"
+ },
+ "Jharkhand|Lohardaga": {
+  "lat": 23.454845428466882,
+  "lon": 84.67671264911105,
+  "source": "polygon",
+  "match": "Lohardaga, Jharkhand"
+ },
+ "Jharkhand|Pakur": {
+  "lat": 24.531291007995662,
+  "lon": 87.59465521950267,
+  "source": "polygon",
+  "match": "Pakur, Jharkhand"
+ },
+ "Jharkhand|Palamu": {
+  "lat": 24.185559272766113,
+  "lon": 84.21859712558906,
+  "source": "polygon",
+  "match": "Palamu, Jharkhand"
+ },
+ "Jharkhand|Ranchi": {
+  "lat": 23.124395370483455,
+  "lon": 85.37474945432234,
+  "source": "polygon",
+  "match": "Ranchi, Jharkhand"
+ },
+ "Jharkhand|Sahebganj": {
+  "lat": 25.04258060455325,
+  "lon": 87.67956685421686,
+  "source": "polygon",
+  "match": "Sahibganj, Jharkhand"
+ },
+ "Karnataka|Mysuru": {
+  "lat": 12.199440479278593,
+  "lon": 76.6034494402511,
+  "source": "polygon",
+  "match": "Mysore, Karnataka"
+ },
+ "Jharkhand|West Singhbhum": {
+  "lat": 22.4282857,
+  "lon": 85.5317483,
+  "match": "West Singhbhum, Jharkhand, India",
+  "query": "West Singhbhum district, Jharkhand, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Karnataka|Ballari": {
+  "lat": 15.19032526016241,
+  "lon": 76.7041253879303,
+  "source": "polygon",
+  "match": "Bellary, Karnataka"
+ },
+ "Karnataka|Belagavi": {
+  "lat": 16.167626380920467,
+  "lon": 74.89222015853913,
+  "source": "polygon",
+  "match": "Belgaum, Karnataka"
+ },
+ "Karnataka|Bengaluru Rural": {
+  "lat": 12.865640163421688,
+  "lon": 77.23232228665702,
+  "source": "polygon",
+  "match": "Bangalore Rural, Karnataka"
+ },
+ "Karnataka|Bengaluru Urban": {
+  "lat": 12.94209003448492,
+  "lon": 77.54564436475121,
+  "source": "polygon",
+  "match": "Bangalore Urban, Karnataka"
+ },
+ "Karnataka|Bidar": {
+  "lat": 18.014089584350586,
+  "lon": 77.25278719699543,
+  "source": "polygon",
+  "match": "Bidar, Karnataka"
+ },
+ "Karnataka|Chikkamagaluru": {
+  "lat": 13.418790340423584,
+  "lon": 75.64361832415021,
+  "source": "polygon",
+  "match": "Chikmagalur, Karnataka"
+ },
+ "Karnataka|Chitradurga": {
+  "lat": 14.286314964294547,
+  "lon": 76.52631124611486,
+  "source": "polygon",
+  "match": "Chitradurga, Karnataka"
+ },
+ "Karnataka|Dakshina Kannada": {
+  "lat": 12.82256174087533,
+  "lon": 75.22567198306398,
+  "source": "polygon",
+  "match": "Dakshin Kannad, Karnataka"
+ },
+ "Karnataka|Dharwad": {
+  "lat": 15.357260704040527,
+  "lon": 75.1436034007071,
+  "source": "polygon",
+  "match": "Dharwad, Karnataka"
+ },
+ "Karnataka|Hassan": {
+  "lat": 13.022085189819421,
+  "lon": 76.16773084461305,
+  "source": "polygon",
+  "match": "Hassan, Karnataka"
+ },
+ "Karnataka|Kalaburagi": {
+  "lat": 16.98404026031497,
+  "lon": 76.95563368730157,
+  "source": "polygon",
+  "match": "Gulbarga, Karnataka"
+ },
+ "Karnataka|Kodagu": {
+  "lat": 12.37706470489502,
+  "lon": 75.66416369683205,
+  "source": "polygon",
+  "match": "Kodagu, Karnataka"
+ },
+ "Karnataka|Mandya": {
+  "lat": 12.635251522064209,
+  "lon": 76.71916595852437,
+  "source": "polygon",
+  "match": "Mandya, Karnataka"
+ },
+ "Karnataka|Raichur": {
+  "lat": 16.046020507812585,
+  "lon": 76.90142569314303,
+  "source": "polygon",
+  "match": "Raichur, Karnataka"
+ },
+ "Karnataka|Shivamogga": {
+  "lat": 14.050805568695068,
+  "lon": 75.18355408808463,
+  "source": "polygon",
+  "match": "Shimoga, Karnataka"
+ },
+ "Karnataka|Tumakuru": {
+  "lat": 13.413790702819938,
+  "lon": 76.87622274528215,
+  "source": "polygon",
+  "match": "Tumkur, Karnataka"
+ },
+ "Karnataka|Uttara Kannada": {
+  "lat": 14.726238250732507,
+  "lon": 74.64743790762508,
+  "source": "polygon",
+  "match": "Uttar Kannand, Karnataka"
+ },
+ "Karnataka|Vijayapura": {
+  "lat": 16.813144683837976,
+  "lon": 75.88272176971574,
+  "source": "polygon",
+  "match": "Bijapur, Karnataka"
+ },
+ "Kerala|Alappuzha": {
+  "lat": 9.495245456695585,
+  "lon": 76.40037074439545,
+  "source": "polygon",
+  "match": "Alappuzha, Kerala"
+ },
+ "Kerala|Ernakulam": {
+  "lat": 10.042645454406795,
+  "lon": 76.511577574147,
+  "source": "polygon",
+  "match": "Ernakulam, Kerala"
+ },
+ "Kerala|Idukki": {
+  "lat": 9.801821231842041,
+  "lon": 76.98910540579541,
+  "source": "polygon",
+  "match": "Idukki, Kerala"
+ },
+ "Kerala|Kannur": {
+  "lat": 11.99002790451047,
+  "lon": 75.55697777868735,
+  "source": "polygon",
+  "match": "Kannur, Kerala"
+ },
+ "Kerala|Kasaragod": {
+  "lat": 12.427304744720516,
+  "lon": 75.18995639456489,
+  "source": "polygon",
+  "match": "Kasaragod, Kerala"
+ },
+ "Kerala|Kollam": {
+  "lat": 8.979434967041044,
+  "lon": 76.8420855857317,
+  "source": "polygon",
+  "match": "Kollam, Kerala"
+ },
+ "Kerala|Kottayam": {
+  "lat": 9.63250064849862,
+  "lon": 76.66879542236089,
+  "source": "polygon",
+  "match": "Kottayam, Kerala"
+ },
+ "Kerala|Kozhikode": {
+  "lat": 11.461742877960319,
+  "lon": 75.87996452988898,
+  "source": "polygon",
+  "match": "Kozhikode, Kerala"
+ },
+ "Kerala|Malappuram": {
+  "lat": 11.096431255340718,
+  "lon": 76.10441762744435,
+  "source": "polygon",
+  "match": "Malappuram, Kerala"
+ },
+ "Kerala|Palakkad": {
+  "lat": 10.783686637878475,
+  "lon": 76.4674364412783,
+  "source": "polygon",
+  "match": "Palakkad, Kerala"
+ },
+ "Kerala|Pathanamthitta": {
+  "lat": 9.270365238189726,
+  "lon": 76.95744046099205,
+  "source": "polygon",
+  "match": "Pattanamtitta, Kerala"
+ },
+ "Kerala|Thiruvananthapuram": {
+  "lat": 8.626305580139189,
+  "lon": 77.00247314793492,
+  "source": "polygon",
+  "match": "Thiruvananthapuram, Kerala"
+ },
+ "Maharashtra|Pune": {
+  "lat": 18.64738941192627,
+  "lon": 73.94053562361188,
+  "source": "polygon",
+  "match": "Pune, Maharashtra"
+ },
+ "Kerala|Thrissur": {
+  "lat": 10.469025611877498,
+  "lon": 76.27676759756453,
+  "source": "polygon",
+  "match": "Thrissur, Kerala"
+ },
+ "Kerala|Wayanad": {
+  "lat": 11.709080219268856,
+  "lon": 76.1165054542091,
+  "source": "polygon",
+  "match": "Wayanad, Kerala"
+ },
+ "Ladakh|Kargil": {
+  "lat": 33.75059509277341,
+  "lon": 76.83714394320137,
+  "source": "polygon",
+  "match": "Kargil, Jammu and Kashmir"
+ },
+ "Ladakh|Leh Ladakh": null,
+ "Madhya Pradesh|Balaghat": {
+  "lat": 21.85371112823492,
+  "lon": 80.30986136833556,
+  "source": "polygon",
+  "match": "Balaghat, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Betul": {
+  "lat": 21.88150119781494,
+  "lon": 77.87331462873382,
+  "source": "polygon",
+  "match": "Betul, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Bhind": {
+  "lat": 26.358740806579675,
+  "lon": 78.67566667590856,
+  "source": "polygon",
+  "match": "Bhind, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Bhopal": {
+  "lat": 23.478590965271025,
+  "lon": 77.39677488119892,
+  "source": "polygon",
+  "match": "Bhopal, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Chhatarpur": {
+  "lat": 24.77721309661868,
+  "lon": 79.67429229794672,
+  "source": "polygon",
+  "match": "Chhatarpur, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Chhindwara": {
+  "lat": 22.178639411926355,
+  "lon": 78.80096322785064,
+  "source": "polygon",
+  "match": "Chhindwara, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Damoh": {
+  "lat": 23.804285049438533,
+  "lon": 79.54003339695339,
+  "source": "polygon",
+  "match": "Damoh, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Datia": {
+  "lat": 25.929795265197697,
+  "lon": 78.6556600039078,
+  "source": "polygon",
+  "match": "Datia, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Dewas": {
+  "lat": 22.814860343933162,
+  "lon": 76.28394164386552,
+  "source": "polygon",
+  "match": "Dewas, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Dhar": {
+  "lat": 22.575881004333553,
+  "lon": 75.21713546846155,
+  "source": "polygon",
+  "match": "Dhar, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Guna": {
+  "lat": 24.506484985351676,
+  "lon": 77.2525869045046,
+  "source": "polygon",
+  "match": "Guna, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Gwalior": {
+  "lat": 26.01538467407238,
+  "lon": 78.12803727669194,
+  "source": "polygon",
+  "match": "Gwalior, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Indore": {
+  "lat": 22.719341278076314,
+  "lon": 75.80308363013557,
+  "source": "polygon",
+  "match": "Indore, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Jabalpur": {
+  "lat": 23.147280693054228,
+  "lon": 79.8094068799681,
+  "source": "polygon",
+  "match": "Jabalpur, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Jhabua": {
+  "lat": 22.61249542236331,
+  "lon": 74.51675364326698,
+  "source": "polygon",
+  "match": "Jhabua, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Khandwa (East Nimar)": null,
+ "Madhya Pradesh|Khargone (West Nimar)": {
+  "lat": 21.825599,
+  "lon": 75.614182,
+  "match": "Khargone, Khargone Tahsil, Khargone, Madhya Pradesh, 451001, India",
+  "query": "Khargone (West Nimar) district, Madhya Pradesh, India",
+  "class": "place",
+  "source": "geocode_in_state"
+ },
+ "Madhya Pradesh|Mandla": {
+  "lat": 22.697300910949735,
+  "lon": 80.57276888330844,
+  "source": "polygon",
+  "match": "Mandla, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Mandsaur": {
+  "lat": 24.279670715332117,
+  "lon": 75.37610272927594,
+  "source": "polygon",
+  "match": "Mandsaur, Madhya Pradesh"
+ },
+ "Maharashtra|Ratnagiri": {
+  "lat": 17.27500534057623,
+  "lon": 73.4480644854305,
+  "source": "polygon",
+  "match": "Ratnagiri, Maharashtra"
+ },
+ "Madhya Pradesh|Morena": {
+  "lat": 26.389214515686206,
+  "lon": 77.85027074479832,
+  "source": "polygon",
+  "match": "Morena, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Narmadapuram": {
+  "lat": 22.6002833,
+  "lon": 77.9269848,
+  "match": "Narmadapuram, Madhya Pradesh, India",
+  "query": "Narmadapuram district, Madhya Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Madhya Pradesh|Narsimhapur": {
+  "lat": 22.916667,
+  "lon": 79.166667,
+  "match": "Narsimhapur, Narsinghpur, Madhya Pradesh, 487110, India",
+  "query": "Narsimhapur district, Madhya Pradesh, India",
+  "class": "place",
+  "source": "geocode_in_state"
+ },
+ "Madhya Pradesh|Panna": {
+  "lat": 24.453564643859863,
+  "lon": 80.14073394050058,
+  "source": "polygon",
+  "match": "Panna, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Raisen": {
+  "lat": 23.270144462585506,
+  "lon": 78.17096683830977,
+  "source": "polygon",
+  "match": "Raisen, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Rajgarh": {
+  "lat": 23.8787260055542,
+  "lon": 76.77197324120132,
+  "source": "polygon",
+  "match": "Rajgarh, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Ratlam": {
+  "lat": 23.502100944519015,
+  "lon": 74.95830813868574,
+  "source": "polygon",
+  "match": "Ratlam, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Rewa": {
+  "lat": 24.759078979492188,
+  "lon": 81.64400395705363,
+  "source": "polygon",
+  "match": "Rewa, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Sagar": {
+  "lat": 23.803524971008386,
+  "lon": 78.7527196034165,
+  "source": "polygon",
+  "match": "Sagar, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Satna": {
+  "lat": 24.57304477691659,
+  "lon": 80.80204549174718,
+  "source": "polygon",
+  "match": "Satna, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Sehore": {
+  "lat": 23.126529693603544,
+  "lon": 77.07880847092349,
+  "source": "polygon",
+  "match": "Sehore, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Seoni": {
+  "lat": 22.276051521301383,
+  "lon": 79.71572258247696,
+  "source": "polygon",
+  "match": "Seoni, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Shahdol": {
+  "lat": 23.46691513061529,
+  "lon": 81.54488546186283,
+  "source": "polygon",
+  "match": "Shahdol, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Shajapur": {
+  "lat": 23.712210655212573,
+  "lon": 76.12548564679962,
+  "source": "polygon",
+  "match": "Shajapur, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Shivpuri": {
+  "lat": 25.379804611206055,
+  "lon": 77.82794409699204,
+  "source": "polygon",
+  "match": "Shivpuri, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Sidhi": {
+  "lat": 24.24798488616952,
+  "lon": 82.11194524091934,
+  "source": "polygon",
+  "match": "Sidhi, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Tikamgarh": {
+  "lat": 25.00769042968747,
+  "lon": 78.9801616333649,
+  "source": "polygon",
+  "match": "Tikamgarh, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Ujjain": {
+  "lat": 23.291234970092773,
+  "lon": 75.628758172609,
+  "source": "polygon",
+  "match": "Ujjain, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Vidisha": {
+  "lat": 23.84880542755124,
+  "lon": 77.82954292017027,
+  "source": "polygon",
+  "match": "Vidisha, Madhya Pradesh"
+ },
+ "Maharashtra|Ahilyanagar": {
+  "lat": 19.1627725,
+  "lon": 74.8580243,
+  "match": "Ahilyanagar District, Maharashtra, India",
+  "query": "Ahilyanagar district, Maharashtra, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Maharashtra|Akola": {
+  "lat": 20.756246566772518,
+  "lon": 77.16376902130527,
+  "source": "polygon",
+  "match": "Akola, Maharashtra"
+ },
+ "Maharashtra|Amravati": {
+  "lat": 21.16292667388919,
+  "lon": 77.63628664602871,
+  "source": "polygon",
+  "match": "Amravati, Maharashtra"
+ },
+ "Maharashtra|Beed": {
+  "lat": 18.98921,
+  "lon": 75.75634,
+  "match": "Beed, Beed District, Maharashtra",
+  "query": "open-meteo:Beed",
+  "source": "geocode_in_state"
+ },
+ "Nagaland|Wokha": {
+  "lat": 26.236186027526912,
+  "lon": 94.20439041173904,
+  "source": "polygon",
+  "match": "Wokha, Nagaland"
+ },
+ "Maharashtra|Bhandara": {
+  "lat": 21.128655433654757,
+  "lon": 79.78639682643652,
+  "source": "polygon",
+  "match": "Bhandara, Maharashtra"
+ },
+ "Maharashtra|Buldhana": {
+  "lat": 20.578903198242244,
+  "lon": 76.39787582507509,
+  "source": "polygon",
+  "match": "Buldana, Maharashtra"
+ },
+ "Maharashtra|Chandrapur": {
+  "lat": 20.0948352813721,
+  "lon": 79.49813401184491,
+  "source": "polygon",
+  "match": "Chandrapur, Maharashtra"
+ },
+ "Maharashtra|Chhatrapati Sambhajinagar": {
+  "lat": 20.0224932,
+  "lon": 75.1515442,
+  "match": "Chhatrapati Sambhajinagar, Maharashtra, India",
+  "query": "Chhatrapati Sambhajinagar district, Maharashtra, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Maharashtra|Dharashiv": {
+  "lat": 18.169844,
+  "lon": 76.1179632,
+  "match": "Dharashiv, Maharashtra, India",
+  "query": "Dharashiv district, Maharashtra, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Maharashtra|Dhule": {
+  "lat": 21.135440826416044,
+  "lon": 74.48511078622717,
+  "source": "polygon",
+  "match": "Dhule, Maharashtra"
+ },
+ "Maharashtra|Gadchiroli": {
+  "lat": 19.73677062988284,
+  "lon": 80.18102062065063,
+  "source": "polygon",
+  "match": "Garhchiroli, Maharashtra"
+ },
+ "Maharashtra|Jalgaon": {
+  "lat": 20.853770256042594,
+  "lon": 75.5321110712829,
+  "source": "polygon",
+  "match": "Jalgaon, Maharashtra"
+ },
+ "Maharashtra|Jalna": {
+  "lat": 19.965606689453182,
+  "lon": 75.8273420992586,
+  "source": "polygon",
+  "match": "Jalna, Maharashtra"
+ },
+ "Maharashtra|Kolhapur": {
+  "lat": 16.4660654067994,
+  "lon": 74.09593582673651,
+  "source": "polygon",
+  "match": "Kolhapur, Maharashtra"
+ },
+ "Maharashtra|Latur": {
+  "lat": 18.351910591125545,
+  "lon": 76.75959729249041,
+  "source": "polygon",
+  "match": "Latur, Maharashtra"
+ },
+ "Odisha|Balangir": {
+  "lat": 20.608809471130428,
+  "lon": 83.1625140854053,
+  "source": "polygon",
+  "match": "Bolangir, Orissa"
+ },
+ "Maharashtra|Mumbai": {
+  "lat": 19.054999,
+  "lon": 72.8692035,
+  "match": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+  "query": "Mumbai, Maharashtra, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Maharashtra|Nagpur": {
+  "lat": 21.14766502380371,
+  "lon": 79.01059895244573,
+  "source": "polygon",
+  "match": "Nagpur, Maharashtra"
+ },
+ "Maharashtra|Nanded": {
+  "lat": 19.094230651855526,
+  "lon": 77.48032917561028,
+  "source": "polygon",
+  "match": "Nanded, Maharashtra"
+ },
+ "Maharashtra|Nashik": {
+  "lat": 20.222620010375977,
+  "lon": 74.11385821927186,
+  "source": "polygon",
+  "match": "Nashik, Maharashtra"
+ },
+ "Maharashtra|Parbhani": {
+  "lat": 19.3025102615357,
+  "lon": 76.56489551703092,
+  "source": "polygon",
+  "match": "Parbhani, Maharashtra"
+ },
+ "Maharashtra|Raigad": {
+  "lat": 18.4928092,
+  "lon": 73.138071,
+  "match": "Raigad, Maharashtra, India",
+  "query": "Raigad district, Maharashtra, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Maharashtra|Sangli": {
+  "lat": 17.170584678649988,
+  "lon": 74.59376090949849,
+  "source": "polygon",
+  "match": "Sangli, Maharashtra"
+ },
+ "Maharashtra|Satara": {
+  "lat": 17.641619682312125,
+  "lon": 74.30390830057611,
+  "source": "polygon",
+  "match": "Satara, Maharashtra"
+ },
+ "Maharashtra|Sindhudurg": {
+  "lat": 16.11934947967532,
+  "lon": 73.65633192248475,
+  "source": "polygon",
+  "match": "Sindhudurg, Maharashtra"
+ },
+ "Maharashtra|Solapur": {
+  "lat": 17.83623123168948,
+  "lon": 75.29955743051875,
+  "source": "polygon",
+  "match": "Solapur, Maharashtra"
+ },
+ "Maharashtra|Thane": {
+  "lat": 19.67208671569827,
+  "lon": 73.13188261526724,
+  "source": "polygon",
+  "match": "Thane, Maharashtra"
+ },
+ "Maharashtra|Wardha": {
+  "lat": 20.815335273742733,
+  "lon": 78.60712222801158,
+  "source": "polygon",
+  "match": "Wardha, Maharashtra"
+ },
+ "Maharashtra|Yavatmal": {
+  "lat": 20.057748794555692,
+  "lon": 78.34639747516033,
+  "source": "polygon",
+  "match": "Yavatmal, Maharashtra"
+ },
+ "Manipur|Bishnupur": {
+  "lat": 24.53597068786621,
+  "lon": 93.80420249939486,
+  "source": "polygon",
+  "match": "Bishnupur, Manipur"
+ },
+ "Manipur|Chandel": {
+  "lat": 24.265915870666532,
+  "lon": 94.11203281102553,
+  "source": "polygon",
+  "match": "Chandel, Manipur"
+ },
+ "Manipur|Churachandpur": {
+  "lat": 24.328663825988883,
+  "lon": 93.44243305068537,
+  "source": "polygon",
+  "match": "Churachandpur, Manipur"
+ },
+ "Manipur|Imphal East": {
+  "lat": 24.8326698,
+  "lon": 94.0168859,
+  "match": "Imphal East, Manipur, India",
+  "query": "Imphal East district, Manipur, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Manipur|Imphal West": {
+  "lat": 24.7590802,
+  "lon": 93.8617365,
+  "match": "Imphal West, Manipur, India",
+  "query": "Imphal West district, Manipur, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Manipur|Senapati": {
+  "lat": 25.125373840332202,
+  "lon": 93.96814879241543,
+  "source": "polygon",
+  "match": "Senapati, Manipur"
+ },
+ "Manipur|Tamenglong": {
+  "lat": 24.974235534668054,
+  "lon": 93.52488434992101,
+  "source": "polygon",
+  "match": "Tamenglong, Manipur"
+ },
+ "Manipur|Thoubal": {
+  "lat": 24.482554435730037,
+  "lon": 93.92548017469406,
+  "source": "polygon",
+  "match": "Thoubal, Manipur"
+ },
+ "Manipur|Ukhrul": {
+  "lat": 25.096016883850154,
+  "lon": 94.4380612802135,
+  "source": "polygon",
+  "match": "Ukhrul, Manipur"
+ },
+ "Meghalaya|East Garo Hills": {
+  "lat": 25.720154762268095,
+  "lon": 90.6970850031356,
+  "source": "polygon",
+  "match": "East Garo Hills, Meghalaya"
+ },
+ "Meghalaya|East Jaintia Hills": {
+  "lat": 25.395805358886776,
+  "lon": 92.40262287448368,
+  "source": "polygon",
+  "match": "Jaintia Hills, Meghalaya"
+ },
+ "Meghalaya|Ri Bhoi": {
+  "lat": 25.881285667419462,
+  "lon": 91.86139292404428,
+  "source": "polygon",
+  "match": "Ri-Bhoi, Meghalaya"
+ },
+ "Meghalaya|East Khasi Hills": {
+  "lat": 25.389345169067496,
+  "lon": 91.82573586743177,
+  "source": "polygon",
+  "match": "East Khasi Hills, Meghalaya"
+ },
+ "Meghalaya|South Garo Hills": {
+  "lat": 25.33544826507577,
+  "lon": 90.56817132639085,
+  "source": "polygon",
+  "match": "South Garo Hills, Meghalaya"
+ },
+ "Meghalaya|West Garo Hills": {
+  "lat": 25.577945709228544,
+  "lon": 90.19013553710123,
+  "source": "polygon",
+  "match": "West Garo Hills, Meghalaya"
+ },
+ "Meghalaya|West Khasi Hills": {
+  "lat": 25.519104957580595,
+  "lon": 91.17047296703387,
+  "source": "polygon",
+  "match": "West Khasi Hills, Meghalaya"
+ },
+ "Mizoram|Aizawl": {
+  "lat": 23.85278415679926,
+  "lon": 92.90049316392751,
+  "source": "polygon",
+  "match": "Aizawl, Mizoram"
+ },
+ "Mizoram|Champhai": {
+  "lat": 23.593959808349666,
+  "lon": 93.23408715739782,
+  "source": "polygon",
+  "match": "Champhai, Mizoram"
+ },
+ "Mizoram|Kolasib": {
+  "lat": 24.225350379943876,
+  "lon": 92.72113997434373,
+  "source": "polygon",
+  "match": "Kolasib, Mizoram"
+ },
+ "Mizoram|Lunglei": {
+  "lat": 22.970665931701717,
+  "lon": 92.76328139697182,
+  "source": "polygon",
+  "match": "Lunglei, Mizoram"
+ },
+ "Nagaland|Kohima": {
+  "lat": 25.6139688491821,
+  "lon": 93.81141775072763,
+  "source": "polygon",
+  "match": "Kohima, Nagaland"
+ },
+ "Nagaland|Mokokchung": {
+  "lat": 26.465855598449735,
+  "lon": 94.51083963521779,
+  "source": "polygon",
+  "match": "Mokokchung, Nagaland"
+ },
+ "Nagaland|Mon": {
+  "lat": 26.67382526397705,
+  "lon": 95.002860612331,
+  "source": "polygon",
+  "match": "Mon, Nagaland"
+ },
+ "Nagaland|Phek": {
+  "lat": 25.662300109863338,
+  "lon": 94.37979840043421,
+  "source": "polygon",
+  "match": "Phek, Nagaland"
+ },
+ "Nagaland|Tuensang": {
+  "lat": 26.191198348999137,
+  "lon": 94.91196857616379,
+  "source": "polygon",
+  "match": "Tuensang, Nagaland"
+ },
+ "Nagaland|Zunheboto": {
+  "lat": 26.040466308593864,
+  "lon": 94.52822238404167,
+  "source": "polygon",
+  "match": "Zunheboto, Nagaland"
+ },
+ "Odisha|Angul": {
+  "lat": 21.10952663421628,
+  "lon": 84.95692666449142,
+  "source": "polygon",
+  "match": "Angul, Orissa"
+ },
+ "Odisha|Balasore": {
+  "lat": 21.49266,
+  "lon": 86.93348,
+  "match": "Balasore, Balasore District, Odisha",
+  "query": "open-meteo:Balasore",
+  "source": "geocode_in_state"
+ },
+ "Odisha|Bargarh": {
+  "lat": 21.205450057983484,
+  "lon": 83.5524245446464,
+  "source": "polygon",
+  "match": "Baragarh, Orissa"
+ },
+ "Odisha|Bhadrak": {
+  "lat": 20.955590248108024,
+  "lon": 86.59545271043666,
+  "source": "polygon",
+  "match": "Bhadrak, Orissa"
+ },
+ "Odisha|Boudh": {
+  "lat": 20.652785301208553,
+  "lon": 83.99737109369627,
+  "source": "polygon",
+  "match": "Boudh, Orissa"
+ },
+ "Odisha|Cuttack": {
+  "lat": 20.36549568176281,
+  "lon": 85.44276665872499,
+  "source": "polygon",
+  "match": "Cuttack, Orissa"
+ },
+ "Odisha|Deogarh": {
+  "lat": 21.421894073486413,
+  "lon": 84.73889566577293,
+  "source": "polygon",
+  "match": "Deogarh, Orissa"
+ },
+ "Odisha|Dhenkanal": {
+  "lat": 20.821485519409237,
+  "lon": 85.60508093563315,
+  "source": "polygon",
+  "match": "Dhenkanal, Orissa"
+ },
+ "Odisha|Gajapati": {
+  "lat": 19.185829162597656,
+  "lon": 84.18116270831032,
+  "source": "polygon",
+  "match": "Gajapati, Orissa"
+ },
+ "Odisha|Ganjam": {
+  "lat": 19.62833404541027,
+  "lon": 84.69958410216691,
+  "source": "polygon",
+  "match": "Ganjam, Orissa"
+ },
+ "Odisha|Jagatsinghapur": {
+  "lat": 20.183751106262292,
+  "lon": 86.3172132870301,
+  "source": "polygon",
+  "match": "Jagatsinghpur, Orissa"
+ },
+ "Odisha|Jajpur": {
+  "lat": 20.86751174926755,
+  "lon": 86.11485534648796,
+  "source": "polygon",
+  "match": "Jajpur, Orissa"
+ },
+ "Odisha|Jharsuguda": {
+  "lat": 21.803865432739343,
+  "lon": 84.0176666154778,
+  "source": "polygon",
+  "match": "Jharsuguda, Orissa"
+ },
+ "Odisha|Kalahandi": {
+  "lat": 19.81282043457037,
+  "lon": 83.03307358728114,
+  "source": "polygon",
+  "match": "Kalahandi, Orissa"
+ },
+ "Odisha|Kandhamal": {
+  "lat": 20.12145519256603,
+  "lon": 84.06887930167878,
+  "source": "polygon",
+  "match": "Kandhamal, Orissa"
+ },
+ "Odisha|Kendrapara": {
+  "lat": 20.537796974182243,
+  "lon": 86.52091084404239,
+  "source": "polygon",
+  "match": "Kendrapara, Orissa"
+ },
+ "Odisha|Keonjhar": {
+  "lat": 21.60328960418704,
+  "lon": 85.66652710967189,
+  "source": "polygon",
+  "match": "Keonjhar, Orissa"
+ },
+ "Odisha|Khordha": {
+  "lat": 20.035370826721277,
+  "lon": 85.50668280422275,
+  "source": "polygon",
+  "match": "Khordha, Orissa"
+ },
+ "Odisha|Koraput": {
+  "lat": 18.72427558898943,
+  "lon": 82.60153114765134,
+  "source": "polygon",
+  "match": "Koraput, Orissa"
+ },
+ "Odisha|Malkangiri": {
+  "lat": 18.270171165466422,
+  "lon": 81.94977500070692,
+  "source": "polygon",
+  "match": "Malkangiri, Orissa"
+ },
+ "Odisha|Mayurbhanj": {
+  "lat": 21.9180908203125,
+  "lon": 86.39886086434913,
+  "source": "polygon",
+  "match": "Mayurbhanj, Orissa"
+ },
+ "Odisha|Nabarangpur": {
+  "lat": 19.614195823669434,
+  "lon": 82.28674886946905,
+  "source": "polygon",
+  "match": "Nabarangpur, Orissa"
+ },
+ "Odisha|Nayagarh": {
+  "lat": 20.230905532836914,
+  "lon": 85.04574305422057,
+  "source": "polygon",
+  "match": "Nayagarh, Orissa"
+ },
+ "Odisha|Nuapada": {
+  "lat": 20.53186511993411,
+  "lon": 82.52559749267911,
+  "source": "polygon",
+  "match": "Nuapada, Orissa"
+ },
+ "Odisha|Puri": {
+  "lat": 19.827638626098775,
+  "lon": 85.63262677669246,
+  "source": "polygon",
+  "match": "Puri, Orissa"
+ },
+ "Odisha|Rayagada": {
+  "lat": 19.435669898986873,
+  "lon": 83.57818041677163,
+  "source": "polygon",
+  "match": "Rayagada, Orissa"
+ },
+ "Odisha|Sambalpur": {
+  "lat": 21.547109603881893,
+  "lon": 84.1505951077776,
+  "source": "polygon",
+  "match": "Sambalpur, Orissa"
+ },
+ "Odisha|Sonepur": {
+  "lat": 20.866319656372156,
+  "lon": 83.86332231984443,
+  "source": "polygon",
+  "match": "Sonepur, Orissa"
+ },
+ "Odisha|Sundargarh": {
+  "lat": 22.054040908813477,
+  "lon": 83.90352980735392,
+  "source": "polygon",
+  "match": "Sundargarh, Orissa"
+ },
+ "Punjab|Amritsar": {
+  "lat": 31.55380916595462,
+  "lon": 74.96470643044469,
+  "source": "polygon",
+  "match": "Amritsar, Punjab"
+ },
+ "Punjab|Bathinda": {
+  "lat": 30.178421020507812,
+  "lon": 75.03827007276041,
+  "source": "polygon",
+  "match": "Bathinda, Punjab"
+ },
+ "Punjab|Faridkot": {
+  "lat": 30.623830795288143,
+  "lon": 74.77585377894083,
+  "source": "polygon",
+  "match": "Faridkot, Punjab"
+ },
+ "Punjab|Fatehgarh Sahib": {
+  "lat": 30.65828990936288,
+  "lon": 76.34240661147892,
+  "source": "polygon",
+  "match": "Fatehgarh Sahib, Punjab"
+ },
+ "Punjab|Ferozepur": {
+  "lat": 30.551744461059542,
+  "lon": 74.23263286927886,
+  "source": "polygon",
+  "match": "Firozpur, Punjab"
+ },
+ "Punjab|Gurdaspur": {
+  "lat": 32.09854316711437,
+  "lon": 75.42203351412623,
+  "source": "polygon",
+  "match": "Gurdaspur, Punjab"
+ },
+ "Punjab|Hoshiarpur": {
+  "lat": 31.610324859619197,
+  "lon": 75.84031184197855,
+  "source": "polygon",
+  "match": "Hoshiarpur, Punjab"
+ },
+ "Punjab|Jalandhar": {
+  "lat": 31.29290962219244,
+  "lon": 75.55316561711732,
+  "source": "polygon",
+  "match": "Jalandhar, Punjab"
+ },
+ "Punjab|Kapurthala": {
+  "lat": 31.38651561737069,
+  "lon": 75.3276074680347,
+  "source": "polygon",
+  "match": "Kapurthala, Punjab"
+ },
+ "Punjab|Ludhiana": {
+  "lat": 30.791741371154842,
+  "lon": 75.8124200204229,
+  "source": "polygon",
+  "match": "Ludhiana, Punjab"
+ },
+ "Punjab|Mansa": {
+  "lat": 29.8731298446655,
+  "lon": 75.47626219208233,
+  "source": "polygon",
+  "match": "Mansa, Punjab"
+ },
+ "Punjab|Moga": {
+  "lat": 30.78857040405279,
+  "lon": 75.14660669686958,
+  "source": "polygon",
+  "match": "Moga, Punjab"
+ },
+ "Punjab|Patiala": {
+  "lat": 30.23710918426525,
+  "lon": 76.31746499858122,
+  "source": "polygon",
+  "match": "Patiala, Punjab"
+ },
+ "Punjab|Rupnagar": {
+  "lat": 31.023719787597713,
+  "lon": 76.54086585023997,
+  "source": "polygon",
+  "match": "Rupnagar, Punjab"
+ },
+ "Punjab|Sangrur": {
+  "lat": 30.21887683868414,
+  "lon": 75.70869929355457,
+  "source": "polygon",
+  "match": "Sangrur, Punjab"
+ },
+ "Punjab|Shahid Bhagat Singh Nagar": {
+  "lat": 31.12688064575198,
+  "lon": 76.15170394635416,
+  "source": "polygon",
+  "match": "Nawan Shehar, Punjab"
+ },
+ "Punjab|Sri Muktsar Sahib": {
+  "lat": 30.279345512390165,
+  "lon": 74.51463874464542,
+  "source": "polygon",
+  "match": "Muktsar, Punjab"
+ },
+ "Rajasthan|Ajmer": {
+  "lat": 26.321535110473718,
+  "lon": 74.70966657649402,
+  "source": "polygon",
+  "match": "Ajmer, Rajasthan"
+ },
+ "Rajasthan|Alwar": {
+  "lat": 27.645435333252095,
+  "lon": 76.60611427798062,
+  "source": "polygon",
+  "match": "Alwar, Rajasthan"
+ },
+ "Rajasthan|Banswara": {
+  "lat": 23.482470512390137,
+  "lon": 74.34929958245215,
+  "source": "polygon",
+  "match": "Banswara, Rajasthan"
+ },
+ "Rajasthan|Baran": {
+  "lat": 24.9223251342774,
+  "lon": 76.68814286760707,
+  "source": "polygon",
+  "match": "Baran, Rajasthan"
+ },
+ "Rajasthan|Barmer": {
+  "lat": 25.579890251159668,
+  "lon": 71.62419492307782,
+  "source": "polygon",
+  "match": "Barmer, Rajasthan"
+ },
+ "Rajasthan|Bharatpur": {
+  "lat": 27.279139518737963,
+  "lon": 77.36701325334236,
+  "source": "polygon",
+  "match": "Bharatpur, Rajasthan"
+ },
+ "Rajasthan|Bhilwara": {
+  "lat": 25.486325263977108,
+  "lon": 74.69948198013634,
+  "source": "polygon",
+  "match": "Bhilwara, Rajasthan"
+ },
+ "Rajasthan|Bikaner": {
+  "lat": 28.12114906311055,
+  "lon": 72.78919073927814,
+  "source": "polygon",
+  "match": "Bikaner, Rajasthan"
+ },
+ "Rajasthan|Bundi": {
+  "lat": 25.46174049377447,
+  "lon": 75.75790651653003,
+  "source": "polygon",
+  "match": "Bundi, Rajasthan"
+ },
+ "Rajasthan|Chittorgarh": {
+  "lat": 24.37684535980236,
+  "lon": 74.57586334233929,
+  "source": "polygon",
+  "match": "Chittaurgarh, Rajasthan"
+ },
+ "Rajasthan|Churu": {
+  "lat": 28.228405952453613,
+  "lon": 74.38234944579597,
+  "source": "polygon",
+  "match": "Churu, Rajasthan"
+ },
+ "Rajasthan|Dausa": {
+  "lat": 26.819985389709473,
+  "lon": 76.45771654951892,
+  "source": "polygon",
+  "match": "Dausa, Rajasthan"
+ },
+ "Rajasthan|Dholpur": {
+  "lat": 26.69286,
+  "lon": 77.87968,
+  "match": "Dhaulpur, Dholpur, Rajasthan",
+  "query": "open-meteo:Dholpur",
+  "source": "geocode_in_state"
+ },
+ "Rajasthan|Dungarpur": {
+  "lat": 23.674611091613883,
+  "lon": 73.81970176024936,
+  "source": "polygon",
+  "match": "Dungarpur, Rajasthan"
+ },
+ "Rajasthan|Ganganagar": {
+  "lat": 29.400089263916044,
+  "lon": 73.61559838194563,
+  "source": "polygon",
+  "match": "Ganganagar, Rajasthan"
+ },
+ "Rajasthan|Hanumangarh": {
+  "lat": 29.368504524230957,
+  "lon": 74.33359244666889,
+  "source": "polygon",
+  "match": "Hanumangarh, Rajasthan"
+ },
+ "Rajasthan|Jaipur": {
+  "lat": 27.167660713195914,
+  "lon": 75.74495402188336,
+  "source": "polygon",
+  "match": "Jaipur, Rajasthan"
+ },
+ "Rajasthan|Jaisalmer": {
+  "lat": 26.974081039428768,
+  "lon": 70.7750713232845,
+  "source": "polygon",
+  "match": "Jaisalmer, Rajasthan"
+ },
+ "Rajasthan|Jalore": {
+  "lat": 25.214435577392635,
+  "lon": 72.32720369831563,
+  "source": "polygon",
+  "match": "Jalor, Rajasthan"
+ },
+ "Rajasthan|Pali": {
+  "lat": 25.59912014007574,
+  "lon": 73.41809899038981,
+  "source": "polygon",
+  "match": "Pali, Rajasthan"
+ },
+ "Rajasthan|Jhalawar": {
+  "lat": 24.32121562957761,
+  "lon": 76.52242130711178,
+  "source": "polygon",
+  "match": "Jhalawar, Rajasthan"
+ },
+ "Rajasthan|Jhunjhunu": {
+  "lat": 28.08453655242937,
+  "lon": 75.53467791385079,
+  "source": "polygon",
+  "match": "Jhunjhunun, Rajasthan"
+ },
+ "Rajasthan|Jodhpur": {
+  "lat": 26.73600482940674,
+  "lon": 72.87228703872319,
+  "source": "polygon",
+  "match": "Jodhpur, Rajasthan"
+ },
+ "Rajasthan|Karauli": {
+  "lat": 26.5020561218262,
+  "lon": 77.0409692489105,
+  "source": "polygon",
+  "match": "Karauli, Rajasthan"
+ },
+ "Rajasthan|Kota": {
+  "lat": 25.204424858093347,
+  "lon": 76.01156813995706,
+  "source": "polygon",
+  "match": "Kota, Rajasthan"
+ },
+ "Rajasthan|Nagaur": {
+  "lat": 27.072589874267635,
+  "lon": 74.1982101137483,
+  "source": "polygon",
+  "match": "Nagaur, Rajasthan"
+ },
+ "Rajasthan|Rajsamand": {
+  "lat": 25.259175300598173,
+  "lon": 73.82469238174346,
+  "source": "polygon",
+  "match": "Rajsamand, Rajasthan"
+ },
+ "Sikkim|Gangtok": {
+  "lat": 27.32574,
+  "lon": 88.61216,
+  "match": "Gangtok, Gangtok district, Sikkim",
+  "query": "open-meteo:Gangtok",
+  "source": "geocode_in_state"
+ },
+ "Rajasthan|Sawai Madhopur": {
+  "lat": 26.205869674682617,
+  "lon": 76.28314764100787,
+  "source": "polygon",
+  "match": "Sawai Madhopur, Rajasthan"
+ },
+ "Rajasthan|Sikar": {
+  "lat": 27.660823822021655,
+  "lon": 75.02841138252921,
+  "source": "polygon",
+  "match": "Sikar, Rajasthan"
+ },
+ "Rajasthan|Sirohi": {
+  "lat": 24.794734954833956,
+  "lon": 72.83122496307746,
+  "source": "polygon",
+  "match": "Sirohi, Rajasthan"
+ },
+ "Rajasthan|Tonk": {
+  "lat": 26.12731170654314,
+  "lon": 75.6614785631771,
+  "source": "polygon",
+  "match": "Tonk, Rajasthan"
+ },
+ "Rajasthan|Udaipur": {
+  "lat": 24.4595756530762,
+  "lon": 73.67047638564691,
+  "source": "polygon",
+  "match": "Udaipur, Rajasthan"
+ },
+ "Sikkim|Gyalshing": {
+  "lat": 27.4185174,
+  "lon": 88.1808338,
+  "match": "Gyalshing, Sikkim, India",
+  "query": "Gyalshing district, Sikkim, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Sikkim|Mangan": {
+  "lat": 27.7497442,
+  "lon": 88.5212055,
+  "match": "Mangan, Sikkim, India",
+  "query": "Mangan district, Sikkim, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Sikkim|Namchi": {
+  "lat": 27.3031019,
+  "lon": 88.3785961,
+  "match": "Namchi, Sikkim, India",
+  "query": "Namchi district, Sikkim, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Tamil Nadu|Coimbatore": {
+  "lat": 10.802107334136963,
+  "lon": 77.07838534618004,
+  "source": "polygon",
+  "match": "Coimbatore, Tamil Nadu"
+ },
+ "Tamil Nadu|Cuddalore": {
+  "lat": 11.522145748138541,
+  "lon": 79.33672824261718,
+  "source": "polygon",
+  "match": "Cuddalore, Tamil Nadu"
+ },
+ "Tamil Nadu|Dharmapuri": {
+  "lat": 12.32858562469491,
+  "lon": 78.09006142522719,
+  "source": "polygon",
+  "match": "Dharmapuri, Tamil Nadu"
+ },
+ "Tamil Nadu|Dindigul": {
+  "lat": 10.397839546203727,
+  "lon": 77.79296829160825,
+  "source": "polygon",
+  "match": "Dindigul, Tamil Nadu"
+ },
+ "Telangana|Khammam": {
+  "lat": 17.698220252990723,
+  "lon": 80.80611339069551,
+  "source": "polygon",
+  "match": "Khammam, Andhra Pradesh"
+ },
+ "Tamil Nadu|Erode": {
+  "lat": 11.26595592498785,
+  "lon": 77.57819305573032,
+  "source": "polygon",
+  "match": "Erode, Tamil Nadu"
+ },
+ "Tamil Nadu|Kancheepuram": {
+  "lat": 12.667265892028837,
+  "lon": 79.94961635973925,
+  "source": "polygon",
+  "match": "Kancheepuram, Tamil Nadu"
+ },
+ "Tamil Nadu|Kanniyakumari": {
+  "lat": 8.334305763244743,
+  "lon": 77.33573385478267,
+  "source": "polygon",
+  "match": "Kanniyakumari, Tamil Nadu"
+ },
+ "Tamil Nadu|Karur": {
+  "lat": 10.812390804290942,
+  "lon": 78.36836261371445,
+  "source": "polygon",
+  "match": "Karur, Tamil Nadu"
+ },
+ "Tamil Nadu|Madurai": {
+  "lat": 9.930590629577665,
+  "lon": 78.00830844656042,
+  "source": "polygon",
+  "match": "Madurai, Tamil Nadu"
+ },
+ "Tamil Nadu|Nagapattinam": {
+  "lat": 11.184506416320886,
+  "lon": 79.69705604972371,
+  "source": "polygon",
+  "match": "Nagapattinam, Tamil Nadu"
+ },
+ "Tamil Nadu|Namakkal": {
+  "lat": 11.276760101318416,
+  "lon": 78.11143181883531,
+  "source": "polygon",
+  "match": "Namakkal, Tamil Nadu"
+ },
+ "Tamil Nadu|Perambalur": {
+  "lat": 11.27342605590826,
+  "lon": 78.91790896249893,
+  "source": "polygon",
+  "match": "Perambalur, Tamil Nadu"
+ },
+ "Tamil Nadu|Pudukkottai": {
+  "lat": 10.27963018417364,
+  "lon": 78.80294718898216,
+  "source": "polygon",
+  "match": "Pudukkottai, Tamil Nadu"
+ },
+ "Tamil Nadu|Ramanathapuram": {
+  "lat": 9.518370628357019,
+  "lon": 78.77879091274133,
+  "source": "polygon",
+  "match": "Ramanathapuram, Tamil Nadu"
+ },
+ "Tamil Nadu|Salem": {
+  "lat": 11.631460666656494,
+  "lon": 78.20031686172887,
+  "source": "polygon",
+  "match": "Salem, Tamil Nadu"
+ },
+ "Tamil Nadu|Sivaganga": {
+  "lat": 9.945569992065487,
+  "lon": 78.68754837758154,
+  "source": "polygon",
+  "match": "Sivaganga, Tamil Nadu"
+ },
+ "Tamil Nadu|Thanjavur": {
+  "lat": 10.642500400543241,
+  "lon": 79.18145520770435,
+  "source": "polygon",
+  "match": "Thanjavur, Tamil Nadu"
+ },
+ "Tamil Nadu|The Nilgiris": {
+  "lat": 11.4391450881958,
+  "lon": 76.68301946927798,
+  "source": "polygon",
+  "match": "Nilgiris, Tamil Nadu"
+ },
+ "Tamil Nadu|Theni": {
+  "lat": 9.859671115875216,
+  "lon": 77.41016118700063,
+  "source": "polygon",
+  "match": "Theni, Tamil Nadu"
+ },
+ "Tamil Nadu|Thiruvallur": {
+  "lat": 13.23694562911993,
+  "lon": 80.04015032633889,
+  "source": "polygon",
+  "match": "Thiruvallur, Tamil Nadu"
+ },
+ "Tamil Nadu|Thiruvarur": {
+  "lat": 10.639550209045382,
+  "lon": 79.52844289423746,
+  "source": "polygon",
+  "match": "Thiruvarur, Tamil Nadu"
+ },
+ "Tamil Nadu|Thoothukkudi": {
+  "lat": 8.826220989227267,
+  "lon": 77.99003995619606,
+  "source": "polygon",
+  "match": "Thoothukudi, Tamil Nadu"
+ },
+ "Tamil Nadu|Tiruchirappalli": {
+  "lat": 10.83497524261486,
+  "lon": 78.69475078459797,
+  "source": "polygon",
+  "match": "Tiruchchirappalli, Tamil Nadu"
+ },
+ "Tamil Nadu|Tirunelveli": {
+  "lat": 8.72742,
+  "lon": 77.6838,
+  "match": "Tirunelveli, Tirunelveli, Tamil Nadu",
+  "query": "open-meteo:Tirunelveli",
+  "source": "geocode_in_state"
+ },
+ "Tamil Nadu|Tiruvannamalai": {
+  "lat": 12.41775560379034,
+  "lon": 78.99305200935069,
+  "source": "polygon",
+  "match": "Tiruvannamalai, Tamil Nadu"
+ },
+ "Tamil Nadu|Vellore": {
+  "lat": 12.724015235900879,
+  "lon": 78.79947469088142,
+  "source": "polygon",
+  "match": "Vellore, Tamil Nadu"
+ },
+ "Tamil Nadu|Viluppuram": {
+  "lat": 11.958235263824633,
+  "lon": 79.20113800014079,
+  "source": "polygon",
+  "match": "Villupuram, Tamil Nadu"
+ },
+ "Tamil Nadu|Virudhunagar": {
+  "lat": 9.477596282958984,
+  "lon": 77.85086282511631,
+  "source": "polygon",
+  "match": "Virudhunagar, Tamil Nadu"
+ },
+ "Telangana|Adilabad": {
+  "lat": 19.296909332275476,
+  "lon": 79.07662350644637,
+  "source": "polygon",
+  "match": "Adilabad, Andhra Pradesh"
+ },
+ "Telangana|Hyderabad": {
+  "lat": 17.380530357360897,
+  "lon": 78.45550996824284,
+  "source": "polygon",
+  "match": "Hyderabad, Andhra Pradesh"
+ },
+ "Telangana|Karimnagar": {
+  "lat": 18.52676486968994,
+  "lon": 79.3858560251671,
+  "source": "polygon",
+  "match": "Karimnagar, Andhra Pradesh"
+ },
+ "Telangana|Mahabubnagar": {
+  "lat": 16.524825096130456,
+  "lon": 78.01722848526481,
+  "source": "polygon",
+  "match": "Mahbubnagar, Andhra Pradesh"
+ },
+ "Telangana|Medak": {
+  "lat": 17.844664573669547,
+  "lon": 78.21250260741837,
+  "source": "polygon",
+  "match": "Medak, Andhra Pradesh"
+ },
+ "Telangana|Nalgonda": {
+  "lat": 17.087495803833008,
+  "lon": 79.39970781024151,
+  "source": "polygon",
+  "match": "Nalgonda, Andhra Pradesh"
+ },
+ "Telangana|Nizamabad": {
+  "lat": 18.533575057983427,
+  "lon": 78.11548303470298,
+  "source": "polygon",
+  "match": "Nizamabad, Andhra Pradesh"
+ },
+ "Telangana|Ranga Reddy": {
+  "lat": 17.28207492828375,
+  "lon": 78.09500825201661,
+  "source": "polygon",
+  "match": "Rangareddi, Andhra Pradesh"
+ },
+ "Telangana|Warangal": {
+  "lat": 17.95748519897461,
+  "lon": 79.58656731628568,
+  "source": "polygon",
+  "match": "Warangal, Andhra Pradesh"
+ },
+ "Uttar Pradesh|Agra": {
+  "lat": 27.02715015411394,
+  "lon": 78.08498264084818,
+  "source": "polygon",
+  "match": "Agra, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Aligarh": {
+  "lat": 27.890725135803336,
+  "lon": 78.13203616623208,
+  "source": "polygon",
+  "match": "Aligarh, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Ambedkar Nagar": {
+  "lat": 26.409935951233024,
+  "lon": 82.56216590152766,
+  "source": "polygon",
+  "match": "Ambedkar Nagar, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Amroha": {
+  "lat": 28.90314,
+  "lon": 78.46984,
+  "match": "Amroha, Amroha district, Uttar Pradesh",
+  "query": "open-meteo:Amroha",
+  "source": "geocode_in_state"
+ },
+ "Uttar Pradesh|Auraiya": {
+  "lat": 26.660995483398523,
+  "lon": 79.50400123211386,
+  "source": "polygon",
+  "match": "Auraiya, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Ayodhya": {
+  "lat": 26.64024162292489,
+  "lon": 82.10236029662923,
+  "source": "polygon",
+  "match": "Faizabad, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Azamgarh": {
+  "lat": 26.050336837768583,
+  "lon": 82.94920329541344,
+  "source": "polygon",
+  "match": "Azamgarh, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Baghpat": {
+  "lat": 29.0704288482666,
+  "lon": 77.29835414617762,
+  "source": "polygon",
+  "match": "Baghpat, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Bahraich": {
+  "lat": 27.734172821044922,
+  "lon": 81.42421765910882,
+  "source": "polygon",
+  "match": "Bahraich, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Ballia": {
+  "lat": 25.869930267333984,
+  "lon": 84.13674412918239,
+  "source": "polygon",
+  "match": "Ballia, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Balrampur": {
+  "lat": 27.44560527801528,
+  "lon": 82.39759952157091,
+  "source": "polygon",
+  "match": "Balrampur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Banda": {
+  "lat": 25.453809738159208,
+  "lon": 80.5554594003712,
+  "source": "polygon",
+  "match": "Banda, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Bara Banki": {
+  "lat": 26.952223777770996,
+  "lon": 81.37815951774493,
+  "source": "polygon",
+  "match": "Bara Banki, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Bareilly": {
+  "lat": 28.46133518219,
+  "lon": 79.3795843024425,
+  "source": "polygon",
+  "match": "Bareilly, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Basti": {
+  "lat": 26.776885032653865,
+  "lon": 82.56923378122298,
+  "source": "polygon",
+  "match": "Basti, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Bhadohi": {
+  "lat": 25.39526,
+  "lon": 82.5703,
+  "match": "Bhadohi, Bhadohi district, Uttar Pradesh",
+  "query": "open-meteo:Bhadohi",
+  "source": "geocode_in_state"
+ },
+ "Uttar Pradesh|Bijnor": {
+  "lat": 29.404587745666532,
+  "lon": 78.46179763088138,
+  "source": "polygon",
+  "match": "Bijnor, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Budaun": {
+  "lat": 28.072521209716967,
+  "lon": 79.03988490249515,
+  "source": "polygon",
+  "match": "Badaun, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Bulandshahr": {
+  "lat": 28.396814346313448,
+  "lon": 77.95197440108475,
+  "source": "polygon",
+  "match": "Bulandshahr, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Chandauli": {
+  "lat": 25.11829566955575,
+  "lon": 83.23500279213889,
+  "source": "polygon",
+  "match": "Chandauli, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Chitrakoot": {
+  "lat": 25.2089014053345,
+  "lon": 81.14227748965794,
+  "source": "polygon",
+  "match": "Chitrakoot, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Deoria": {
+  "lat": 26.42682552337652,
+  "lon": 83.75953614326662,
+  "source": "polygon",
+  "match": "Deoria, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Etah": {
+  "lat": 27.66400527954113,
+  "lon": 78.80719122205055,
+  "source": "polygon",
+  "match": "Etah, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Etawah": {
+  "lat": 26.749141693115263,
+  "lon": 79.0768410560176,
+  "source": "polygon",
+  "match": "Etawah, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Farrukhabad": {
+  "lat": 27.446835517883386,
+  "lon": 79.48840992958276,
+  "source": "polygon",
+  "match": "Farrukhabad, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Fatehpur": {
+  "lat": 25.833492279052734,
+  "lon": 80.89821156799299,
+  "source": "polygon",
+  "match": "Fatehpur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Firozabad": {
+  "lat": 27.192785263061495,
+  "lon": 78.44704711127218,
+  "source": "polygon",
+  "match": "Firozabad, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Gautam Buddha Nagar": {
+  "lat": 28.383384704589957,
+  "lon": 77.55725485680554,
+  "source": "polygon",
+  "match": "Gautam Buddha Nagar, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Ghaziabad": {
+  "lat": 28.744319915771513,
+  "lon": 77.48136916210203,
+  "source": "polygon",
+  "match": "Ghaziabad, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Ghazipur": {
+  "lat": 25.616335868835563,
+  "lon": 83.49108377100539,
+  "source": "polygon",
+  "match": "Ghazipur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Gonda": {
+  "lat": 27.115225791931266,
+  "lon": 81.92807576828363,
+  "source": "polygon",
+  "match": "Gonda, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Gorakhpur": {
+  "lat": 26.608776092529325,
+  "lon": 83.36258890077406,
+  "source": "polygon",
+  "match": "Gorakhpur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Hamirpur": {
+  "lat": 25.788509368896484,
+  "lon": 79.82164080803523,
+  "source": "polygon",
+  "match": "Hamirpur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Hardoi": {
+  "lat": 27.340372085571403,
+  "lon": 80.0943105006919,
+  "source": "polygon",
+  "match": "Hardoi, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Hathras": {
+  "lat": 27.554205894470215,
+  "lon": 78.07975769199109,
+  "source": "polygon",
+  "match": "Hathras, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Jalaun": {
+  "lat": 26.109946250915613,
+  "lon": 79.39185699683578,
+  "source": "polygon",
+  "match": "Jalaun, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Jaunpur": {
+  "lat": 25.808345794677734,
+  "lon": 82.4800511540072,
+  "source": "polygon",
+  "match": "Jaunpur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Jhansi": {
+  "lat": 25.52773571014413,
+  "lon": 78.64245199786771,
+  "source": "polygon",
+  "match": "Jhansi, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Kannauj": {
+  "lat": 27.016320228576717,
+  "lon": 79.67956059402017,
+  "source": "polygon",
+  "match": "Kannauj, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Kanpur Dehat": {
+  "lat": 26.43481636047369,
+  "lon": 79.84181512662626,
+  "source": "polygon",
+  "match": "Kanpur Dehat, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Kanpur Nagar": {
+  "lat": 26.4410107,
+  "lon": 80.2652803,
+  "match": "Kanpur Nagar, Uttar Pradesh, India",
+  "query": "Kanpur Nagar district, Uttar Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Uttar Pradesh|Kaushambi": {
+  "lat": 25.534364700317468,
+  "lon": 81.45136527206212,
+  "source": "polygon",
+  "match": "Kaushambi, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Kheri": {
+  "lat": 27.90354,
+  "lon": 80.79754,
+  "match": "Kheri, Kheri, Uttar Pradesh",
+  "query": "open-meteo:Kheri",
+  "source": "geocode_in_state"
+ },
+ "Uttar Pradesh|Kushinagar": {
+  "lat": 26.923250198364315,
+  "lon": 83.82752830758993,
+  "source": "polygon",
+  "match": "Kushinagar, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Lalitpur": {
+  "lat": 24.685621261596708,
+  "lon": 78.50811244353741,
+  "source": "polygon",
+  "match": "Lalitpur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Lucknow": {
+  "lat": 26.829375267028894,
+  "lon": 80.91271851044029,
+  "source": "polygon",
+  "match": "Lucknow, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Mahoba": {
+  "lat": 25.366250038147086,
+  "lon": 79.69719954545121,
+  "source": "polygon",
+  "match": "Mahoba, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Mahrajganj": {
+  "lat": 27.18331432342538,
+  "lon": 83.4797345582036,
+  "source": "polygon",
+  "match": "Maharajganj, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Mainpuri": {
+  "lat": 27.205394744873075,
+  "lon": 79.05131256449043,
+  "source": "polygon",
+  "match": "Mainpuri, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Mathura": {
+  "lat": 27.602545738220243,
+  "lon": 77.59322614284197,
+  "source": "polygon",
+  "match": "Mathura, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Mau": {
+  "lat": 26.041619300842314,
+  "lon": 83.43445838169353,
+  "source": "polygon",
+  "match": "Mau, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Meerut": {
+  "lat": 29.014720916748075,
+  "lon": 77.77216057816628,
+  "source": "polygon",
+  "match": "Meerut, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Mirzapur": {
+  "lat": 24.922884941101245,
+  "lon": 82.62434120642374,
+  "source": "polygon",
+  "match": "Mirzapur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Moradabad": {
+  "lat": 28.819385528564567,
+  "lon": 78.77804289345094,
+  "source": "polygon",
+  "match": "Moradabad, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Pilibhit": {
+  "lat": 28.498834609985494,
+  "lon": 80.07423290020566,
+  "source": "polygon",
+  "match": "Pilibhit, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Muzaffarnagar": {
+  "lat": 29.45198059082037,
+  "lon": 77.57229702560237,
+  "source": "polygon",
+  "match": "Muzaffarnagar, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Pratapgarh": {
+  "lat": 25.88177013397228,
+  "lon": 81.82426603390999,
+  "source": "polygon",
+  "match": "Pratapgarh, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Prayagraj": {
+  "lat": 25.286108970642204,
+  "lon": 81.89880082379926,
+  "source": "polygon",
+  "match": "Allahabad, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Rampur": {
+  "lat": 28.780415534973173,
+  "lon": 79.16266255768181,
+  "source": "polygon",
+  "match": "Rampur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Rae Bareli": {
+  "lat": 26.211840629577665,
+  "lon": 81.21028799913509,
+  "source": "polygon",
+  "match": "Rae Bareli, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Saharanpur": {
+  "lat": 29.99480056762701,
+  "lon": 77.49721586492966,
+  "source": "polygon",
+  "match": "Saharanpur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Sant Kabir Nagar": {
+  "lat": 26.731761932373132,
+  "lon": 83.03531550859446,
+  "source": "polygon",
+  "match": "Sant Kabir Nagar, Uttar Pradesh"
+ },
+ "Uttarakhand|Dehradun": {
+  "lat": 30.461291313171387,
+  "lon": 77.92920366904366,
+  "source": "polygon",
+  "match": "Dehra Dun, Uttaranchal"
+ },
+ "Uttar Pradesh|Shahjahanpur": {
+  "lat": 27.9608354568482,
+  "lon": 79.77878593181426,
+  "source": "polygon",
+  "match": "Shahjahanpur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Shrawasti": {
+  "lat": 27.63035011291521,
+  "lon": 81.80367078950133,
+  "source": "polygon",
+  "match": "Shravasti, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Siddharthnagar": {
+  "lat": 27.21337413787853,
+  "lon": 82.85063374568743,
+  "source": "polygon",
+  "match": "Siddharth Nagar, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Sitapur": {
+  "lat": 27.517879486083984,
+  "lon": 80.81885537486268,
+  "source": "polygon",
+  "match": "Sitapur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Sonbhadra": {
+  "lat": 24.394484519958525,
+  "lon": 83.07358590408961,
+  "source": "polygon",
+  "match": "Sonbhadra, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Sultanpur": {
+  "lat": 26.319164276123104,
+  "lon": 81.97814829812228,
+  "source": "polygon",
+  "match": "Sultanpur, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Unnao": {
+  "lat": 26.584609985351562,
+  "lon": 80.605938804116,
+  "source": "polygon",
+  "match": "Unnao, Uttar Pradesh"
+ },
+ "Uttar Pradesh|Varanasi": {
+  "lat": 25.375781059265194,
+  "lon": 82.9339950990234,
+  "source": "polygon",
+  "match": "Varanasi, Uttar Pradesh"
+ },
+ "Uttarakhand|Almora": {
+  "lat": 29.709385871887235,
+  "lon": 79.41668603088738,
+  "source": "polygon",
+  "match": "Almora, Uttaranchal"
+ },
+ "Uttarakhand|Chamoli": {
+  "lat": 30.522530555725183,
+  "lon": 79.60318794714713,
+  "source": "polygon",
+  "match": "Chamoli, Uttaranchal"
+ },
+ "Uttarakhand|Haridwar": {
+  "lat": 29.904845237731962,
+  "lon": 77.9919591540988,
+  "source": "polygon",
+  "match": "Haridwar, Uttaranchal"
+ },
+ "Uttarakhand|Nainital": {
+  "lat": 29.297496795654524,
+  "lon": 79.46090411580812,
+  "source": "polygon",
+  "match": "Naini Tal, Uttaranchal"
+ },
+ "Uttarakhand|Pauri Garhwal": {
+  "lat": 29.878807067871094,
+  "lon": 78.6727823371555,
+  "source": "polygon",
+  "match": "Pauri Garhwal, Uttaranchal"
+ },
+ "Uttarakhand|Pithoragarh": {
+  "lat": 30.089003562927275,
+  "lon": 80.44701374894296,
+  "source": "polygon",
+  "match": "Pithoragarh, Uttaranchal"
+ },
+ "Uttarakhand|Tehri Garhwal": {
+  "lat": 30.472407341003475,
+  "lon": 78.562636134677,
+  "source": "polygon",
+  "match": "Tehri Garhwal, Uttaranchal"
+ },
+ "Uttarakhand|Udham Singh Nagar": {
+  "lat": 29.040179252624654,
+  "lon": 79.42269368806072,
+  "source": "polygon",
+  "match": "Udham Singh Nagar, Uttaranchal"
+ },
+ "Uttarakhand|Uttarkashi": {
+  "lat": 30.973054885864485,
+  "lon": 78.61015744384659,
+  "source": "polygon",
+  "match": "Uttarkashi, Uttaranchal"
+ },
+ "West Bengal|Bankura": {
+  "lat": 23.13346576690671,
+  "lon": 87.19916590200188,
+  "source": "polygon",
+  "match": "Bankura, West Bengal"
+ },
+ "West Bengal|Birbhum": {
+  "lat": 24.06276035308838,
+  "lon": 87.6919771486304,
+  "source": "polygon",
+  "match": "Birbhum, West Bengal"
+ },
+ "West Bengal|Cooch Behar": {
+  "lat": 26.32539,
+  "lon": 89.44508,
+  "match": "Koch Bih\u0101r, Cooch Behar, West Bengal",
+  "query": "open-meteo:Cooch Behar",
+  "source": "geocode_in_state"
+ },
+ "West Bengal|Dakshin Dinajpur": {
+  "lat": 25.377214431762695,
+  "lon": 88.55009420601631,
+  "source": "polygon",
+  "match": "Dakshin Dinajpur, West Bengal"
+ },
+ "West Bengal|Darjeeling": {
+  "lat": 26.82353496551528,
+  "lon": 88.30479780652071,
+  "source": "polygon",
+  "match": "Darjiling, West Bengal"
+ },
+ "West Bengal|Hooghly": {
+  "lat": 22.90877,
+  "lon": 88.39674,
+  "match": "Hugli, Hooghly, West Bengal",
+  "query": "open-meteo:Hooghly",
+  "source": "geocode_in_state"
+ },
+ "West Bengal|Howrah": {
+  "lat": 22.57688,
+  "lon": 88.31857,
+  "match": "Howrah, Howrah, West Bengal",
+  "query": "open-meteo:Howrah",
+  "source": "geocode_in_state"
+ },
+ "West Bengal|Jalpaiguri": {
+  "lat": 26.664815902710075,
+  "lon": 89.13480933721746,
+  "source": "polygon",
+  "match": "Jalpaiguri, West Bengal"
+ },
+ "West Bengal|Malda": {
+  "lat": 25.089184761047363,
+  "lon": 88.11937736793351,
+  "source": "polygon",
+  "match": "Maldah, West Bengal"
+ },
+ "West Bengal|Murshidabad": {
+  "lat": 24.268646240234403,
+  "lon": 88.37285833481218,
+  "source": "polygon",
+  "match": "Murshidabad, West Bengal"
+ },
+ "West Bengal|Nadia": {
+  "lat": 23.486170768737765,
+  "lon": 88.55705105482863,
+  "source": "polygon",
+  "match": "Nadia, West Bengal"
+ },
+ "West Bengal|North 24 Parganas": {
+  "lat": 22.80988502502447,
+  "lon": 88.66164158810274,
+  "source": "polygon",
+  "match": "North 24 Parganas, West Bengal"
+ },
+ "West Bengal|Paschim Medinipur": {
+  "lat": 22.3600119,
+  "lon": 87.4111505,
+  "match": "Paschim Medinipur, West Bengal, India",
+  "query": "Paschim Medinipur district, West Bengal, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "West Bengal|Purulia": {
+  "lat": 23.200665473938045,
+  "lon": 86.29776842461499,
+  "source": "polygon",
+  "match": "Puruliya, West Bengal"
+ },
+ "West Bengal|Purba Bardhaman": {
+  "lat": 23.388517,
+  "lon": 87.9068097,
+  "match": "Purba Bardhaman, West Bengal, India",
+  "query": "Purba Bardhaman district, West Bengal, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "West Bengal|Purba Medinipur": {
+  "lat": 22.0648451,
+  "lon": 87.8377586,
+  "match": "Purba Medinipur, West Bengal, India",
+  "query": "Purba Medinipur district, West Bengal, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "West Bengal|South 24 Parganas": {
+  "lat": 22.175471305847168,
+  "lon": 88.38450621674437,
+  "source": "polygon",
+  "match": "South 24 Parganas, West Bengal"
+ },
+ "West Bengal|Uttar Dinajpur": {
+  "lat": 25.861608505249137,
+  "lon": 87.98679552873705,
+  "source": "polygon",
+  "match": "Uttar Dinajpur, West Bengal"
+ },
+ "Chandigarh|Chandigarh": {
+  "lat": 30.737174987793026,
+  "lon": 76.767953429292,
+  "source": "polygon",
+  "match": "Chandigarh, Chandigarh"
+ },
+ "Chhattisgarh|Dakshin Bastar Dantewada": null,
+ "Chhattisgarh|Dhamtari": {
+  "lat": 20.53749942779544,
+  "lon": 81.7081228200042,
+  "source": "polygon",
+  "match": "Dhamtari, Chhattisgarh"
+ },
+ "Chhattisgarh|Janjgir-Champa": {
+  "lat": 21.967043876648006,
+  "lon": 82.66175115254877,
+  "source": "polygon",
+  "match": "Janjgir-Champa, Chhattisgarh"
+ },
+ "Chhattisgarh|Jashpur": {
+  "lat": 22.77021503448495,
+  "lon": 83.96912257853674,
+  "source": "polygon",
+  "match": "Jashpur, Chhattisgarh"
+ },
+ "Chhattisgarh|Kabeerdham": null,
+ "Chhattisgarh|Korba": {
+  "lat": 22.519840240478487,
+  "lon": 82.62782445516135,
+  "source": "polygon",
+  "match": "Korba, Chhattisgarh"
+ },
+ "Chhattisgarh|Korea": {
+  "lat": 23.2382999,
+  "lon": 82.3906588,
+  "match": "Korea, Khadganva Tahsil, Manendragarh-Chirimiri-Bharatpur, Chhattisgarh, 497451, India",
+  "query": "Korea district, Chhattisgarh, India",
+  "class": "place",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Mahasamund": {
+  "lat": 21.20085525512698,
+  "lon": 82.60808347257182,
+  "source": "polygon",
+  "match": "Mahasamund, Chhattisgarh"
+ },
+ "Chhattisgarh|Uttar Bastar Kanker": {
+  "lat": 20.1286893,
+  "lon": 80.98453,
+  "match": "Uttar Bastar Kanker, Chhattisgarh, India",
+  "query": "Uttar Bastar Kanker district, Chhattisgarh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Himachal Pradesh|Bilaspur": {
+  "lat": 31.405725479126033,
+  "lon": 76.62807267937532,
+  "source": "polygon",
+  "match": "Bilaspur, Himachal Pradesh"
+ },
+ "Himachal Pradesh|Chamba": {
+  "lat": 32.724090576172046,
+  "lon": 76.14968268460825,
+  "source": "polygon",
+  "match": "Chamba, Himachal Pradesh"
+ },
+ "Himachal Pradesh|Hamirpur": {
+  "lat": 31.650600433349695,
+  "lon": 76.53188901721023,
+  "source": "polygon",
+  "match": "Hamirpur, Himachal Pradesh"
+ },
+ "Himachal Pradesh|Kangra": {
+  "lat": 32.07942581176769,
+  "lon": 76.25353783963376,
+  "source": "polygon",
+  "match": "Kangra, Himachal Pradesh"
+ },
+ "Himachal Pradesh|Kinnaur": {
+  "lat": 31.599425315856962,
+  "lon": 78.31329911834689,
+  "source": "polygon",
+  "match": "Kinnaur, Himachal Pradesh"
+ },
+ "Himachal Pradesh|Kullu": {
+  "lat": 31.87287616729739,
+  "lon": 77.43893185709615,
+  "source": "polygon",
+  "match": "Kullu, Himachal Pradesh"
+ },
+ "Himachal Pradesh|Lahaul And Spiti": {
+  "lat": 32.50292015075689,
+  "lon": 77.56987556322292,
+  "source": "polygon",
+  "match": "Lahul and Spiti, Himachal Pradesh"
+ },
+ "Himachal Pradesh|Mandi": {
+  "lat": 31.649454116821403,
+  "lon": 76.99818840712751,
+  "source": "polygon",
+  "match": "Mandi, Himachal Pradesh"
+ },
+ "Himachal Pradesh|Shimla": {
+  "lat": 31.244600296020508,
+  "lon": 77.70061376986504,
+  "source": "polygon",
+  "match": "Shimla, Himachal Pradesh"
+ },
+ "Himachal Pradesh|Sirmaur": {
+  "lat": 30.69969081878662,
+  "lon": 77.43810709850115,
+  "source": "polygon",
+  "match": "Sirmaur, Himachal Pradesh"
+ },
+ "Himachal Pradesh|Solan": {
+  "lat": 31.06208038330101,
+  "lon": 76.8330871552,
+  "source": "polygon",
+  "match": "Solan, Himachal Pradesh"
+ },
+ "Himachal Pradesh|Una": {
+  "lat": 31.571160316467342,
+  "lon": 76.23285952403728,
+  "source": "polygon",
+  "match": "Una, Himachal Pradesh"
+ },
+ "Karnataka|Bagalkote": {
+  "lat": 16.29022979736351,
+  "lon": 75.58182070449584,
+  "source": "polygon",
+  "match": "Bagalkot, Karnataka"
+ },
+ "Karnataka|Chamarajanagar": {
+  "lat": 11.935364723205595,
+  "lon": 77.09276127291095,
+  "source": "polygon",
+  "match": "Chamrajnagar, Karnataka"
+ },
+ "Karnataka|Davanagere": {
+  "lat": 14.312700271606559,
+  "lon": 75.88118911429255,
+  "source": "polygon",
+  "match": "Davanagere, Karnataka"
+ },
+ "Karnataka|Gadag": {
+  "lat": 15.422541141510067,
+  "lon": 75.67873875443313,
+  "source": "polygon",
+  "match": "Gadag, Karnataka"
+ },
+ "Karnataka|Haveri": {
+  "lat": 14.713075637817411,
+  "lon": 75.38973538735888,
+  "source": "polygon",
+  "match": "Haveri, Karnataka"
+ },
+ "Karnataka|Koppal": {
+  "lat": 15.572500228881836,
+  "lon": 76.3097389244835,
+  "source": "polygon",
+  "match": "Koppal, Karnataka"
+ },
+ "Karnataka|Udupi": {
+  "lat": 13.47304439544692,
+  "lon": 74.89613214938288,
+  "source": "polygon",
+  "match": "Udupi, Karnataka"
+ },
+ "Madhya Pradesh|Barwani": {
+  "lat": 21.775225639343375,
+  "lon": 74.8937934922561,
+  "source": "polygon",
+  "match": "Barwani, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Dindori": {
+  "lat": 22.808296203613338,
+  "lon": 81.14370687902962,
+  "source": "polygon",
+  "match": "Dindori, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Harda": {
+  "lat": 22.238505363464355,
+  "lon": 77.10282293701748,
+  "source": "polygon",
+  "match": "Harda, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Katni": {
+  "lat": 23.715985298156824,
+  "lon": 80.25183847816231,
+  "source": "polygon",
+  "match": "Katni, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Neemuch": {
+  "lat": 24.64493179321306,
+  "lon": 75.18360496356138,
+  "source": "polygon",
+  "match": "Neemuch, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Sheopur": {
+  "lat": 25.756376266479492,
+  "lon": 76.9201047905479,
+  "source": "polygon",
+  "match": "Sheopur, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Umaria": {
+  "lat": 23.647576332092257,
+  "lon": 80.92921094187504,
+  "source": "polygon",
+  "match": "Umaria, Madhya Pradesh"
+ },
+ "Puducherry|Karaikal": {
+  "lat": 10.909115791320914,
+  "lon": 79.78852868724923,
+  "source": "polygon",
+  "match": "Karaikal, Puducherry"
+ },
+ "Puducherry|Puducherry": {
+  "lat": 11.910841941833553,
+  "lon": 79.78062029019546,
+  "source": "polygon",
+  "match": "Puducherry, Puducherry"
+ },
+ "The Dadra And Nagar Haveli And Daman And Diu|Dadra And Nagar Haveli": null,
+ "Tripura|Dhalai": {
+  "lat": 23.837285041809167,
+  "lon": 91.9710432533778,
+  "source": "polygon",
+  "match": "Dhalai, Tripura"
+ },
+ "Tripura|North Tripura": {
+  "lat": 24.08946418762207,
+  "lon": 92.2003590730391,
+  "source": "polygon",
+  "match": "North Tripura, Tripura"
+ },
+ "Tripura|South Tripura": {
+  "lat": 23.361640930175838,
+  "lon": 91.61489088210428,
+  "source": "polygon",
+  "match": "South Tripura, Tripura"
+ },
+ "Tripura|West Tripura": {
+  "lat": 23.74789047241228,
+  "lon": 91.3969027614001,
+  "source": "polygon",
+  "match": "West Tripura, Tripura"
+ },
+ "Uttarakhand|Bageshwar": {
+  "lat": 30.003914833068933,
+  "lon": 79.80307858941819,
+  "source": "polygon",
+  "match": "Bageshwar, Uttaranchal"
+ },
+ "Uttarakhand|Champawat": {
+  "lat": 29.291523933410616,
+  "lon": 80.05924324728937,
+  "source": "polygon",
+  "match": "Champawat, Uttaranchal"
+ },
+ "Uttarakhand|Rudraprayag": {
+  "lat": 30.549886703491268,
+  "lon": 79.10539261796175,
+  "source": "polygon",
+  "match": "Rudra Prayag, Uttaranchal"
+ },
+ "Maharashtra|Gondia": {
+  "lat": 21.14120578765872,
+  "lon": 80.22934394319105,
+  "source": "polygon",
+  "match": "Gondiya, Maharashtra"
+ },
+ "Maharashtra|Hingoli": {
+  "lat": 19.528480529785156,
+  "lon": 77.21445686104559,
+  "source": "polygon",
+  "match": "Hingoli, Maharashtra"
+ },
+ "Maharashtra|Nandurbar": {
+  "lat": 21.506147384643555,
+  "lon": 74.54365592805573,
+  "source": "polygon",
+  "match": "Nandurbar, Maharashtra"
+ },
+ "Maharashtra|Washim": {
+  "lat": 20.307990074157743,
+  "lon": 77.2417872320967,
+  "source": "polygon",
+  "match": "Washim, Maharashtra"
+ },
+ "Rajasthan|Pratapgarh": {
+  "lat": 24.03215,
+  "lon": 74.78162,
+  "match": "Prat\u0101pgarh, Pratapgarh District, Rajasthan",
+  "query": "open-meteo:Pratapgarh",
+  "source": "geocode_in_state"
+ },
+ "Tamil Nadu|Krishnagiri": {
+  "lat": 12.51921,
+  "lon": 78.21382,
+  "match": "Krishnagiri, Krishnagiri, Tamil Nadu",
+  "query": "open-meteo:Krishnagiri",
+  "source": "geocode_in_state"
+ },
+ "Andaman And Nicobar Islands|Nicobars": null,
+ "Andaman And Nicobar Islands|North And Middle Andaman": null,
+ "Chhattisgarh|Raigarh": {
+  "lat": 22.06245040893552,
+  "lon": 83.28986274292085,
+  "source": "polygon",
+  "match": "Raigarh, Chhattisgarh"
+ },
+ "Nagaland|Dimapur": {
+  "lat": 25.807387351989803,
+  "lon": 93.82050650704039,
+  "source": "polygon",
+  "match": "Dimapur, Nagaland"
+ },
+ "Andaman And Nicobar Islands|South Andamans": null,
+ "Arunachal Pradesh|Kurung Kumey": {
+  "lat": 27.980548858642635,
+  "lon": 93.28861505479355,
+  "source": "polygon",
+  "match": "Kurung Kumey, Arunachal Pradesh"
+ },
+ "Arunachal Pradesh|Lower Dibang Valley": {
+  "lat": 28.314765930175867,
+  "lon": 95.84328809474397,
+  "source": "polygon",
+  "match": "Lower Dibang Valley, Arunachal Pradesh"
+ },
+ "Gujarat|Patan": {
+  "lat": 23.766951560974206,
+  "lon": 71.75251857412292,
+  "source": "polygon",
+  "match": "Patan, Gujarat"
+ },
+ "Madhya Pradesh|Anuppur": {
+  "lat": 23.149890899658317,
+  "lon": 81.8591415757506,
+  "source": "polygon",
+  "match": "Anuppur, Madhya Pradesh"
+ },
+ "Gujarat|Anand": {
+  "lat": 22.462631225586108,
+  "lon": 72.7412950476807,
+  "source": "polygon",
+  "match": "Anand, Gujarat"
+ },
+ "Gujarat|Navsari": {
+  "lat": 20.836715698242273,
+  "lon": 73.03889409860751,
+  "source": "polygon",
+  "match": "Navsari, Gujarat"
+ },
+ "Bihar|Arwal": {
+  "lat": 25.24281,
+  "lon": 84.66571,
+  "match": "Arwal, Arwal, Bihar",
+  "query": "open-meteo:Arwal",
+  "source": "geocode_in_state"
+ },
+ "Gujarat|Dahod": {
+  "lat": 22.95728588104265,
+  "lon": 74.12496312003859,
+  "source": "polygon",
+  "match": "Dahod, Gujarat"
+ },
+ "Gujarat|Narmada": {
+  "lat": 21.68936061859148,
+  "lon": 73.6990753372962,
+  "source": "polygon",
+  "match": "Narmada, Gujarat"
+ },
+ "Gujarat|Porbandar": {
+  "lat": 21.587570190429716,
+  "lon": 69.88006508000453,
+  "source": "polygon",
+  "match": "Porbandar, Gujarat"
+ },
+ "Jharkhand|Jamtara": {
+  "lat": 23.98159503936779,
+  "lon": 86.92776538031325,
+  "source": "polygon",
+  "match": "Jamtara, Jharkhand"
+ },
+ "Jharkhand|Latehar": {
+  "lat": 23.682640075683537,
+  "lon": 84.48978471760213,
+  "source": "polygon",
+  "match": "Latehar, Jharkhand"
+ },
+ "Jharkhand|Saraikela Kharsawan": {
+  "lat": 22.81902503967291,
+  "lon": 85.91289199819295,
+  "source": "polygon",
+  "match": "Saraikela Kharsawan, Jharkhand"
+ },
+ "Jharkhand|Simdega": {
+  "lat": 22.58185291290289,
+  "lon": 84.54709425221336,
+  "source": "polygon",
+  "match": "Simdega, Jharkhand"
+ },
+ "Madhya Pradesh|Ashoknagar": {
+  "lat": 24.626160621643038,
+  "lon": 77.87041875365138,
+  "source": "polygon",
+  "match": "Ashoknagar, Madhya Pradesh"
+ },
+ "Madhya Pradesh|Burhanpur": {
+  "lat": 21.34390068054205,
+  "lon": 76.37637465273916,
+  "source": "polygon",
+  "match": "Burhanpur, Madhya Pradesh"
+ },
+ "Mizoram|Mamit": {
+  "lat": 23.74664020538333,
+  "lon": 92.45452270878401,
+  "source": "polygon",
+  "match": "Mamit, Mizoram"
+ },
+ "Mizoram|Siaha": {
+  "lat": 22.4899565,
+  "lon": 92.9812107,
+  "match": "Siaha, Saiha, Mizoram, 796901, India",
+  "query": "Siaha district, Mizoram, India",
+  "class": "place",
+  "source": "geocode_in_state"
+ },
+ "Assam|Chirang": {
+  "lat": 26.6464231,
+  "lon": 90.624157,
+  "match": "Chirang, Assam, India",
+  "query": "Chirang district, Assam, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Arunachal Pradesh|Anjaw": {
+  "lat": 28.1562362,
+  "lon": 96.8408917,
+  "match": "Anjaw district, Arunachal Pradesh, India",
+  "query": "Anjaw district, Arunachal Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Haryana|Nuh": {
+  "lat": 28.10296,
+  "lon": 77.00144,
+  "match": "N\u016bh, Nuh, Haryana",
+  "query": "open-meteo:Nuh",
+  "source": "geocode_in_state"
+ },
+ "Mizoram|Lawngtlai": {
+  "lat": 22.353630065918054,
+  "lon": 92.737226046566,
+  "source": "polygon",
+  "match": "Lawngtlai, Mizoram"
+ },
+ "Mizoram|Serchhip": {
+  "lat": 23.30930805206296,
+  "lon": 92.85254111720914,
+  "source": "polygon",
+  "match": "Serchhip, Mizoram"
+ },
+ "Assam|Baksa": {
+  "lat": 26.6275689,
+  "lon": 91.3388551,
+  "match": "Baksa, Assam, India",
+  "query": "Baksa district, Assam, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Assam|Kamrup Metro": null,
+ "Assam|Udalguri": {
+  "lat": 26.75367,
+  "lon": 92.10215,
+  "match": "Udalguri, Udalguri, Assam",
+  "query": "open-meteo:Udalguri",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Narayanpur": {
+  "lat": 19.71794,
+  "lon": 81.24437,
+  "match": "Narayanpur, Narayanpur, Chhattisgarh",
+  "query": "open-meteo:Narayanpur",
+  "source": "geocode_in_state"
+ },
+ "Maharashtra|Palghar": {
+  "lat": 19.69693,
+  "lon": 72.76543,
+  "match": "P\u0101lghar, Palghar, Maharashtra",
+  "query": "open-meteo:Palghar",
+  "source": "geocode_in_state"
+ },
+ "Tripura|Khowai": {
+  "lat": 24.07964,
+  "lon": 91.59972,
+  "match": "Khowai, Khowai, Tripura",
+  "query": "open-meteo:Khowai",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Bijapur": {
+  "lat": 18.79387,
+  "lon": 80.81599,
+  "match": "B\u012bj\u0101pur, Bijapur district, Chhattisgarh",
+  "query": "open-meteo:Bijapur",
+  "source": "geocode_in_state"
+ },
+ "Punjab|Pathankot": {
+  "lat": 32.27484,
+  "lon": 75.65287,
+  "match": "Pathankot, Pathankot, Punjab",
+  "query": "open-meteo:Pathankot",
+  "source": "geocode_in_state"
+ },
+ "Gujarat|Tapi": {
+  "lat": 21.1916567,
+  "lon": 73.5560631,
+  "match": "Tapi, Gujarat, India",
+  "query": "Tapi district, Gujarat, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Punjab|S.A.S Nagar": {
+  "lat": 30.6811687,
+  "lon": 76.7279902,
+  "match": "IT-C2, First Floor, Sector 67 Mohali - India, Chandi Path, Sector 80, Mohali, S.A.S. Nagar (Mohali) Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 160062, India",
+  "query": "S.A.S Nagar district, Punjab, India",
+  "class": "place",
+  "source": "geocode_in_state"
+ },
+ "Punjab|Tarn Taran": {
+  "lat": 31.45191,
+  "lon": 74.92777,
+  "match": "Tarn Taran, Tarn Taran, Punjab",
+  "query": "open-meteo:Tarn Taran",
+  "source": "geocode_in_state"
+ },
+ "Tamil Nadu|Chennai": {
+  "lat": 13.037245750427303,
+  "lon": 80.22571509368035,
+  "source": "polygon",
+  "match": "Chennai, Tamil Nadu"
+ },
+ "Jammu And Kashmir|Bandipora": {
+  "lat": 34.4232433,
+  "lon": 74.635965,
+  "match": "Bandipora, Bandipore, Jammu and Kashmir, 193502, India",
+  "query": "Bandipora, Jammu And Kashmir, India",
+  "class": "place",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Ganderbal": {
+  "lat": 34.22619,
+  "lon": 74.77478,
+  "match": "Ganderbal, Ganderbal District, Jammu and Kashmir",
+  "query": "open-meteo:Ganderbal",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Kishtwar": {
+  "lat": 33.31346,
+  "lon": 75.76726,
+  "match": "Kishtw\u0101r, Kishtwar, Jammu and Kashmir",
+  "query": "open-meteo:Kishtwar",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Kulgam": {
+  "lat": 33.64456,
+  "lon": 75.01923,
+  "match": "Kulgam, Kulgam, Jammu and Kashmir",
+  "query": "open-meteo:Kulgam",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Ramban": {
+  "lat": 33.24278,
+  "lon": 75.23513,
+  "match": "R\u0101mban, Ramban District, Jammu and Kashmir",
+  "query": "open-meteo:Ramban",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Reasi": {
+  "lat": 33.08115,
+  "lon": 74.83242,
+  "match": "Reasi, Reasi, Jammu and Kashmir",
+  "query": "open-meteo:Reasi",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Samba": {
+  "lat": 32.56245,
+  "lon": 75.11993,
+  "match": "S\u0101mba, Samba District, Jammu and Kashmir",
+  "query": "open-meteo:Samba",
+  "source": "geocode_in_state"
+ },
+ "Jammu And Kashmir|Shopian": {
+  "lat": 33.71723,
+  "lon": 74.83413,
+  "match": "Shopian, Shopian, Jammu and Kashmir",
+  "query": "open-meteo:Shopian",
+  "source": "geocode_in_state"
+ },
+ "Karnataka|Bengaluru South": {
+  "lat": 12.720006,
+  "lon": 77.3184199,
+  "match": "Bengaluru South, Karnataka, India",
+  "query": "Bengaluru South district, Karnataka, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Karnataka|Chikkaballapura": {
+  "lat": 13.5897941,
+  "lon": 77.778793,
+  "match": "Chikkaballapura, Karnataka, India",
+  "query": "Chikkaballapura district, Karnataka, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Punjab|Barnala": {
+  "lat": 30.37451,
+  "lon": 75.5487,
+  "match": "Barn\u0101la, Barnala, Punjab",
+  "query": "open-meteo:Barnala",
+  "source": "geocode_in_state"
+ },
+ "Haryana|Palwal": {
+  "lat": 28.14469,
+  "lon": 77.32546,
+  "match": "Palwal, Palwal District, Haryana",
+  "query": "open-meteo:Palwal",
+  "source": "geocode_in_state"
+ },
+ "Jharkhand|Khunti": {
+  "lat": 23.07602,
+  "lon": 85.27818,
+  "match": "Khunti, Khunti District, Jharkhand",
+  "query": "open-meteo:Khunti",
+  "source": "geocode_in_state"
+ },
+ "Jharkhand|Ramgarh": {
+  "lat": 23.6303,
+  "lon": 85.52156,
+  "match": "R\u0101mgarh, Ramgarh District, Jharkhand",
+  "query": "open-meteo:Ramgarh",
+  "source": "geocode_in_state"
+ },
+ "Madhya Pradesh|Alirajpur": {
+  "lat": 22.30393,
+  "lon": 74.35568,
+  "match": "Alirajpur, Alirajpur, Madhya Pradesh",
+  "query": "open-meteo:Alirajpur",
+  "source": "geocode_in_state"
+ },
+ "Madhya Pradesh|Singrauli": {
+  "lat": 24.19973,
+  "lon": 82.67535,
+  "match": "Singrauli, Singrauli, Madhya Pradesh",
+  "query": "open-meteo:Singrauli",
+  "source": "geocode_in_state"
+ },
+ "Nagaland|Peren": {
+  "lat": 25.56743,
+  "lon": 93.76056,
+  "match": "Lakema, Peren District, Nagaland",
+  "query": "open-meteo:Peren",
+  "source": "geocode_in_state"
+ },
+ "Nagaland|Kiphire": {
+  "lat": 25.86785,
+  "lon": 94.78572,
+  "match": "Kiphire, Kiphire District, Nagaland",
+  "query": "open-meteo:Kiphire",
+  "source": "geocode_in_state"
+ },
+ "Nagaland|Longleng": {
+  "lat": 26.48989,
+  "lon": 94.81772,
+  "match": "Longleng, Longleng, Nagaland",
+  "query": "open-meteo:Longleng",
+  "source": "geocode_in_state"
+ },
+ "Tamil Nadu|Ariyalur": {
+  "lat": 11.144215106964168,
+  "lon": 79.25397043356313,
+  "source": "polygon",
+  "match": "Ariyalur, Tamil Nadu"
+ },
+ "Tamil Nadu|Tiruppur": {
+  "lat": 11.11541,
+  "lon": 77.35456,
+  "match": "Tirupur, Tiruppur, Tamil Nadu",
+  "query": "open-meteo:Tiruppur",
+  "source": "geocode_in_state"
+ },
+ "Uttar Pradesh|Kasganj": {
+  "lat": 27.80882,
+  "lon": 78.64579,
+  "match": "Kasganj, Kasganj District, Uttar Pradesh",
+  "query": "open-meteo:Kasganj",
+  "source": "geocode_in_state"
+ },
+ "Karnataka|Yadgir": {
+  "lat": 16.77007,
+  "lon": 77.13755,
+  "match": "Yadgir, Yadgir, Karnataka",
+  "query": "open-meteo:Yadgir",
+  "source": "geocode_in_state"
+ },
+ "Uttar Pradesh|Amethi": {
+  "lat": 26.15696,
+  "lon": 81.80519,
+  "match": "Ameth\u012b, Amethi, Uttar Pradesh",
+  "query": "open-meteo:Amethi",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Balod": {
+  "lat": 20.73081,
+  "lon": 81.20578,
+  "match": "Balod, Balod, Chhattisgarh",
+  "query": "open-meteo:Balod",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Balodabazar-Bhatapara": null,
+ "Chhattisgarh|Balrampur-Ramanujganj": null,
+ "Chhattisgarh|Bemetara": {
+  "lat": 21.71556,
+  "lon": 81.53423,
+  "match": "Bemet\u0101ra, Bemetara, Chhattisgarh",
+  "query": "open-meteo:Bemetara",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Gariyaband": {
+  "lat": 20.5267561,
+  "lon": 82.1917217,
+  "match": "Bindranavagarh(Gariyaband) Tahsil, Gariaband, Chhattisgarh, India",
+  "query": "Gariyaband district, Chhattisgarh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Kondagaon": {
+  "lat": 19.59083,
+  "lon": 81.664,
+  "match": "Kondagaon, Kondagaon, Chhattisgarh",
+  "query": "open-meteo:Kondagaon",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Mungeli": {
+  "lat": 22.06566,
+  "lon": 81.68543,
+  "match": "Mungeli, Mungeli, Chhattisgarh",
+  "query": "open-meteo:Mungeli",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Sukma": {
+  "lat": 18.39014,
+  "lon": 81.65941,
+  "match": "Sukma, Sukma, Chhattisgarh",
+  "query": "open-meteo:Sukma",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Surajpur": {
+  "lat": 23.21347,
+  "lon": 82.86836,
+  "match": "Surajpur, Surajpur, Chhattisgarh",
+  "query": "open-meteo:Surajpur",
+  "source": "geocode_in_state"
+ },
+ "Punjab|Fazilka": {
+  "lat": 30.40207,
+  "lon": 74.02836,
+  "match": "Fazilka, Fazilka, Punjab",
+  "query": "open-meteo:Fazilka",
+  "source": "geocode_in_state"
+ },
+ "Tripura|Gomati": {
+  "lat": 23.4278179,
+  "lon": 91.6149726,
+  "match": "Gomati, Tripura, India",
+  "query": "Gomati district, Tripura, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Tripura|Sepahijala": null,
+ "Tripura|Unakoti": {
+  "lat": 24.1909849,
+  "lon": 92.0460483,
+  "match": "Unakoti, Tripura, India",
+  "query": "Unakoti district, Tripura, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Uttar Pradesh|Hapur": {
+  "lat": 28.72985,
+  "lon": 77.78068,
+  "match": "H\u0101pur, Hapur, Uttar Pradesh",
+  "query": "open-meteo:Hapur",
+  "source": "geocode_in_state"
+ },
+ "Uttar Pradesh|Sambhal": {
+  "lat": 28.58498,
+  "lon": 78.56959,
+  "match": "Sambhal, Sambhal, Uttar Pradesh",
+  "query": "open-meteo:Sambhal",
+  "source": "geocode_in_state"
+ },
+ "Uttar Pradesh|Shamli": {
+  "lat": 29.4497,
+  "lon": 77.30959,
+  "match": "Shamli, Shamli, Uttar Pradesh",
+  "query": "open-meteo:Shamli",
+  "source": "geocode_in_state"
+ },
+ "Arunachal Pradesh|Longding": {
+  "lat": 26.88412,
+  "lon": 95.31946,
+  "match": "Longding, Longding, Arunachal Pradesh",
+  "query": "open-meteo:Longding",
+  "source": "geocode_in_state"
+ },
+ "Madhya Pradesh|Agar-Malwa": {
+  "lat": 23.935092,
+  "lon": 76.1449595,
+  "match": "Agar Malwa, Madhya Pradesh, India",
+  "query": "Agar-Malwa district, Madhya Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Meghalaya|North Garo Hills": {
+  "lat": 25.33544826507577,
+  "lon": 90.56817132639085,
+  "source": "polygon",
+  "match": "South Garo Hills, Meghalaya"
+ },
+ "Meghalaya|South West Garo Hills": {
+  "lat": 25.33544826507577,
+  "lon": 90.56817132639085,
+  "source": "polygon",
+  "match": "South Garo Hills, Meghalaya"
+ },
+ "Meghalaya|South West Khasi Hills": {
+  "lat": 25.519104957580595,
+  "lon": 91.17047296703387,
+  "source": "polygon",
+  "match": "West Khasi Hills, Meghalaya"
+ },
+ "Meghalaya|West Jaintia Hills": {
+  "lat": 25.395805358886776,
+  "lon": 92.40262287448368,
+  "source": "polygon",
+  "match": "Jaintia Hills, Meghalaya"
+ },
+ "The Dadra And Nagar Haveli And Daman And Diu|Daman": null,
+ "The Dadra And Nagar Haveli And Daman And Diu|Diu": null,
+ "Arunachal Pradesh|Namsai": {
+  "lat": 27.66904,
+  "lon": 95.86395,
+  "match": "Namsai, Namsai, Arunachal Pradesh",
+  "query": "open-meteo:Namsai",
+  "source": "geocode_in_state"
+ },
+ "Gujarat|Arvalli": null,
+ "Gujarat|Botad": {
+  "lat": 22.16917,
+  "lon": 71.66671,
+  "match": "Botad, Botad, Gujarat",
+  "query": "open-meteo:Botad",
+  "source": "geocode_in_state"
+ },
+ "Gujarat|Chhotaudepur": null,
+ "Gujarat|Devbhumi Dwarka": {
+  "lat": 22.2424747,
+  "lon": 68.9671448,
+  "match": "Devbhumi Dwarka, Okhamandal Taluka, Devbhumi Dwaraka, Gujarat, 361335, India",
+  "query": "Devbhumi Dwarka, Gujarat, India",
+  "class": "place",
+  "source": "geocode_in_state"
+ },
+ "Gujarat|Gir Somnath": {
+  "lat": 20.9298181,
+  "lon": 70.7627578,
+  "match": "Gir Somnath, Gujarat, India",
+  "query": "Gir Somnath district, Gujarat, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Gujarat|Mahisagar": {
+  "lat": 23.1912194,
+  "lon": 73.6644398,
+  "match": "Mahisagar, Gujarat, India",
+  "query": "Mahisagar district, Gujarat, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Gujarat|Morbi": {
+  "lat": 22.8003959,
+  "lon": 70.886232,
+  "match": "Morbi, Gujarat, India",
+  "query": "Morbi district, Gujarat, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Haryana|Charkhi Dadri": {
+  "lat": 28.6000997,
+  "lon": 76.1123707,
+  "match": "Charkhi Dadri, Haryana, India",
+  "query": "Charkhi Dadri district, Haryana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "West Bengal|Alipurduar": {
+  "lat": 26.6288169,
+  "lon": 89.4537824,
+  "match": "Alipurduar, West Bengal, India",
+  "query": "Alipurduar district, West Bengal, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Arunachal Pradesh|Kra Daadi": {
+  "lat": 27.9635418,
+  "lon": 93.7665654,
+  "match": "Kra Daadi, Arunachal Pradesh, India",
+  "query": "Kra Daadi district, Arunachal Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Arunachal Pradesh|Siang": {
+  "lat": 28.477492,
+  "lon": 94.8165573,
+  "match": "Siang district, Arunachal Pradesh, 791102, India",
+  "query": "Siang district, Arunachal Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Maharashtra|Mumbai Suburban": {
+  "lat": 19.1309844,
+  "lon": 72.8894618,
+  "match": "Mumbai Suburban District, Maharashtra, India",
+  "query": "Mumbai Suburban district, Maharashtra, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Bhadradri Kothagudem": {
+  "lat": 17.7166633,
+  "lon": 80.5712609,
+  "match": "Bhadradri Kothagudem, Telangana, India",
+  "query": "Bhadradri Kothagudem district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Hanumakonda": {
+  "lat": 18.032699,
+  "lon": 79.4283969,
+  "match": "Hanumakonda, Telangana, India",
+  "query": "Hanumakonda district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Jagitial": {
+  "lat": 18.79972,
+  "lon": 78.92829,
+  "match": "Jagitial, Jagitial, Telangana",
+  "query": "open-meteo:Jagitial",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Jangoan": {
+  "lat": 17.7557919,
+  "lon": 79.1323896,
+  "match": "Jangoan mandal, Jangaon, Telangana, 506167, India",
+  "query": "Jangoan, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Jayashankar Bhupalapally": {
+  "lat": 18.5159872,
+  "lon": 79.9693966,
+  "match": "Jayashankar Bhupalapally, Telangana, India",
+  "query": "Jayashankar Bhupalapally district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Kamareddy": {
+  "lat": 18.316551,
+  "lon": 78.0539381,
+  "match": "Kamareddy, Telangana, India",
+  "query": "Kamareddy district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Jogulamba Gadwal": {
+  "lat": 16.0999202,
+  "lon": 77.7341584,
+  "match": "Jogulamba Gadwal, Telangana, India",
+  "query": "Jogulamba Gadwal district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Kumuram Bheem Asifabad": {
+  "lat": 19.3338189,
+  "lon": 79.4219793,
+  "match": "Kumuram Bheem Asifabad, Telangana, India",
+  "query": "Kumuram Bheem Asifabad district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Mahabubabad": {
+  "lat": 17.7138983,
+  "lon": 80.0413425,
+  "match": "Mahabubabad, Telangana, India",
+  "query": "Mahabubabad district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Mancherial": {
+  "lat": 18.87074,
+  "lon": 79.42863,
+  "match": "Mancherial, Mancherial, Telangana",
+  "query": "open-meteo:Mancherial",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Medchal Malkajgiri": {
+  "lat": 17.5349835,
+  "lon": 78.5246387,
+  "match": "Medchal\u2013Malkajgiri, Telangana, India",
+  "query": "Medchal Malkajgiri district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Nagarkurnool": {
+  "lat": 16.4157626,
+  "lon": 78.6830433,
+  "match": "Nagarkurnool, Telangana, India",
+  "query": "Nagarkurnool district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Nirmal": {
+  "lat": 19.09685,
+  "lon": 78.34407,
+  "match": "Nirmal, Nirmal, Telangana",
+  "query": "open-meteo:Nirmal",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Peddapalli": {
+  "lat": 18.61357,
+  "lon": 79.37442,
+  "match": "Peddapalli, Peddapalli, Telangana",
+  "query": "open-meteo:Peddapalli",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Rajanna Sircilla": {
+  "lat": 18.452116,
+  "lon": 78.7645584,
+  "match": "Rajanna Sircilla, Telangana, India",
+  "query": "Rajanna Sircilla district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Sangareddy": {
+  "lat": 17.8684342,
+  "lon": 77.8227189,
+  "match": "Sangareddy, Telangana, India",
+  "query": "Sangareddy district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Siddipet": {
+  "lat": 18.10483,
+  "lon": 78.84858,
+  "match": "Siddipet, Siddipet, Telangana",
+  "query": "open-meteo:Siddipet",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Suryapet": {
+  "lat": 17.14054,
+  "lon": 79.62045,
+  "match": "Suri\u0101pet, Suryapet, Telangana",
+  "query": "open-meteo:Suryapet",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Vikarabad": {
+  "lat": 17.3381,
+  "lon": 77.90441,
+  "match": "Vik\u0101r\u0101b\u0101d, Vikarabad, Telangana",
+  "query": "open-meteo:Vikarabad",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Wanaparthy": {
+  "lat": 16.36738,
+  "lon": 78.06889,
+  "match": "Wanparti, Wanaparthy, Telangana",
+  "query": "open-meteo:Wanaparthy",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Yadadri Bhuvanagiri": {
+  "lat": 17.4281967,
+  "lon": 79.090491,
+  "match": "Yadadri Bhuvanagiri, Telangana, India",
+  "query": "Yadadri Bhuvanagiri district, Telangana, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "West Bengal|Jhargram": {
+  "lat": 22.45384,
+  "lon": 86.99497,
+  "match": "Jh\u0101rgr\u0101m, Jhargram, West Bengal",
+  "query": "open-meteo:Jhargram",
+  "source": "geocode_in_state"
+ },
+ "West Bengal|Kalimpong": {
+  "lat": 27.05623,
+  "lon": 88.46207,
+  "match": "Kalimpong, \u041a\u0440\u0443\u043a\u0435\u0442\u0438, Kalimpong, West Bengal",
+  "query": "open-meteo:Kalimpong",
+  "source": "geocode_in_state"
+ },
+ "West Bengal|Paschim Bardhaman": {
+  "lat": 23.6461884,
+  "lon": 87.1587969,
+  "match": "Paschim Bardhaman, West Bengal, India",
+  "query": "Paschim Bardhaman district, West Bengal, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Arunachal Pradesh|Kamle": {
+  "lat": 27.7312325,
+  "lon": 94.0964663,
+  "match": "Kamle, Arunachal Pradesh, India",
+  "query": "Kamle district, Arunachal Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Arunachal Pradesh|Lower Siang": {
+  "lat": 27.8006983,
+  "lon": 94.5650233,
+  "match": "Lower Siang, Arunachal Pradesh, 787052, India",
+  "query": "Lower Siang district, Arunachal Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Mulugu": {
+  "lat": 18.191,
+  "lon": 79.943,
+  "match": "Mulugu, Mulugu, Telangana",
+  "query": "open-meteo:Mulugu",
+  "source": "geocode_in_state"
+ },
+ "Telangana|Narayanpet": {
+  "lat": 16.74799,
+  "lon": 77.4954,
+  "match": "N\u0101r\u0101yanpet, Narayanpet, Telangana",
+  "query": "open-meteo:Narayanpet",
+  "source": "geocode_in_state"
+ },
+ "Arunachal Pradesh|Leparada": null,
+ "Arunachal Pradesh|Pakke Kessang": {
+  "lat": 27.1582856,
+  "lon": 93.1561502,
+  "match": "Pakke-Kessang, Arunachal Pradesh, 790103, India",
+  "query": "Pakke Kessang district, Arunachal Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Arunachal Pradesh|Shi Yomi": {
+  "lat": 28.52999,
+  "lon": 94.37322,
+  "match": "Shi Yomi, Shi Yomi, Arunachal Pradesh",
+  "query": "open-meteo:Shi Yomi",
+  "source": "geocode_in_state"
+ },
+ "Assam|Biswanath": {
+  "lat": 26.72577,
+  "lon": 93.14659,
+  "match": "Biswanath Chariali, Biswanath, Assam",
+  "query": "open-meteo:Biswanath",
+  "source": "geocode_in_state"
+ },
+ "Assam|Charaideo": {
+  "lat": 27.0696859,
+  "lon": 95.0642272,
+  "match": "Charaideo, Assam, India",
+  "query": "Charaideo district, Assam, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Assam|Hojai": {
+  "lat": 26.00281,
+  "lon": 92.85605,
+  "match": "Hoj\u0101i, Hojai, Assam",
+  "query": "open-meteo:Hojai",
+  "source": "geocode_in_state"
+ },
+ "Assam|Majuli": {
+  "lat": 26.95,
+  "lon": 94.16667,
+  "match": "M\u0101juli, Majuli, Assam",
+  "query": "open-meteo:Majuli",
+  "source": "geocode_in_state"
+ },
+ "Assam|South Salmara Mancachar": null,
+ "Assam|West Karbi Anglong": {
+  "lat": 25.847554206848258,
+  "lon": 92.58868730016384,
+  "source": "polygon",
+  "match": "Karbi Anglong, Assam"
+ },
+ "Chhattisgarh|Gaurela-Pendra-Marwahi": {
+  "lat": 22.8313186,
+  "lon": 81.958966,
+  "match": "Gaurela-Pendra-Marwahi, Chhattisgarh, India",
+  "query": "Gaurela-Pendra-Marwahi district, Chhattisgarh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Madhya Pradesh|Niwari": {
+  "lat": 25.3123152,
+  "lon": 78.667564,
+  "match": "Niwari, Madhya Pradesh, India",
+  "query": "Niwari district, Madhya Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Tamil Nadu|Chengalpattu": {
+  "lat": 12.69184,
+  "lon": 79.97661,
+  "match": "Chengalpattu, Chengalpattu district, Tamil Nadu",
+  "query": "open-meteo:Chengalpattu",
+  "source": "geocode_in_state"
+ },
+ "Tamil Nadu|Kallakurichi": {
+  "lat": 11.73379,
+  "lon": 78.95925,
+  "match": "Kallakurichi, Kallakurichi district, Tamil Nadu",
+  "query": "open-meteo:Kallakurichi",
+  "source": "geocode_in_state"
+ },
+ "Tamil Nadu|Ranipet": {
+  "lat": 12.92471,
+  "lon": 79.33331,
+  "match": "Ranipet, Ranipet district, Tamil Nadu",
+  "query": "open-meteo:Ranipet",
+  "source": "geocode_in_state"
+ },
+ "Tamil Nadu|Tenkasi": {
+  "lat": 8.96003,
+  "lon": 77.31525,
+  "match": "Thenkasi, Tenkasi district, Tamil Nadu",
+  "query": "open-meteo:Tenkasi",
+  "source": "geocode_in_state"
+ },
+ "Tamil Nadu|Tirupathur": {
+  "lat": 12.4529622,
+  "lon": 78.5531439,
+  "match": "Tirupathur, Tirupattur, Tamil Nadu, India",
+  "query": "Tirupathur, Tamil Nadu, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Mizoram|Hnahthial": {
+  "lat": 22.96611,
+  "lon": 92.92966,
+  "match": "Hnahthial, Hnahthial, Mizoram",
+  "query": "open-meteo:Hnahthial",
+  "source": "geocode_in_state"
+ },
+ "Mizoram|Khawzawl": {
+  "lat": 23.51771,
+  "lon": 93.18886,
+  "match": "Khawzawl, Khawzawl, Mizoram",
+  "query": "open-meteo:Khawzawl",
+  "source": "geocode_in_state"
+ },
+ "Mizoram|Saitual": {
+  "lat": 23.68307,
+  "lon": 92.96712,
+  "match": "Saitual, Saitual, Mizoram",
+  "query": "open-meteo:Saitual",
+  "source": "geocode_in_state"
+ },
+ "Tamil Nadu|Mayiladuthurai": {
+  "lat": 11.10354,
+  "lon": 79.655,
+  "match": "Mayiladuthurai, Mayiladuthurai district, Tamil Nadu",
+  "query": "open-meteo:Mayiladuthurai",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Annamayya": {
+  "lat": 13.7883575,
+  "lon": 78.6346286,
+  "match": "Annamayya, Andhra Pradesh, India",
+  "query": "Annamayya district, Andhra Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Nagaland|Noklak": {
+  "lat": 26.19845,
+  "lon": 95.01658,
+  "match": "Noklak, Noklak, Nagaland",
+  "query": "open-meteo:Noklak",
+  "source": "geocode_in_state"
+ },
+ "Punjab|Malerkotla": {
+  "lat": 30.5372203,
+  "lon": 75.9088832,
+  "match": "Malerkotla, Punjab, India",
+  "query": "Malerkotla district, Punjab, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Sikkim|Pakyong": {
+  "lat": 27.24184,
+  "lon": 88.59838,
+  "match": "P\u0101kyong, Pakyong, Sikkim",
+  "query": "open-meteo:Pakyong",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Alluri Sitharama Raju": {
+  "lat": 18.0591962,
+  "lon": 82.6749006,
+  "match": "Alluri Sitharama Raju District, Andhra Pradesh, India",
+  "query": "Alluri Sitharama Raju district, Andhra Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Anakapalli": {
+  "lat": 17.6715331,
+  "lon": 82.7747567,
+  "match": "Anakapalli District, Andhra Pradesh, India",
+  "query": "Anakapalli district, Andhra Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Bapatla": {
+  "lat": 15.90422,
+  "lon": 80.46743,
+  "match": "B\u0101patla, Bapatla, Andhra Pradesh",
+  "query": "open-meteo:Bapatla",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Dr. B.R. Ambedkar Konaseema": {
+  "lat": 16.6294048,
+  "lon": 82.081931,
+  "match": "Dr. B.R. Ambedkar Konaseema District, Andhra Pradesh, India",
+  "query": "Dr. B.R. Ambedkar Konaseema district, Andhra Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Eluru": {
+  "lat": 16.71311,
+  "lon": 81.10437,
+  "match": "Eluru, Eluru, Andhra Pradesh",
+  "query": "open-meteo:Eluru",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Kakinada": {
+  "lat": 16.96036,
+  "lon": 82.23809,
+  "match": "K\u0101kin\u0101da, Kakinada, Andhra Pradesh",
+  "query": "open-meteo:Kakinada",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Nandyal": {
+  "lat": 15.47799,
+  "lon": 78.4836,
+  "match": "Nandy\u0101l, Nandyal, Andhra Pradesh",
+  "query": "open-meteo:Nandyal",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Ntr": {
+  "lat": 16.8169118,
+  "lon": 80.2502299,
+  "match": "NTR District, Andhra Pradesh, India",
+  "query": "Ntr district, Andhra Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Palnadu": {
+  "lat": 16.3231038,
+  "lon": 79.6975049,
+  "match": "Palnadu District, Andhra Pradesh, India",
+  "query": "Palnadu district, Andhra Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Parvathipuram Manyam": {
+  "lat": 18.7514985,
+  "lon": 83.5487473,
+  "match": "Parvathipuram Manyam District, Andhra Pradesh, India",
+  "query": "Parvathipuram Manyam district, Andhra Pradesh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Sri Sathya Sai": {
+  "lat": 14.14864,
+  "lon": 77.79097,
+  "match": "Sri Sathya Sai Airport, Sri Sathya Sai, Andhra Pradesh",
+  "query": "open-meteo:Sri Sathya Sai",
+  "source": "geocode_in_state"
+ },
+ "Andhra Pradesh|Tirupati": {
+  "lat": 13.63551,
+  "lon": 79.41989,
+  "match": "Tirupati, Tirupati, Andhra Pradesh",
+  "query": "open-meteo:Tirupati",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Khairagarh-Chhuikhadan-Gandai": {
+  "lat": 21.528849,
+  "lon": 80.9484326,
+  "match": "Khairagarh-Chhuikhadan-Gandai, Chhattisgarh, India",
+  "query": "Khairagarh-Chhuikhadan-Gandai district, Chhattisgarh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Manendragarh-Chirmiri-Bharatpur(M C B)": null,
+ "Chhattisgarh|Mohla-Manpur-Ambagarh Chouki": null,
+ "Chhattisgarh|Sakti": {
+  "lat": 22.02662,
+  "lon": 82.96091,
+  "match": "Sakt\u012b, Sakti, Chhattisgarh",
+  "query": "open-meteo:Sakti",
+  "source": "geocode_in_state"
+ },
+ "Chhattisgarh|Sarangarh-Bilaigarh": {
+  "lat": 21.5427809,
+  "lon": 83.1261357,
+  "match": "Sarangarh-Bilaigarh, Chhattisgarh, India",
+  "query": "Sarangarh-Bilaigarh district, Chhattisgarh, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Karnataka|Vijayanagara": {
+  "lat": 14.9428567,
+  "lon": 76.0448007,
+  "match": "Vijayanagara, Karnataka, India",
+  "query": "Vijayanagara district, Karnataka, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Nagaland|Chumoukedima": {
+  "lat": 25.808681,
+  "lon": 93.714867,
+  "match": "Ch\u00fcmoukedima, Nagaland, India",
+  "query": "Chumoukedima district, Nagaland, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Nagaland|Niuland": {
+  "lat": 25.8504955,
+  "lon": 93.9180019,
+  "match": "Niuland, Nagaland, India",
+  "query": "Niuland district, Nagaland, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Nagaland|Shamator": {
+  "lat": 26.0714153,
+  "lon": 94.8745224,
+  "match": "Shamator, Nagaland, India",
+  "query": "Shamator district, Nagaland, India",
+  "class": "boundary",
+  "source": "geocode_in_state"
+ },
+ "Nagaland|Tseminyu": {
+  "lat": 25.92474,
+  "lon": 94.21615,
+  "match": "Tseminyu, Tseminyu, Nagaland",
+  "query": "open-meteo:Tseminyu",
+  "source": "geocode_in_state"
+ },
+ "Sikkim|Soreng": {
+  "lat": 27.16902,
+  "lon": 88.20263,
+  "match": "Soreng, Soreng, Sikkim",
+  "query": "open-meteo:Soreng",
+  "source": "geocode_in_state"
+ }
+}

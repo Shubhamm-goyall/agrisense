@@ -1,0 +1,35 @@
+# secrets and local accounts
+.env
+.env.local
+data/secret.key
+data/agrisense.db
+data/agrisense.db-*
+
+# downloaded raw data (rebuilt by ml/fetch_data.py) and live API caches
+data/raw/
+data/cache/
+
+# build output and dependencies
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# demo video material is kept outside the repository
+video/
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.toc
+report/*.lot
+report/*.lof
+report/*.out
+
+# editor and OS files
+.DS_Store
+.idea/
+.vscode/
+

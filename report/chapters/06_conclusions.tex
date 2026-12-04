@@ -1,0 +1,34 @@
+%================== CHAPTER 6 : CONCLUSIONS AND FUTURE DIRECTIONS ==================
+\chapterpage{6 -CONCLUSIONS AND FUTURE DIRECTIONS}{CONCLUSIONS AND FUTURE DIRECTIONS}
+\vspace{-14pt}
+\sect{6.1 Conclusions}
+AgriSense shows that a useful, honest crop decision system for Punjab can be built entirely from public data and open tools. Starting from a field drawn on a map, it reads the field's soil, climate, seasonal forecast, vegetation and nearby soil tests, ranks the crops that suit the plot for the current date, and explains yield, profit, water and the sowing window in the farmer's language. After sowing, the field becomes a crop diary in which the farmer can ask questions by voice, photo or text and hear the answer.
+
+The machine learning results are solid where they should be and honest where they are not. For crop suitability, tree ensembles reach an ROC AUC of 0.94 and a precision at three of 0.93 on districts they never saw, well above the national baseline (0.71), and the probabilities are well calibrated (ECE 0.006). For yield, a state median is hard to beat, so yields are shown as ranges with their basis. For the seasonal forecast, we found that weather explains little of the year to year change in irrigated Punjab yields, and we used the forecast for water and warnings instead of letting it move the yield. We consider this measured restraint one of the main contributions of the project.
+
+The assistant shows that a general language model becomes a reliable farm advisor only when it is grounded in the local guide and the farmer's own field and told to speak plainly. With the whole PAU chapter in its context, every dose we checked matched the book, and the answers were short enough to be understood by ear.
+
+\sect{6.2 Environmental, Economic and Societal Benefits}
+\B{Environmental.} Every recommendation shows the water a crop needs on the field in litres, and the water a method such as bed planting or laser levelling would save, with the hours of pumping avoided. The water goal ranks crops by water need, and the alternatives show how much water a partial switch from paddy or wheat would save. Fertiliser and spray advice follows PAU doses and nearby soil test shortages, which discourages overuse. Over many farms, these small choices reduce groundwater pumping, the electricity it consumes and chemical runoff.
+
+\B{Economic.} The farmer sees profit per acre at MSP, the cost of cultivation, live mandi prices and a bad year estimate before sowing. Alternatives are tested against six years of official prices rather than hopes, and the late sowing penalty for wheat makes the cost of delay concrete. After sowing, timely advice on pests, diseases and nutrients protects the investment already made.
+
+\B{Societal.} The application works in Punjabi, Hindi and English, accepts spoken questions and speaks its answers, so farmers with little schooling can use it without help. It keeps a record of the season that the farmer can show to a KVK officer, and it always points to the KVK when a problem needs an expert. Personal data is kept to a name and a phone number.
+
+\sect{6.3 Reflections}
+The most important lesson was to test every idea before trusting it. Several features we were sure about did not survive measurement: the seasonal forecast barely moves irrigated yields, a decorative forecast component in the ranking added nothing, and our first assistant answers missed the spray tables because we had chosen PAU pages by keyword. Each time, the honest fix was simpler than the original idea.
+
+The second lesson was that the farmer's experience matters as much as the model. Automatic inputs, a five crop picker, voice input, spoken answers and plain language did more for usability than any improvement in accuracy. Writing for the ear, with short sentences and brand names that farmers ask for in the shop, was a skill in itself.
+
+The third lesson was about working as a team on a system with many connected parts. Clear interfaces between the data, model, planner and assistant modules, a shared test suite and a disk cache for every outside service let five people work in parallel without breaking each other's work.
+
+\sect{6.4 Future Work}
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+\item \B{Field study.} Validate the advice with practising farmers and a PAU or KVK agronomist over a full season, and measure whether farmers follow it and what it changes.
+\item \B{Field level yield.} Combine Sentinel-2 time series with the crop diary's sowing dates to estimate yield at field level, and learn from farmers' reported harvests.
+\item \B{Offline and low data use.} Cache the crop diary and recent answers on the phone, and offer an SMS or IVR channel for farmers without data.
+\item \B{More languages and voices.} Add more regional languages and a natural Punjabi voice for streaming answers.
+\item \B{Disease detection model.} Train a dedicated image model on labelled photos of Punjab crop diseases to give the assistant a second opinion.
+\item \B{Integration with government services.} Link to the Soil Health Card of the farmer's own field, procurement schedules and crop insurance deadlines.
+\item \B{Wider coverage.} Extend the PAU rules to the guides of neighbouring states, starting with Haryana.
+\end{enumerate}

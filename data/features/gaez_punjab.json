@@ -1,0 +1,194 @@
+{
+ "bbox": [
+  73.8,
+  29.5,
+  77.0,
+  32.6
+ ],
+ "crops": {
+  "whe": {
+   "name": "Wheat",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "rcw": {
+   "name": "Wetland rice",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "mze": {
+   "name": "Maize",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "cot": {
+   "name": "Cotton",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "suc": {
+   "name": "Sugarcane",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "rsd": {
+   "name": "Rapeseed",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "chk": {
+   "name": "Chickpea",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "brl": {
+   "name": "Barley",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "pml": {
+   "name": "Pearl millet",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "srg": {
+   "name": "Sorghum",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "grd": {
+   "name": "Groundnut",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "soy": {
+   "name": "Soybean",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "sfl": {
+   "name": "Sunflower",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "pig": {
+   "name": "Pigeonpea",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "cow": {
+   "name": "Cowpea",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "pea": {
+   "name": "Dry pea",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "phb": {
+   "name": "Phaseolus bean",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "grm": {
+   "name": "Gram (green gram)",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "wpo": {
+   "name": "White potato",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "spo": {
+   "name": "Sweet potato",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "oni": {
+   "name": "Onion",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "tom": {
+   "name": "Tomato",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "cab": {
+   "name": "Cabbage",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "car": {
+   "name": "Carrot",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "cit": {
+   "name": "Citrus",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "ban": {
+   "name": "Banana",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "olv": {
+   "name": "Olive",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "alf": {
+   "name": "Alfalfa",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "oat": {
+   "name": "Oat",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "rye": {
+   "name": "Rye",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "flx": {
+   "name": "Flax",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "tob": {
+   "name": "Tobacco",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "sub": {
+   "name": "Sugarbeet",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "fml": {
+   "name": "Foxtail millet",
+   "water": "Hg",
+   "yield_water": "Hg"
+  },
+  "bck": {
+   "name": "Buckwheat",
+   "water": "Hg",
+   "yield_water": "Hg"
+  }
+ },
+ "source": "FAO/IIASA GAEZ v4, 5 arc-min, CRU-TS 1981-2010, high input",
+ "transform": [
+  0.08333333333333333,
+  0.0,
+  73.75,
+  0.0,
+  -0.08333333333333333,
+  32.66666666666667
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "extra": {
+  "potato": {
+   "en": "Potato",
+   "pa": "ਆਲੂ",
+   "hi": "आलू",
+   "emoji": "🥔",
+   "color": "#d1a35c",
+   "season": "Rabi",
+   "replaces": "wheat",
+   "mandi": "Potato",
+   "apy": "Potato",
+   "gaez": "wpo",
+   "sow_month": 10,
+   "windows": [
+    {
+     "id": "main",
+     "start": "10-01",
+     "end": "10-31",
+     "late_end": "11-15",
+     "ref": "PAU-K p149-150 (cropping systems)"
+    }
+   ],
+   "kc": [
+    0.5,
+    1.15,
+    0.75
+   ],
+   "stages": [
+    25,
+    30,
+    30,
+    20
+   ],
+   "kc_ref": "FAO-56 Tables 11-12",
+   "yield_q_ha": 276.66,
+   "yield_district_q_ha": {
+    "Hoshiarpur": 279.76,
+    "Jalandhar": 281.4,
+    "Ludhiana": 289.66,
+    "Amritsar": 261.61,
+    "Kapurthala": 272.68,
+    "Bathinda": 273.06,
+    "Patiala": 267.36,
+    "Fatehgarh Sahib": 262.96,
+    "Moga": 294.96,
+    "S.B.S Nagar": 277.76,
+    "Ferozepur": 258.63,
+    "Gurdaspur": 249.66,
+    "Sangrur": 276.98,
+    "Rupnagar": 241.66,
+    "Faridkot": 241.64,
+    "Mansa": 243.66,
+    "Sri Muktsar Sahib": 253.36,
+    "S.A.S Nagar": 265.68,
+    "Tarn Taran": 249.61,
+    "Barnala": 249.06,
+    "Fazilka": 243.66,
+    "Pathankot": 263.86
+   },
+   "area_district_ha": {
+    "Hoshiarpur": 17243,
+    "Jalandhar": 25125,
+    "Ludhiana": 18352,
+    "Amritsar": 8509,
+    "Kapurthala": 10344,
+    "Bathinda": 5941,
+    "Patiala": 5054,
+    "Fatehgarh Sahib": 4905,
+    "Moga": 7485,
+    "S.B.S Nagar": 2889,
+    "Ferozepur": 1332,
+    "Gurdaspur": 887,
+    "Sangrur": 1113,
+    "Rupnagar": 635,
+    "Faridkot": 518,
+    "Mansa": 238,
+    "Sri Muktsar Sahib": 370,
+    "S.A.S Nagar": 1618,
+    "Tarn Taran": 2503,
+    "Barnala": 1799,
+    "Fazilka": 203,
+    "Pathankot": 2
+   },
+   "yield_ref": "Dept. of Horticulture Punjab 2023-24 (district averages)",
+   "cost_ratio": 3.158,
+   "cost_ref": "PAU cost survey 2015-16: potato 75,002 vs wheat 23,749 Rs/ha paid-out",
+   "follow": {
+    "en": "Field is free by February: spring maize or sunflower can follow (PAU).",
+    "pa": "ਖੇਤ ਫ਼ਰਵਰੀ ਤੱਕ ਵਿਹਲਾ: ਬਾਅਦ ਵਿੱਚ ਬਹਾਰ ਰੁੱਤ ਦੀ ਮੱਕੀ ਜਾਂ ਸੂਰਜਮੁਖੀ (PAU)।",
+    "hi": "खेत फ़रवरी तक खाली: बाद में बसंत मक्का या सूरजमुखी (PAU)।"
+   },
+   "follow_ref": "PAU-K p149"
+  },
+  "peas_veg": {
+   "en": "Green peas",
+   "pa": "ਹਰੇ ਮਟਰ",
+   "hi": "हरी मटर",
+   "emoji": "pod",
+   "color": "#8fcf5a",
+   "season": "Rabi",
+   "replaces": "wheat",
+   "mandi": "Peas Wet",
+   "apy": null,
+   "gaez": "pea",
+   "sow_month": 10,
+   "windows": [
+    {
+     "id": "main",
+     "start": "09-15",
+     "end": "11-15",
+     "ref": "PAU-K p148 (early peas, 2nd fortnight Sep)"
+    }
+   ],
+   "kc": [
+    0.5,
+    1.15,
+    1.1
+   ],
+   "stages": [
+    15,
+    25,
+    35,
+    15
+   ],
+   "kc_ref": "FAO-56 Tables 11-12 (fresh peas)",
+   "yield_q_ha": 55.53,
+   "yield_ref": "PAU cost survey 2015-16, Amritsar (green pods)",
+   "cost_ratio": 2.86,
+   "cost_ref": "PAU cost survey 2015-16: peas 67,922 vs wheat 23,749 Rs/ha paid-out",
+   "follow": {
+    "en": "Short crop: a second crop can follow in spring.",
+    "pa": "ਛੋਟੀ ਫ਼ਸਲ: ਬਾਅਦ ਵਿੱਚ ਹੋਰ ਫ਼ਸਲ ਲਈ ਜਾ ਸਕਦੀ ਹੈ।",
+    "hi": "छोटी फ़सल: बाद में दूसरी फ़सल ली जा सकती है।"
+   }
+  },
+  "basmati": {
+   "en": "Basmati paddy",
+   "pa": "ਬਾਸਮਤੀ",
+   "hi": "बासमती",
+   "emoji": "🌾",
+   "color": "#e7d38a",
+   "season": "Kharif",
+   "replaces": "rice",
+   "mandi": "Paddy(Dhan)(Basmati)",
+   "apy": null,
+   "gaez": "rcw",
+   "sow_month": 7,
+   "windows": [
+    {
+     "id": "main",
+     "start": "07-01",
+     "end": "07-31",
+     "note": "nursery in June",
+     "ref": "PAU-K p29"
+    }
+   ],
+   "kc": [
+    1.05,
+    1.2,
+    0.9
+   ],
+   "stages": [
+    20,
+    30,
+    40,
+    25
+   ],
+   "extra_water": 460,
+   "kc_ref": "FAO-56 rice Kc; 115 days in field",
+   "yield_q_ha": 40.39,
+   "yield_ref": "PAU cost survey 2015-16, Punjab average",
+   "cost_ratio": 1.044,
+   "cost_ref": "PAU cost survey 2015-16: basmati 33,944 vs paddy 32,503 Rs/ha paid-out",
+   "follow": {
+    "en": "Transplanted in July, so less pumping in June than PR paddy.",
+    "pa": "ਜੁਲਾਈ ਵਿੱਚ ਲੁਆਈ, ਇਸ ਲਈ ਜੂਨ ਵਿੱਚ ਘੱਟ ਪਾਣੀ।",
+    "hi": "जुलाई में रोपाई, इसलिए जून में कम पानी।"
+   }
+  },
+  "onion": {
+   "en": "Onion",
+   "pa": "ਪਿਆਜ਼",
+   "hi": "प्याज",
+   "emoji": "🧅",
+   "color": "#c77ab0",
+   "season": "Rabi",
+   "replaces": "wheat",
+   "mandi": "Onion",
+   "apy": "Onion",
+   "gaez": "oni",
+   "sow_month": 1,
+   "windows": [
+    {
+     "id": "main",
+     "start": "01-15",
+     "end": "01-31",
+     "ref": "PAU-K p150 (transplant 2nd fortnight Jan)"
+    }
+   ],
+   "kc": [
+    0.7,
+    1.05,
+    0.75
+   ],
+   "stages": [
+    15,
+    25,
+    70,
+    40
+   ],
+   "kc_ref": "FAO-56 Tables 11-12 (dry onion)",
+   "yield_q_ha": null,
+   "yield_ref": "climate-twin districts (APY)",
+   "cost_ratio": null,
+   "cost_ref": null
+  },
+  "garlic": {
+   "en": "Garlic",
+   "pa": "ਲਸਣ",
+   "hi": "लहसुन",
+   "emoji": "🧄",
+   "color": "#e9e2cf",
+   "season": "Rabi",
+   "replaces": "wheat",
+   "mandi": "Garlic",
+   "apy": "Garlic",
+   "gaez": null,
+   "sow_month": 10,
+   "windows": [
+    {
+     "id": "main",
+     "start": "09-20",
+     "end": "10-20",
+     "ref": null
+    }
+   ],
+   "kc": [
+    0.7,
+    1.0,
+    0.7
+   ],
+   "stages": [
+    30,
+    30,
+    70,
+    20
+   ],
+   "kc_ref": "FAO-56 Tables 11-12",
+   "yield_q_ha": null,
+   "yield_ref": "climate-twin districts (APY)",
+   "cost_ratio": null,
+   "cost_ref": null
+  }
+ },
+ "plan": {
+  "Rabi": {
+   "base": "wheat",
+   "options": [
+    "potato",
+    "peas_veg",
+    "mustard",
+    "gram",
+    "masoor",
+    "barley",
+    "onion",
+    "garlic"
+   ]
+  },
+  "Kharif": {
+   "base": "rice",
+   "options": [
+    "basmati",
+    "maize",
+    "cotton",
+    "moong"
+   ]
+  }
+ },
+ "mandi": {
+  "wheat": "Wheat",
+  "rice": "Paddy(Dhan)(Common)",
+  "mustard": "Mustard",
+  "gram": "Bengal Gram(Gram)(Whole)",
+  "masoor": "Lentil (Masur)(Whole)",
+  "barley": "Barley (Jau)",
+  "maize": "Maize",
+  "cotton": "Cotton",
+  "moong": "Green Gram (Moong)(Whole)",
+  "sunflower": "Sunflower"
+ },
+ "apy": {
+  "mustard": "Rapeseed &Mustard",
+  "gram": "Gram",
+  "masoor": "Masoor",
+  "barley": "Barley",
+  "maize": "Maize",
+  "cotton": "Cotton(Lint)",
+  "moong": "Moong(Green Gram)",
+  "wheat": "Wheat",
+  "rice": "Rice"
+ },
+ "gaez": {
+  "wheat": "whe",
+  "rice": "rcw",
+  "mustard": "rsd",
+  "gram": "chk",
+  "barley": "brl",
+  "maize": "mze",
+  "cotton": "cot",
+  "moong": null,
+  "masoor": null,
+  "sunflower": "sfl"
+ }
+}

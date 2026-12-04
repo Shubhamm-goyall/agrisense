@@ -1,0 +1,1266 @@
+{
+ "sources": {
+  "PAU-R": "Package of Practices for Crops of Punjab, Rabi 2025-26, Punjab Agricultural University, Ludhiana",
+  "PAU-K": "Package of Practices for Crops of Punjab, Kharif 2026, Punjab Agricultural University, Ludhiana",
+  "MSP-K": "Union Cabinet (CCEA), MSP for Kharif crops, marketing season 2026-27 (13 May 2026)",
+  "MSP-R": "Union Cabinet (CCEA), MSP for Rabi crops, marketing season 2027-28 (30 Sep 2026)",
+  "FRP": "Union Cabinet (CCEA), Fair & Remunerative Price of sugarcane, season 2026-27 (Rs 365/q; cost Rs 182/q)",
+  "FAO56": "Allen, Pereira, Raes & Smith (1998), Crop evapotranspiration, FAO Irrigation and Drainage Paper 56",
+  "LLL-PB": "On-farm conservation technology in central Punjab, 80 farms 2011-12: laser levelling saved 28% water in paddy, 12% in wheat (agris.fao.org/search/en/records/65de35dc4c5aef494fdb0bab)",
+  "LLL-NW": "Jat et al., precision land levelling on-farm trials, NW India: 23-30% irrigation water saved (25% in Punjab)",
+  "IARI trial": "Furrow-irrigated raised beds vs flat flooding, wheat, IARI New Delhi 2002-04: 18.2-19.5% water saved (Indian J. Agric. Sci.)",
+  "ICAR-SBI 2023": "Scientific Reports 13, 2023 (ICAR-Sugarcane Breeding Institute): drip saves 23% (surface) to 31% (sub-surface) in tropical India",
+  "ICAR-IISR": "ICAR-IISR AICRP on Sugarcane: surface and sub-surface drip save up to 40% water",
+  "PUMP": "Pumping energy = volume x head / (367 x efficiency); assumes 30 m total head and 45% pump-set efficiency (deep tubewells, central Punjab)"
+ },
+ "crops": {
+  "wheat": {
+   "en": "Wheat",
+   "hi": "गेहूं",
+   "pa": "ਕਣਕ",
+   "emoji": "🌾",
+   "color": "#e2b85c",
+   "apy": [
+    "Wheat"
+   ],
+   "season": "Rabi",
+   "sow": "1–15 Nov",
+   "sow_ref": "PAU-R p13",
+   "msp": 2610,
+   "msp_ref": "MSP-R",
+   "margin": 1.06,
+   "kc": [
+    0.3,
+    1.15,
+    0.3
+   ],
+   "stages": [
+    20,
+    40,
+    60,
+    35
+   ],
+   "cost_per_q": 1267,
+   "sow_month": 11,
+   "windows": [
+    {
+     "id": "main",
+     "start": "10-25",
+     "opt_start": "11-01",
+     "opt_end": "11-15",
+     "end": "11-25",
+     "late_end": "12-28",
+     "very_late_end": "01-15",
+     "penalty_q_week": 1.5,
+     "varieties": {
+      "main": "PBW 872, PBW 826, PBW 824, Sunehri, DBW 187, HD 3226",
+      "late": "PBW 771, PBW 752",
+      "very_late": "PBW 757"
+     },
+     "ref": "PAU-R p13"
+    }
+   ],
+   "fertilizer": {
+    "ref": "PAU-R p17–18",
+    "total": {
+     "N": 50,
+     "P2O5": 25,
+     "urea": 110
+    },
+    "steps": [
+     {
+      "day": 0,
+      "items": [
+       [
+        "dap",
+        55
+       ]
+      ],
+      "alt": "or 155 kg superphosphate",
+      "when": {
+       "en": "At sowing",
+       "pa": "ਬਿਜਾਈ ਵੇਲੇ",
+       "hi": "बुवाई के समय"
+      }
+     },
+     {
+      "day": 0,
+      "items": [
+       [
+        "mop",
+        20
+       ]
+      ],
+      "cond": "low_k",
+      "when": {
+       "en": "At sowing, only if soil is low in potash",
+       "pa": "ਬਿਜਾਈ ਵੇਲੇ, ਸਿਰਫ਼ ਜੇ ਪੋਟਾਸ਼ ਘੱਟ ਹੋਵੇ",
+       "hi": "बुवाई के समय, सिर्फ़ अगर पोटाश कम हो"
+      }
+     },
+     {
+      "day": 22,
+      "items": [
+       [
+        "urea",
+        40
+       ]
+      ],
+      "when": {
+       "en": "With first irrigation",
+       "pa": "ਪਹਿਲੇ ਪਾਣੀ ਨਾਲ",
+       "hi": "पहली सिंचाई के साथ"
+      }
+     },
+     {
+      "day": 52,
+      "items": [
+       [
+        "urea",
+        "15–55"
+       ]
+      ],
+      "when": {
+       "en": "Second irrigation — by PAU leaf colour chart",
+       "pa": "ਦੂਜੇ ਪਾਣੀ ਨਾਲ — PAU ਪੱਤਾ ਰੰਗ ਚਾਰਟ ਅਨੁਸਾਰ",
+       "hi": "दूसरी सिंचाई पर — PAU पत्ती रंग चार्ट के अनुसार"
+      }
+     }
+    ]
+   },
+   "irrigation_fixed": [
+    22,
+    52
+   ]
+  },
+  "rice": {
+   "en": "Paddy (Rice)",
+   "hi": "धान",
+   "pa": "ਝੋਨਾ",
+   "emoji": "🌾",
+   "color": "#cfd67a",
+   "apy": [
+    "Rice"
+   ],
+   "season": "Kharif",
+   "sow": "June (transplant / DSR 1–15 Jun)",
+   "sow_ref": "PAU-K p32",
+   "msp": 2441,
+   "msp_ref": "MSP-K",
+   "margin": 0.5,
+   "kc": [
+    1.05,
+    1.2,
+    0.75
+   ],
+   "stages": [
+    30,
+    30,
+    60,
+    30
+   ],
+   "extra_water": 600,
+   "note": "FAO-56 ET plus ~600 mm for nursery, puddling and deep percolation (approximate).",
+   "cost_per_q": 1627,
+   "sow_month": 6,
+   "windows": [
+    {
+     "id": "transplant",
+     "start": "06-20",
+     "end": "07-10",
+     "note": "nursery 20 May – 20 Jun",
+     "ref": "PAU-K p9"
+    },
+    {
+     "id": "dsr",
+     "start": "06-01",
+     "end": "06-15",
+     "ref": "PAU-K p32"
+    }
+   ],
+   "fertilizer": {
+    "ref": "PAU-K p18",
+    "total": {
+     "N": 42,
+     "P2O5": 12,
+     "K2O": 12,
+     "urea": 90
+    },
+    "steps": [
+     {
+      "day": -1,
+      "items": [
+       [
+        "dap",
+        27
+       ],
+       [
+        "mop",
+        20
+       ]
+      ],
+      "cond": "test",
+      "when": {
+       "en": "Before puddling, only if soil test is low",
+       "pa": "ਕੱਦੂ ਤੋਂ ਪਹਿਲਾਂ, ਸਿਰਫ਼ ਜੇ ਟੈਸਟ ਵਿੱਚ ਘੱਟ ਹੋਵੇ",
+       "hi": "कद्दू से पहले, सिर्फ़ अगर जाँच में कम हो"
+      }
+     },
+     {
+      "day": 7,
+      "items": [
+       [
+        "urea",
+        30
+       ]
+      ],
+      "when": {
+       "en": "Within 7 days of transplanting",
+       "pa": "ਲੁਆਈ ਤੋਂ 7 ਦਿਨਾਂ ਅੰਦਰ",
+       "hi": "रोपाई के 7 दिन के अंदर"
+      }
+     },
+     {
+      "day": 21,
+      "items": [
+       [
+        "urea",
+        30
+       ]
+      ],
+      "when": {
+       "en": "21 days after transplanting",
+       "pa": "ਲੁਆਈ ਤੋਂ 21 ਦਿਨ ਬਾਅਦ",
+       "hi": "रोपाई के 21 दिन बाद"
+      }
+     },
+     {
+      "day": 42,
+      "items": [
+       [
+        "urea",
+        30
+       ]
+      ],
+      "when": {
+       "en": "About 42 days after transplanting (35 for PR 126)",
+       "pa": "ਲੁਆਈ ਤੋਂ ਲਗਭਗ 42 ਦਿਨ ਬਾਅਦ (PR 126 ਲਈ 35)",
+       "hi": "रोपाई के लगभग 42 दिन बाद (PR 126 के लिए 35)"
+      }
+     }
+    ]
+   }
+  },
+  "maize": {
+   "en": "Maize",
+   "hi": "मक्का",
+   "pa": "ਮੱਕੀ",
+   "emoji": "🌽",
+   "color": "#f2c14e",
+   "apy": [
+    "Maize"
+   ],
+   "season": "Kharif",
+   "sow": "Last week May – end June",
+   "sow_ref": "PAU-K p38",
+   "msp": 2410,
+   "msp_ref": "MSP-K",
+   "margin": 0.56,
+   "kc": [
+    0.3,
+    1.2,
+    0.35
+   ],
+   "stages": [
+    20,
+    35,
+    40,
+    30
+   ],
+   "cost_per_q": 1545,
+   "sow_month": 6,
+   "windows": [
+    {
+     "id": "main",
+     "start": "05-25",
+     "end": "06-30",
+     "ref": "PAU-K p38"
+    }
+   ],
+   "fertilizer": {
+    "ref": "PAU-K p41",
+    "total": {
+     "N": 50,
+     "P2O5": 24,
+     "K2O": 12,
+     "urea": 110
+    },
+    "steps": [
+     {
+      "day": 0,
+      "items": [
+       [
+        "urea",
+        37
+       ],
+       [
+        "dap",
+        55
+       ]
+      ],
+      "alt": "or 150 kg superphosphate",
+      "when": {
+       "en": "At sowing",
+       "pa": "ਬਿਜਾਈ ਵੇਲੇ",
+       "hi": "बुवाई के समय"
+      }
+     },
+     {
+      "day": 30,
+      "items": [
+       [
+        "urea",
+        37
+       ]
+      ],
+      "when": {
+       "en": "Knee-high stage",
+       "pa": "ਗੋਡੇ-ਗੋਡੇ ਫ਼ਸਲ ਵੇਲੇ",
+       "hi": "घुटने भर फ़सल पर"
+      }
+     },
+     {
+      "day": 50,
+      "items": [
+       [
+        "urea",
+        36
+       ]
+      ],
+      "when": {
+       "en": "Before tasseling",
+       "pa": "ਝੰਡੇ ਨਿਕਲਣ ਤੋਂ ਪਹਿਲਾਂ",
+       "hi": "मंजरी निकलने से पहले"
+      }
+     }
+    ]
+   }
+  },
+  "cotton": {
+   "en": "Cotton (Narma)",
+   "hi": "कपास",
+   "pa": "ਨਰਮਾ",
+   "emoji": "☁️",
+   "color": "#e8e8e4",
+   "apy": [
+    "Cotton(Lint)",
+    "Kapas"
+   ],
+   "season": "Kharif",
+   "sow": "1 Apr – 15 May",
+   "sow_ref": "PAU-K p54",
+   "msp": 8267,
+   "msp_ref": "MSP-K (medium staple kapas)",
+   "margin": 0.5,
+   "kc": [
+    0.35,
+    1.18,
+    0.6
+   ],
+   "stages": [
+    30,
+    50,
+    60,
+    55
+   ],
+   "cost_per_q": 5511,
+   "sow_month": 4,
+   "windows": [
+    {
+     "id": "main",
+     "start": "04-01",
+     "end": "05-15",
+     "ref": "PAU-K p54"
+    }
+   ],
+   "fertilizer": {
+    "ref": "PAU-K p57",
+    "total": {
+     "N": 55,
+     "P2O5": 12,
+     "urea": 120
+    },
+    "steps": [
+     {
+      "day": 0,
+      "items": [
+       [
+        "dap",
+        27
+       ]
+      ],
+      "alt": "or 75 kg superphosphate",
+      "when": {
+       "en": "At sowing",
+       "pa": "ਬਿਜਾਈ ਵੇਲੇ",
+       "hi": "बुवाई के समय"
+      }
+     },
+     {
+      "day": 28,
+      "items": [
+       [
+        "urea",
+        60
+       ]
+      ],
+      "when": {
+       "en": "At thinning",
+       "pa": "ਛਦਰਾ ਕਰਨ ਵੇਲੇ",
+       "hi": "छँटाई के समय"
+      }
+     },
+     {
+      "day": 65,
+      "items": [
+       [
+        "urea",
+        60
+       ]
+      ],
+      "when": {
+       "en": "When flowers appear",
+       "pa": "ਫੁੱਲ ਆਉਣ ਵੇਲੇ",
+       "hi": "फूल आने पर"
+      }
+     }
+    ]
+   }
+  },
+  "sugarcane": {
+   "en": "Sugarcane",
+   "hi": "गन्ना",
+   "pa": "ਗੰਨਾ",
+   "emoji": "🎋",
+   "color": "#8fbf5a",
+   "apy": [
+    "Sugarcane"
+   ],
+   "season": "Annual",
+   "sow": "Mid-Feb – end Mar (spring) · 20 Sep – 20 Oct (autumn)",
+   "sow_ref": "PAU-K p87, p92",
+   "msp": 365,
+   "msp_ref": "FRP",
+   "cost_per_q": 182,
+   "kc": [
+    0.4,
+    1.25,
+    0.75
+   ],
+   "stages": [
+    35,
+    60,
+    190,
+    120
+   ],
+   "sow_month": 2,
+   "windows": [
+    {
+     "id": "spring",
+     "start": "02-15",
+     "end": "03-31",
+     "ref": "PAU-K p87"
+    },
+    {
+     "id": "autumn",
+     "start": "09-20",
+     "end": "10-20",
+     "ref": "PAU-K p92"
+    }
+   ],
+   "fertilizer": {
+    "ref": "PAU-R p80",
+    "total": {
+     "N": 60,
+     "urea": 130
+    },
+    "steps": [
+     {
+      "day": 0,
+      "items": [
+       [
+        "ssp",
+        75
+       ]
+      ],
+      "cond": "low_p",
+      "when": {
+       "en": "At planting, only if soil is low in phosphorus",
+       "pa": "ਬਿਜਾਈ ਵੇਲੇ, ਸਿਰਫ਼ ਜੇ ਫ਼ਾਸਫ਼ੋਰਸ ਘੱਟ ਹੋਵੇ",
+       "hi": "बुवाई के समय, सिर्फ़ अगर फ़ॉस्फ़ोरस कम हो"
+      }
+     },
+     {
+      "day": 0,
+      "items": [
+       [
+        "urea",
+        130
+       ]
+      ],
+      "when": {
+       "en": "In splits as per PAU (half with planting)",
+       "pa": "PAU ਅਨੁਸਾਰ ਕਿਸ਼ਤਾਂ ਵਿੱਚ (ਅੱਧਾ ਬਿਜਾਈ ਨਾਲ)",
+       "hi": "PAU के अनुसार किस्तों में (आधा बुवाई के साथ)"
+      }
+     }
+    ]
+   }
+  },
+  "mustard": {
+   "en": "Mustard (Sarson)",
+   "hi": "सरसों",
+   "pa": "ਸਰ੍ਹੋਂ",
+   "emoji": "🌼",
+   "color": "#f4d35e",
+   "apy": [
+    "Rapeseed &Mustard"
+   ],
+   "season": "Rabi",
+   "sow": "10–30 Oct (gobhi sarson) · mid Oct – mid Nov (raya)",
+   "sow_ref": "PAU-R p58",
+   "msp": 6613,
+   "msp_ref": "MSP-R",
+   "margin": 0.96,
+   "kc": [
+    0.35,
+    1.08,
+    0.35
+   ],
+   "stages": [
+    25,
+    35,
+    55,
+    30
+   ],
+   "cost_per_q": 3374,
+   "sow_month": 10,
+   "windows": [
+    {
+     "id": "main",
+     "start": "10-10",
+     "end": "11-15",
+     "ref": "PAU-R p58"
+    }
+   ],
+   "fertilizer": {
+    "ref": "PAU-R p60",
+    "total": {
+     "N": 40,
+     "P2O5": 12,
+     "urea": 90
+    },
+    "steps": [
+     {
+      "day": 0,
+      "items": [
+       [
+        "urea",
+        90
+       ],
+       [
+        "ssp",
+        75
+       ]
+      ],
+      "when": {
+       "en": "Before pre-sowing irrigation (rauni)",
+       "pa": "ਰੌਣੀ ਤੋਂ ਪਹਿਲਾਂ",
+       "hi": "पलेवा से पहले"
+      }
+     }
+    ]
+   }
+  },
+  "gram": {
+   "en": "Gram (Chickpea)",
+   "hi": "चना",
+   "pa": "ਛੋਲੇ",
+   "emoji": "bean",
+   "color": "#c9a46a",
+   "apy": [
+    "Gram"
+   ],
+   "season": "Rabi",
+   "sow": "25 Oct – 10 Nov (irrigated)",
+   "sow_ref": "PAU-R p43",
+   "msp": 5958,
+   "msp_ref": "MSP-R",
+   "margin": 0.59,
+   "kc": [
+    0.4,
+    1.0,
+    0.35
+   ],
+   "stages": [
+    20,
+    30,
+    50,
+    20
+   ],
+   "cost_per_q": 3747,
+   "sow_month": 11,
+   "windows": [
+    {
+     "id": "main",
+     "start": "10-25",
+     "end": "11-10",
+     "ref": "PAU-R p43"
+    }
+   ],
+   "fertilizer": {
+    "ref": "PAU-R p44",
+    "total": {
+     "N": 6,
+     "P2O5": 8,
+     "urea": 13
+    },
+    "steps": [
+     {
+      "day": 0,
+      "items": [
+       [
+        "urea",
+        13
+       ],
+       [
+        "ssp",
+        50
+       ]
+      ],
+      "when": {
+       "en": "At sowing",
+       "pa": "ਬਿਜਾਈ ਵੇਲੇ",
+       "hi": "बुवाई के समय"
+      }
+     },
+     {
+      "day": 90,
+      "items": [
+       [
+        "urea_spray",
+        3
+       ]
+      ],
+      "when": {
+       "en": "2% urea spray at 90 and 110 days",
+       "pa": "90 ਅਤੇ 110 ਦਿਨਾਂ ਤੇ 2% ਯੂਰੀਆ ਛਿੜਕਾਅ",
+       "hi": "90 और 110 दिन पर 2% यूरिया छिड़काव"
+      }
+     }
+    ]
+   }
+  },
+  "barley": {
+   "en": "Barley",
+   "hi": "जौ",
+   "pa": "ਜੌਂ",
+   "emoji": "🌾",
+   "color": "#d8c27a",
+   "apy": [
+    "Barley"
+   ],
+   "season": "Rabi",
+   "sow": "15 Oct – 15 Nov",
+   "sow_ref": "PAU-R p32",
+   "msp": 2286,
+   "msp_ref": "MSP-R",
+   "margin": 0.58,
+   "kc": [
+    0.3,
+    1.15,
+    0.25
+   ],
+   "stages": [
+    15,
+    25,
+    50,
+    30
+   ],
+   "cost_per_q": 1447,
+   "sow_month": 11,
+   "windows": [
+    {
+     "id": "main",
+     "start": "10-15",
+     "end": "11-15",
+     "ref": "PAU-R p32"
+    }
+   ],
+   "fertilizer": {
+    "ref": "PAU-R p32",
+    "total": {
+     "N": 25,
+     "P2O5": 12,
+     "urea": 55
+    },
+    "steps": [
+     {
+      "day": 0,
+      "items": [
+       [
+        "urea",
+        55
+       ],
+       [
+        "dap",
+        27
+       ]
+      ],
+      "alt": "or 75 kg superphosphate",
+      "when": {
+       "en": "As per PAU schedule",
+       "pa": "PAU ਸਮਾਂ-ਸਾਰਣੀ ਅਨੁਸਾਰ",
+       "hi": "PAU समय-सारणी के अनुसार"
+      }
+     }
+    ]
+   }
+  },
+  "bajra": {
+   "en": "Bajra (Pearl millet)",
+   "hi": "बाजरा",
+   "pa": "ਬਾਜਰਾ",
+   "emoji": "🌾",
+   "color": "#b59a62",
+   "apy": [
+    "Bajra"
+   ],
+   "season": "Kharif",
+   "sow": "Early – last week July",
+   "sow_ref": "PAU-K p50",
+   "msp": 2900,
+   "msp_ref": "MSP-K",
+   "margin": 0.56,
+   "kc": [
+    0.3,
+    1.0,
+    0.3
+   ],
+   "stages": [
+    15,
+    25,
+    40,
+    25
+   ],
+   "cost_per_q": 1859,
+   "sow_month": 7,
+   "windows": [
+    {
+     "id": "main",
+     "start": "07-01",
+     "end": "07-31",
+     "ref": "PAU-K p50"
+    }
+   ],
+   "fertilizer": {
+    "ref": "PAU-K p50",
+    "total": {
+     "N": 40,
+     "P2O5": 24,
+     "urea": 90
+    },
+    "steps": [
+     {
+      "day": 0,
+      "items": [
+       [
+        "urea",
+        90
+       ],
+       [
+        "dap",
+        55
+       ]
+      ],
+      "alt": "or 150 kg superphosphate (irrigated)",
+      "when": {
+       "en": "As per PAU schedule",
+       "pa": "PAU ਸਮਾਂ-ਸਾਰਣੀ ਅਨੁਸਾਰ",
+       "hi": "PAU समय-सारणी के अनुसार"
+      }
+     }
+    ]
+   }
+  },
+  "moong": {
+   "en": "Moong (Green gram)",
+   "hi": "मूंग",
+   "pa": "ਮੂੰਗੀ",
+   "emoji": "pod",
+   "color": "#7fb069",
+   "apy": [
+    "Moong(Green Gram)"
+   ],
+   "season": "Kharif",
+   "sow": "2nd fortnight July · summer moong after wheat",
+   "sow_ref": "PAU-K p73",
+   "msp": 8780,
+   "msp_ref": "MSP-K",
+   "margin": 0.61,
+   "kc": [
+    0.4,
+    1.05,
+    0.35
+   ],
+   "stages": [
+    20,
+    30,
+    30,
+    20
+   ],
+   "cost_per_q": 5453,
+   "sow_month": 7,
+   "windows": [
+    {
+     "id": "kharif",
+     "start": "07-15",
+     "end": "07-31",
+     "ref": "PAU-K p73"
+    },
+    {
+     "id": "summer",
+     "start": "03-20",
+     "end": "04-20",
+     "days": 65,
+     "season": "Zaid",
+     "note": "after wheat, with Happy Seeder",
+     "ref": "PAU-R p79; PAU-K p151"
+    }
+   ],
+   "fertilizer": {
+    "ref": "PAU-K p73",
+    "total": {
+     "N": 5,
+     "P2O5": 16,
+     "urea": 11
+    },
+    "steps": [
+     {
+      "day": 0,
+      "items": [
+       [
+        "urea",
+        11
+       ],
+       [
+        "ssp",
+        100
+       ]
+      ],
+      "when": {
+       "en": "At sowing",
+       "pa": "ਬਿਜਾਈ ਵੇਲੇ",
+       "hi": "बुवाई के समय"
+      }
+     }
+    ]
+   }
+  },
+  "urad": {
+   "en": "Mash (Urad)",
+   "hi": "उड़द",
+   "pa": "ਮਾਂਹ",
+   "emoji": "bean",
+   "color": "#5b5b5b",
+   "apy": [
+    "Urad"
+   ],
+   "season": "Kharif",
+   "sow": "Last week June – 1st week July",
+   "sow_ref": "PAU-K p76",
+   "msp": 8200,
+   "msp_ref": "MSP-K",
+   "margin": 0.5,
+   "kc": [
+    0.4,
+    1.05,
+    0.35
+   ],
+   "stages": [
+    20,
+    30,
+    30,
+    20
+   ],
+   "cost_per_q": 5467,
+   "sow_month": 7,
+   "windows": [
+    {
+     "id": "main",
+     "start": "06-24",
+     "end": "07-07",
+     "ref": "PAU-K p76"
+    }
+   ]
+  },
+  "arhar": {
+   "en": "Arhar (Pigeon pea)",
+   "hi": "अरहर",
+   "pa": "ਅਰਹਰ",
+   "emoji": "pod",
+   "color": "#a8b545",
+   "apy": [
+    "Arhar/Tur"
+   ],
+   "season": "Kharif",
+   "sow": "2nd fortnight May",
+   "sow_ref": "PAU-K p78",
+   "msp": 8450,
+   "msp_ref": "MSP-K",
+   "margin": 0.54,
+   "kc": [
+    0.4,
+    1.15,
+    0.35
+   ],
+   "stages": [
+    25,
+    40,
+    60,
+    30
+   ],
+   "cost_per_q": 5487,
+   "sow_month": 5,
+   "windows": [
+    {
+     "id": "main",
+     "start": "05-16",
+     "end": "05-31",
+     "ref": "PAU-K p78"
+    }
+   ]
+  },
+  "masoor": {
+   "en": "Masoor (Lentil)",
+   "hi": "मसूर",
+   "pa": "ਮਸਰ",
+   "emoji": "bean",
+   "color": "#d1793f",
+   "apy": [
+    "Masoor"
+   ],
+   "season": "Rabi",
+   "sow": "End Oct – 1st week Nov",
+   "sow_ref": "PAU-R p47",
+   "msp": 7390,
+   "msp_ref": "MSP-R",
+   "margin": 0.92,
+   "kc": [
+    0.4,
+    1.1,
+    0.3
+   ],
+   "stages": [
+    20,
+    30,
+    60,
+    40
+   ],
+   "cost_per_q": 3849,
+   "sow_month": 11,
+   "windows": [
+    {
+     "id": "main",
+     "start": "10-25",
+     "end": "11-07",
+     "ref": "PAU-R p47"
+    }
+   ]
+  },
+  "groundnut": {
+   "en": "Groundnut",
+   "hi": "मूंगफली",
+   "pa": "ਮੂੰਗਫਲੀ",
+   "emoji": "🥜",
+   "color": "#c8915a",
+   "apy": [
+    "Groundnut"
+   ],
+   "season": "Kharif",
+   "sow": "End April – May",
+   "sow_ref": "PAU-K p105",
+   "msp": 7517,
+   "msp_ref": "MSP-K",
+   "margin": 0.5,
+   "kc": [
+    0.4,
+    1.15,
+    0.6
+   ],
+   "stages": [
+    25,
+    35,
+    45,
+    25
+   ],
+   "cost_per_q": 5011,
+   "sow_month": 5,
+   "windows": [
+    {
+     "id": "main",
+     "start": "04-25",
+     "end": "05-31",
+     "ref": "PAU-K p105"
+    }
+   ]
+  },
+  "sesamum": {
+   "en": "Til (Sesame)",
+   "hi": "तिल",
+   "pa": "ਤਿਲ",
+   "emoji": "bean",
+   "color": "#e6d3a3",
+   "apy": [
+    "Sesamum"
+   ],
+   "season": "Kharif",
+   "sow": "1st fortnight July",
+   "sow_ref": "PAU-K p109",
+   "msp": 10346,
+   "msp_ref": "MSP-K",
+   "margin": 0.5,
+   "kc": [
+    0.35,
+    1.1,
+    0.25
+   ],
+   "stages": [
+    20,
+    30,
+    40,
+    20
+   ],
+   "cost_per_q": 6897,
+   "sow_month": 7,
+   "windows": [
+    {
+     "id": "main",
+     "start": "07-01",
+     "end": "07-15",
+     "ref": "PAU-K p109"
+    }
+   ]
+  },
+  "sunflower": {
+   "en": "Sunflower",
+   "hi": "सूरजमुखी",
+   "pa": "ਸੂਰਜਮੁਖੀ",
+   "emoji": "🌻",
+   "color": "#f6ae2d",
+   "apy": [
+    "Sunflower"
+   ],
+   "season": "Zaid",
+   "sow": "January (spring)",
+   "sow_ref": "PAU-R p69",
+   "msp": 8343,
+   "msp_ref": "MSP-K",
+   "margin": 0.5,
+   "kc": [
+    0.35,
+    1.08,
+    0.35
+   ],
+   "stages": [
+    25,
+    35,
+    45,
+    25
+   ],
+   "cost_per_q": 5562,
+   "sow_month": 1,
+   "windows": [
+    {
+     "id": "main",
+     "start": "01-01",
+     "end": "01-31",
+     "ref": "PAU-R p68-69"
+    }
+   ],
+   "fertilizer": {
+    "ref": "PAU-R p69",
+    "total": {
+     "N": 24,
+     "P2O5": 12,
+     "urea": 50
+    },
+    "steps": [
+     {
+      "day": 0,
+      "items": [
+       [
+        "urea",
+        50
+       ],
+       [
+        "ssp",
+        75
+       ]
+      ],
+      "when": {
+       "en": "At sowing (light soils: half now, half at 30 days)",
+       "pa": "ਬਿਜਾਈ ਵੇਲੇ (ਹਲਕੀ ਜ਼ਮੀਨ: ਅੱਧਾ ਹੁਣ, ਅੱਧਾ 30 ਦਿਨਾਂ ਤੇ)",
+       "hi": "बुवाई के समय (हल्की ज़मीन: आधा अभी, आधा 30 दिन पर)"
+      }
+     }
+    ]
+   }
+  },
+  "peas": {
+   "en": "Peas (pulse)",
+   "hi": "मटर",
+   "pa": "ਮਟਰ",
+   "emoji": "pod",
+   "color": "#9bc53d",
+   "apy": [
+    "Peas & Beans (Pulses)"
+   ],
+   "season": "Rabi",
+   "sow": "End Oct – mid Nov",
+   "sow_ref": "PAU-R p49",
+   "msp": null,
+   "msp_ref": null,
+   "kc": [
+    0.4,
+    1.15,
+    0.3
+   ],
+   "stages": [
+    20,
+    30,
+    35,
+    15
+   ],
+   "sow_month": 11,
+   "windows": [
+    {
+     "id": "main",
+     "start": "10-25",
+     "end": "11-15",
+     "ref": "PAU-R p49"
+    }
+   ]
+  },
+  "jowar": {
+   "en": "Jowar (Sorghum)",
+   "hi": "ज्वार",
+   "pa": "ਜਵਾਰ",
+   "emoji": "🌾",
+   "color": "#b5523b",
+   "apy": [
+    "Jowar"
+   ],
+   "season": "Kharif",
+   "sow": "Mid June – mid July",
+   "sow_ref": "PAU-K p111",
+   "msp": 4023,
+   "msp_ref": "MSP-K (hybrid)",
+   "margin": 0.5,
+   "kc": [
+    0.3,
+    1.05,
+    0.55
+   ],
+   "stages": [
+    20,
+    35,
+    40,
+    30
+   ],
+   "cost_per_q": 2682,
+   "sow_month": 7,
+   "windows": [
+    {
+     "id": "main",
+     "start": "06-15",
+     "end": "07-15",
+     "ref": "PAU-K p111"
+    }
+   ]
+  },
+  "soybean": {
+   "en": "Soybean",
+   "hi": "सोयाबीन",
+   "pa": "ਸੋਇਆਬੀਨ",
+   "emoji": "bean",
+   "color": "#c2b280",
+   "apy": [
+    "Soyabean"
+   ],
+   "season": "Kharif",
+   "sow": "1st fortnight June",
+   "sow_ref": "PAU-K p82",
+   "msp": 5708,
+   "msp_ref": "MSP-K",
+   "margin": 0.5,
+   "kc": [
+    0.4,
+    1.15,
+    0.5
+   ],
+   "stages": [
+    20,
+    30,
+    60,
+    25
+   ],
+   "cost_per_q": 3805,
+   "sow_month": 6,
+   "windows": [
+    {
+     "id": "main",
+     "start": "06-01",
+     "end": "06-15",
+     "ref": "PAU-K p82"
+    }
+   ]
+  },
+  "guar": {
+   "en": "Guar (Cluster bean)",
+   "hi": "ग्वार",
+   "pa": "ਗੁਆਰਾ",
+   "emoji": "pod",
+   "color": "#8fae4c",
+   "apy": [
+    "Guar Seed"
+   ],
+   "season": "Kharif",
+   "sow": "July",
+   "sow_ref": null,
+   "msp": null,
+   "msp_ref": null,
+   "kc": [
+    0.4,
+    1.05,
+    0.35
+   ],
+   "stages": [
+    20,
+    30,
+    30,
+    20
+   ],
+   "note": "Kc approximated from FAO-56 dry beans.",
+   "sow_month": 7,
+   "windows": [
+    {
+     "id": "main",
+     "start": "07-01",
+     "end": "07-31",
+     "ref": null
+    }
+   ]
+  }
+ }
+}

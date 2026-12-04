@@ -1,0 +1,390 @@
+{
+ "trained_at": "2026-12-03T23:03:03",
+ "data": {
+  "districts": 664,
+  "states": 31,
+  "crops": 20,
+  "rows": 13280,
+  "positives": 3909,
+  "years": "2012-13 to 2022-23",
+  "punjab_districts": 18,
+  "threshold": 0.01,
+  "yield_rows": 5830
+ },
+ "classification": [
+  {
+   "model": "National prevalence (baseline)",
+   "id": "national",
+   "roc_auc": 0.7475148056007607,
+   "avg_precision": 0.5807835145922762,
+   "precision_at_3": 0.7124183006535948,
+   "top1_is_main_crop": 0.5354449472096531,
+   "punjab": {
+    "roc_auc": 0.8887151873082045,
+    "avg_precision": 0.7030315960481193,
+    "precision_at_3": 0.6944444444444443,
+    "top1_is_main_crop": 0.3333333333333333
+   }
+  },
+  {
+   "model": "Same-state prevalence (baseline)",
+   "id": "state_prior",
+   "roc_auc": 0.9135635024521009,
+   "avg_precision": 0.8257310316268662,
+   "precision_at_3": 0.8881347410759174,
+   "top1_is_main_crop": 0.49019607843137253,
+   "punjab": {
+    "roc_auc": 0.9575589137861155,
+    "avg_precision": 0.8663421429470669,
+    "precision_at_3": 0.9074074074074073,
+    "top1_is_main_crop": 0.6666666666666666
+   }
+  },
+  {
+   "model": "Logistic regression",
+   "id": "logistic",
+   "roc_auc": 0.8062226614830036,
+   "avg_precision": 0.6395661416096156,
+   "precision_at_3": 0.7561588738059327,
+   "top1_is_main_crop": 0.5354449472096531,
+   "punjab": {
+    "roc_auc": 0.8933472294597881,
+    "avg_precision": 0.7626154654285723,
+    "precision_at_3": 0.8148148148148148,
+    "top1_is_main_crop": 0.3333333333333333
+   }
+  },
+  {
+   "model": "Gradient boosting \u00b7 agro-climate only",
+   "id": "model",
+   "roc_auc": 0.937653405608257,
+   "avg_precision": 0.8792470525947274,
+   "precision_at_3": 0.9303670186023126,
+   "top1_is_main_crop": 0.6395173453996983,
+   "punjab": {
+    "roc_auc": 0.9918939262347287,
+    "avg_precision": 0.9657771668461075,
+    "precision_at_3": 0.9444444444444444,
+    "top1_is_main_crop": 0.6666666666666666
+   }
+  },
+  {
+   "model": "Gradient boosting \u00b7 agro-climate + state prior",
+   "id": "model_state",
+   "roc_auc": 0.9407484278650797,
+   "avg_precision": 0.8818027241423694,
+   "precision_at_3": 0.9193061840120663,
+   "top1_is_main_crop": 0.6168929110105581,
+   "punjab": {
+    "roc_auc": 0.9837878524694575,
+    "avg_precision": 0.9486820593552203,
+    "precision_at_3": 0.9814814814814814,
+    "top1_is_main_crop": 0.5
+   }
+  }
+ ],
+ "yield": [
+  {
+   "model": "National crop median (baseline)",
+   "id": "y_national",
+   "mape": 0.25645425650117404,
+   "within_20pct": 0.39691252144082334,
+   "punjab": {
+    "mape": 0.39651002933175206,
+    "within_20pct": 0.0989010989010989
+   }
+  },
+  {
+   "model": "Same-state median (baseline)",
+   "id": "y_state",
+   "mape": 0.1430533404123337,
+   "within_20pct": 0.6204116638078903,
+   "punjab": {
+    "mape": 0.05996310307785713,
+    "within_20pct": 0.8791208791208791
+   }
+  },
+  {
+   "model": "Gradient boosting \u00b7 agro-climate only",
+   "id": "y_model",
+   "mape": 0.1722014822999328,
+   "within_20pct": 0.5622641509433962,
+   "punjab": {
+    "mape": 0.10066586333177019,
+    "within_20pct": 0.7472527472527473
+   }
+  },
+  {
+   "model": "Gradient boosting + state prior",
+   "id": "y_model_state",
+   "mape": 0.14538548844943328,
+   "within_20pct": 0.6358490566037736,
+   "punjab": {
+    "mape": 0.08035127221339321,
+    "within_20pct": 0.8791208791208791
+   }
+  }
+ ],
+ "selected": {
+  "clf": "model_state",
+  "reg": "y_model_state"
+ },
+ "features": [
+  "win_temp",
+  "win_tmax",
+  "win_tmin",
+  "win_rain",
+  "win_rh",
+  "win_solar",
+  "win_months",
+  "ann_temp",
+  "ann_rain",
+  "monsoon_share",
+  "coldest",
+  "hottest",
+  "phh2o",
+  "soc",
+  "nitrogen",
+  "clay",
+  "sand",
+  "silt",
+  "cec",
+  "bdod",
+  "irrigation",
+  "crop_code",
+  "state_prior"
+ ],
+ "yield_bands": {
+  "arhar": {
+   "lo": 0.739,
+   "hi": 1.368
+  },
+  "bajra": {
+   "lo": 0.709,
+   "hi": 1.479
+  },
+  "barley": {
+   "lo": 0.813,
+   "hi": 1.273
+  },
+  "cotton": {
+   "lo": 0.699,
+   "hi": 1.363
+  },
+  "gram": {
+   "lo": 0.758,
+   "hi": 1.31
+  },
+  "groundnut": {
+   "lo": 0.725,
+   "hi": 1.36
+  },
+  "guar": {
+   "lo": 0.714,
+   "hi": 1.37
+  },
+  "jowar": {
+   "lo": 0.634,
+   "hi": 1.513
+  },
+  "maize": {
+   "lo": 0.7,
+   "hi": 1.395
+  },
+  "masoor": {
+   "lo": 0.742,
+   "hi": 1.321
+  },
+  "moong": {
+   "lo": 0.705,
+   "hi": 1.396
+  },
+  "mustard": {
+   "lo": 0.744,
+   "hi": 1.3
+  },
+  "peas": {
+   "lo": 0.733,
+   "hi": 1.368
+  },
+  "rice": {
+   "lo": 0.776,
+   "hi": 1.312
+  },
+  "sesamum": {
+   "lo": 0.622,
+   "hi": 1.42
+  },
+  "soybean": {
+   "lo": 0.687,
+   "hi": 1.392
+  },
+  "sugarcane": {
+   "lo": 0.812,
+   "hi": 1.223
+  },
+  "sunflower": {
+   "lo": 0.665,
+   "hi": 1.824
+  },
+  "urad": {
+   "lo": 0.731,
+   "hi": 1.351
+  },
+  "wheat": {
+   "lo": 0.798,
+   "hi": 1.27
+  }
+ },
+ "punjab_mix": {
+  "Amritsar": {
+   "maize": 0.0028,
+   "moong": 0.0027,
+   "mustard": 0.0045,
+   "rice": 0.4764,
+   "sesamum": 0.0025,
+   "sugarcane": 0.0137,
+   "wheat": 0.4944
+  },
+  "Bathinda": {
+   "cotton": 0.1985,
+   "guar": 0.0109,
+   "mustard": 0.0044,
+   "rice": 0.2931,
+   "wheat": 0.4891
+  },
+  "Faridkot": {
+   "cotton": 0.0218,
+   "guar": 0.002,
+   "rice": 0.4778,
+   "wheat": 0.4957
+  },
+  "Fatehgarh Sahib": {
+   "maize": 0.0026,
+   "mustard": 0.0044,
+   "rice": 0.4891,
+   "sugarcane": 0.0159,
+   "sunflower": 0.0057,
+   "wheat": 0.4794
+  },
+  "Ferozepur": {
+   "guar": 0.0036,
+   "rice": 0.484,
+   "wheat": 0.5063
+  },
+  "Gurdaspur": {
+   "maize": 0.0022,
+   "mustard": 0.0058,
+   "rice": 0.4533,
+   "sugarcane": 0.056,
+   "wheat": 0.4811
+  },
+  "Hoshiarpur": {
+   "groundnut": 0.0044,
+   "maize": 0.1813,
+   "mustard": 0.0116,
+   "rice": 0.2459,
+   "sugarcane": 0.0752,
+   "wheat": 0.4768
+  },
+  "Jalandhar": {
+   "guar": 0.0031,
+   "maize": 0.0172,
+   "mustard": 0.0023,
+   "rice": 0.4736,
+   "sugarcane": 0.0285,
+   "wheat": 0.472
+  },
+  "Kapurthala": {
+   "maize": 0.0076,
+   "mustard": 0.0027,
+   "rice": 0.5051,
+   "sugarcane": 0.017,
+   "wheat": 0.4654
+  },
+  "Ludhiana": {
+   "barley": 0.0023,
+   "maize": 0.0032,
+   "moong": 0.0021,
+   "mustard": 0.0027,
+   "rice": 0.4984,
+   "sugarcane": 0.0048,
+   "wheat": 0.4838
+  },
+  "Malerkotla": {
+   "barley": 0.0037,
+   "mustard": 0.0037,
+   "rice": 0.4953,
+   "sugarcane": 0.0061,
+   "wheat": 0.4883
+  },
+  "Mansa": {
+   "cotton": 0.187,
+   "guar": 0.0091,
+   "mustard": 0.0054,
+   "rice": 0.3015,
+   "wheat": 0.4924
+  },
+  "Moga": {
+   "mustard": 0.0021,
+   "rice": 0.5021,
+   "wheat": 0.4905
+  },
+  "Patiala": {
+   "rice": 0.4932,
+   "sugarcane": 0.0043,
+   "wheat": 0.4939
+  },
+  "Rupnagar": {
+   "maize": 0.1526,
+   "mustard": 0.015,
+   "rice": 0.296,
+   "sugarcane": 0.0195,
+   "wheat": 0.5115
+  },
+  "Sangrur": {
+   "barley": 0.0027,
+   "cotton": 0.0116,
+   "mustard": 0.003,
+   "rice": 0.4824,
+   "sugarcane": 0.0045,
+   "wheat": 0.4926
+  },
+  "Shahid Bhagat Singh Nagar": {
+   "maize": 0.0658,
+   "mustard": 0.0106,
+   "rice": 0.3847,
+   "sugarcane": 0.0375,
+   "wheat": 0.4988
+  },
+  "Sri Muktsar Sahib": {
+   "cotton": 0.1071,
+   "guar": 0.0042,
+   "mustard": 0.0022,
+   "rice": 0.3827,
+   "wheat": 0.4992
+  }
+ },
+ "per_crop_auc": {
+  "arhar": 0.9170954831332189,
+  "bajra": 0.9237438725490196,
+  "barley": 0.9441318000163119,
+  "cotton": 0.9544691813197201,
+  "gram": 0.9526948507313163,
+  "groundnut": 0.8692384244709825,
+  "guar": 0.9878089793173029,
+  "jowar": 0.9212839817862135,
+  "maize": 0.8776495258246118,
+  "masoor": 0.9265088340408396,
+  "moong": 0.821937595215257,
+  "mustard": 0.9488857381757372,
+  "peas": 0.9149491302920906,
+  "rice": 0.9385959565173221,
+  "sesamum": 0.8250408323755368,
+  "soybean": 0.9523268726024633,
+  "sugarcane": 0.8732060107076978,
+  "sunflower": 0.79562765277051,
+  "urad": 0.846628599427107,
+  "wheat": 0.9809007929190484
+ }
+}

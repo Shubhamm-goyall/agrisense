@@ -1,0 +1,256 @@
+%================== CHAPTER 4 : DESIGN SPECIFICATIONS ==================
+\chapterpage{4 -DESIGN SPECIFICATIONS}{DESIGN SPECIFICATIONS}
+\vspace{-14pt}
+\sect{4.1 System Architecture}
+AgriSense follows a three tier design (Figure~\ref{fig:arch}). The client is a React single page application that runs in the phone's browser. The server is a Flask application that exposes a REST API and serves the built client. Behind the API sit service modules, each responsible for one concern, and a data tier made of a SQLite database, the trained model files, the knowledge base built from PAU documents, and a disk cache for every outside service.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  layer/.style={draw, rounded corners=4pt, inner sep=5pt, fill=#1},
+  comp/.style={draw, rounded corners=2pt, fill=white, font=\fontsize{8}{9.5}\selectfont, align=center, minimum height=7mm, text width=#1},
+  comp/.default=23mm,
+  ttl/.style={font=\bfseries\fontsize{9}{10}\selectfont, anchor=west},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+% client
+\node[comp] (spa) at (0,0) {React single page app};
+\node[comp] (map) at (2.6,0) {MapLibre map and drawing};
+\node[comp] (lang) at (5.2,0) {Punjabi, Hindi, English text};
+\node[comp] (rec) at (7.8,0) {Mic, camera, audio player};
+\node[comp] (sw) at (10.4,0) {Service worker (offline shell)};
+\begin{scope}[on background layer]\node[layer=green!5, fit=(spa)(sw), label={[ttl]north west:Client (phone or computer browser)}] (cl) {};\end{scope}
+% api
+\node[comp=30mm] (api) at (2.0,-2.2) {Flask REST API\\(analyze, plan, ask, fields)};
+\node[comp=30mm] (auth) at (5.6,-2.2) {Auth: PIN hash, signed tokens, rate limits};
+\node[comp=30mm] (geo) at (9.2,-2.2) {Punjab geolock and input validation};
+\begin{scope}[on background layer]\node[layer=blue!4, fit=(api)(geo), label={[ttl]north west:API layer}] (al) {};\end{scope}
+% services
+\node[comp] (s1) at (0,-4.4) {Field reader: weather, soil, satellite, SHC};
+\node[comp] (s2) at (2.6,-4.4) {District model and SHAP};
+\node[comp] (s3) at (5.2,-4.4) {Planner: sowing, water, economics};
+\node[comp] (s4) at (7.8,-4.4) {Alternatives: twins, GAEZ, prices};
+\node[comp] (s5) at (10.4,-4.4) {Assistant and speech};
+\begin{scope}[on background layer]\node[layer=orange!6, fit=(s1)(s5), label={[ttl]north west:Service modules}] (svc) {};\end{scope}
+% data
+\node[comp] (d1) at (0,-6.6) {SQLite: users, fields, plantings, questions};
+\node[comp] (d2) at (2.6,-6.6) {Model files (joblib)};
+\node[comp] (d3) at (5.2,-6.6) {Knowledge: crops, PAU pages, water saving};
+\node[comp] (d4) at (7.8,-6.6) {Disk cache with stale fallback};
+\node[comp] (d5) at (10.4,-6.6) {Price and GAEZ tables};
+\begin{scope}[on background layer]\node[layer=gray!8, fit=(d1)(d5), label={[ttl]north west:Data tier}] (dt) {};\end{scope}
+% external
+\node[comp=56mm, fill=violet!5] (ext1) at (2.6,-8.7) {Open-Meteo, NASA POWER, SoilGrids, Sentinel-2, Nominatim, data.gov.in};
+\node[comp=44mm, fill=violet!5] (ext2) at (9.1,-8.7) {Google Gemini, ElevenLabs};
+\draw[arr, <->] (cl.south) -- node[right, font=\fontsize{7.5}{9}\selectfont] {HTTPS, JSON and NDJSON stream} (al.north);
+\draw[arr, <->] (al.south) -- (svc.north);
+\draw[arr, <->] (svc.south) -- (dt.north);
+\draw[arr] (dt.south -| ext1.north) -- (ext1.north);
+\draw[arr] (s5.south) ++(0.9,0) |- ++(0,-1.4) -- ++(0,-2.3) -| ([xshift=12mm]ext2.north);
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:arch}{System architecture and component diagram}
+\end{minipage}\par\vspace{8pt}
+
+The service modules are deliberately small and independent. The \textit{field reader} wraps every outside data service behind a cached function, so that the planner never deals with network errors. The \textit{district model} module loads the trained gradient boosting models once and returns suitability, yield and SHAP reasons. The \textit{planner} contains the agronomy rules and the ranking. The \textit{alternatives} module computes climate twins and economics for crops outside the main model. The \textit{assistant} builds the context for Gemini and checks its answer against a schema, and the \textit{speech} module turns answers into cached audio. The API layer only validates input, checks the user and the Punjab boundary, and calls the right module.
+
+\sect{4.2 Design Level Diagrams}
+\subh{4.2.1 Data flow diagrams}
+Figure~\ref{fig:dfd0} is the context diagram. The farmer is the only human actor; the public data services and the AI services are external entities. Figure~\ref{fig:dfd1} breaks the system into its six main processes and four data stores.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  ent/.style={draw, fill=green!6, font=\fontsize{8.5}{10}\selectfont, align=center, minimum width=26mm, minimum height=10mm},
+  proc/.style={draw, circle, fill=blue!5, font=\fontsize{9}{10.5}\selectfont, align=center, minimum size=26mm},
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  fl/.style={font=\fontsize{7.5}{9}\selectfont, align=center, fill=white, inner sep=1pt}]
+\node[proc] (sys) at (0,0) {\B{0}\\AgriSense};
+\node[ent] (farmer) at (-5.2,0) {Farmer};
+\node[ent] (data) at (5.2,1.3) {Public data\\services};
+\node[ent] (ai) at (5.2,-1.3) {AI services\\(Gemini, ElevenLabs)};
+\draw[arr] (farmer.north east) to[bend left=12] node[fl, above] {field, date, goal,\\questions (voice, photo, text)} (sys.north west);
+\draw[arr] (sys.south west) to[bend left=12] node[fl, below] {ranked crops, plans,\\answers (text and voice)} (farmer.south east);
+\draw[arr] (data.west) to[bend right=10] node[fl, above] {soil, weather, forecast,\\NDVI, soil tests, prices} (sys.north east);
+\draw[arr] (sys.south east) to[bend right=10] node[fl, below=2pt] {question with field facts\\and PAU pages} (ai.west);
+\draw[arr] (ai.north west) -- node[fl, left] {answer, audio} (sys.east);
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:dfd0}{Context diagram (DFD level 0)}
+\end{minipage}\par\vspace{8pt}
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  proc/.style={draw, rounded corners=6pt, fill=blue!5, font=\fontsize{8}{9.5}\selectfont, align=center, text width=24mm, minimum height=12mm},
+  store/.style={draw, fill=gray!8, font=\fontsize{8}{9.5}\selectfont, align=left, text width=30mm, minimum height=7mm},
+  ent/.style={draw, fill=green!6, font=\fontsize{8.5}{10}\selectfont, align=center, minimum width=20mm, minimum height=9mm},
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  fl/.style={font=\fontsize{7}{8.5}\selectfont, align=center, fill=white, inner sep=1pt}]
+\node[ent] (f) at (-1.2,0) {Farmer};
+\node[proc] (p1) at (2.6,0) {\B{1.0}\\Capture field and inputs};
+\node[proc] (p2) at (6.4,0) {\B{2.0}\\Read field data};
+\node[proc] (p3) at (10.2,0) {\B{3.0}\\Rank crops and plan};
+\node[proc] (p4) at (10.2,-3.0) {\B{4.0}\\Test alternatives};
+\node[proc] (p5) at (2.6,-3.0) {\B{5.0}\\Manage account, fields, diary};
+\node[proc] (p6) at (6.4,-3.0) {\B{6.0}\\Answer questions (Kisan Sahayak)};
+\node[store] (d1) at (2.6,-5.6) {D1 \;Users, fields, plantings, questions};
+\node[store] (d2) at (6.4,-5.6) {D2 \;Knowledge base and PAU pages};
+\node[store] (d3) at (10.2,-5.6) {D3 \;Model files and price tables};
+\node[store] (d4) at (6.4,1.9) {D4 \;Disk cache of data services};
+\draw[arr] (f) -- node[fl, above] {polygon} (p1);
+\draw[arr] (p1) -- node[fl, above] {centroid, season} (p2);
+\draw[arr] (p2) -- node[fl, above] {features} (p3);
+\draw[arr, <->] (p2) -- (d4);
+\draw[arr] (p3) -- node[fl, right] {top crops} (p4);
+\draw[arr, <->] (p3.south east) ++(0.2,0) -- ++(0,-0.4) -| ([xshift=9mm]d3.north);
+\draw[arr] (p4) -- (d3.north);
+\draw[arr] (f.south) |- node[fl, near start, left] {save, sowing date} (p5.west);
+\draw[arr, <->] (p5) -- (d1);
+\draw[arr] (p5) -- node[fl, above] {field, crop, stage} (p6);
+\draw[arr] (p6) -- (d2);
+\draw[arr] (p6.south west) ++(0.2,0) -- ++(0,-0.6) -| ([xshift=6mm]d1.north);
+\draw[arr] (p3.north) -- ++(0,0.6) -| node[fl, near start, above] {ranked crops, plan} (f.north);
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:dfd1}{Level 1 data flow diagram}
+\end{minipage}\par\vspace{8pt}
+
+\subh{4.2.2 Use case diagram}
+Figure~\ref{fig:usecase} shows what the farmer can do. Viewing advice needs no account; saving a field, keeping a crop diary and asking Kisan Sahayak require a login, because the diary and the chat belong to one farmer's field.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  uc/.style={draw, ellipse, fill=blue!4, font=\fontsize{8}{9.5}\selectfont, align=center, minimum width=34mm, minimum height=9mm, inner sep=1pt},
+  actor/.style={font=\fontsize{9}{10}\selectfont, align=center}]
+\node[draw, rounded corners=4pt, minimum width=92mm, minimum height=106mm, label={[font=\bfseries\fontsize{9}{10}\selectfont]north:AgriSense}] (sysb) at (4.8,-4.4) {};
+\node[uc] (u1) at (2.6,-0.8) {Find or draw field};
+\node[uc] (u2) at (7.0,-0.8) {Check field (analysis)};
+\node[uc] (u3) at (2.6,-2.3) {Choose goal and season};
+\node[uc] (u4) at (7.0,-2.3) {View ranked crops and plan};
+\node[uc] (u5) at (2.6,-3.8) {Explore alternatives};
+\node[uc] (u6) at (7.0,-3.8) {Listen, share, print};
+\node[uc] (u7) at (2.6,-5.3) {Register or log in};
+\node[uc] (u8) at (7.0,-5.3) {Save field with sowing date};
+\node[uc] (u9) at (2.6,-6.8) {Open crop diary};
+\node[uc] (u10) at (7.0,-6.8) {Ask by voice, photo or text};
+\node[uc] (u11) at (4.8,-8.3) {Hear the spoken answer};
+\node[actor] (farmer) at (-1.6,-4.4) {\tikz{\draw (0,0.35) circle (0.17); \draw (0,0.18)--(0,-0.25); \draw (-0.25,0.05)--(0.25,0.05); \draw (0,-0.25)--(-0.2,-0.55); \draw (0,-0.25)--(0.2,-0.55);}\\Farmer};
+\node[actor] (gem) at (11.2,-6.8) {\tikz{\draw (0,0) rectangle (0.6,0.45);}\\Gemini};
+\node[actor] (el) at (11.2,-8.3) {\tikz{\draw (0,0) rectangle (0.6,0.45);}\\ElevenLabs};
+\node[actor] (pub) at (11.2,-0.8) {\tikz{\draw (0,0) rectangle (0.6,0.45);}\\Data services};
+\foreach \u in {u1,u3,u5,u7,u9} \draw (farmer) -- (\u.west);
+\foreach \u in {u2,u4,u6,u8,u10} \draw (farmer.east) to[out=0,in=180] (\u.west);
+\draw (u11.west) -- (farmer.south east);
+\draw (u10.east) -- (gem.west); \draw (u11.east) -- (el.west); \draw (u2.east) -- (pub.west);
+\draw[dashed, -{Stealth[length=2mm]}] (u8) -- node[font=\fontsize{7}{8}\selectfont, right] {$\ll$requires$\gg$} (u7.east);
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:usecase}{Use case diagram}
+\end{minipage}\par\vspace{8pt}
+
+\subh{4.2.3 Sequence diagram: asking Kisan Sahayak}
+Figure~\ref{fig:seq} traces one voice question. The phone records the question and sends it with the field's id. The API checks the user, the field and the rate limit, gathers the field facts and the crop's PAU chapter, and sends everything to Gemini with a JSON schema. The answer is saved in the field's chat and returned with a signed audio link; because the question was spoken, the phone plays the answer straight away, streaming it from ElevenLabs through the server, which caches the clip for later replays.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  ll/.style={draw, fill=blue!5, font=\fontsize{8}{9.5}\selectfont, align=center, minimum width=19mm, minimum height=8mm},
+  msg/.style={-{Stealth[length=2mm]}, thick},
+  ret/.style={-{Stealth[length=2mm]}, dashed},
+  mt/.style={font=\fontsize{7}{8.5}\selectfont, above, align=center}]
+\foreach \x/\n/\t in {0/farmer/Farmer and phone, 2.55/api/Flask API, 5.1/store/SQLite store, 7.65/asst/Assistant module, 10.2/gem/Gemini, 12.75/el/ElevenLabs} {
+  \node[ll] (\n) at (\x,0) {\t};
+  \draw[gray] (\x,-0.4) -- (\x,-9.4);
+}
+\draw[msg] (0,-1.0) -- node[mt] {POST /api/ask (audio, field id)} (2.55,-1.0);
+\draw[msg] (2.55,-1.6) -- node[mt] {check token, field, planting} (5.1,-1.6);
+\draw[ret] (5.1,-2.1) -- node[mt] {field, crop, sowing date, last 4 Q\&A} (2.55,-2.1);
+\draw[msg] (2.55,-2.7) -- node[mt] {ask(crop, location, sown on, audio)} (7.65,-2.7);
+\draw[msg] (7.65,-3.3) -- ++(0.45,0) -- ++(0,-0.4) -- node[mt, right=1pt, pos=0.0, font=\fontsize{7}{8.5}\selectfont] {} ++(-0.45,0);
+\node[font=\fontsize{7}{8.5}\selectfont, align=left, anchor=west] at (8.15,-3.5) {field facts, stage,\\PAU chapter};
+\draw[msg] (7.65,-4.4) -- node[mt] {prompt, audio, JSON schema} (10.2,-4.4);
+\draw[ret] (10.2,-5.0) -- node[mt] {transcript, answer, spoken version, steps} (7.65,-5.0);
+\draw[ret] (7.65,-5.6) -- node[mt] {structured answer} (2.55,-5.6);
+\draw[msg] (2.55,-6.2) -- node[mt] {save question and answer} (5.1,-6.2);
+\draw[ret] (2.55,-6.8) -- node[mt] {answer, signed speech link} (0,-6.8);
+\draw[msg] (0,-7.5) -- node[mt] {GET speech link} (2.55,-7.5);
+\draw[msg] (2.55,-8.1) -- node[mt, pos=0.75] {stream text to speech (if not cached)} (12.75,-8.1);
+\draw[ret] (12.75,-8.7) -- node[mt, pos=0.75] {MP3 chunks} (2.55,-8.7);
+\draw[ret] (2.55,-9.2) -- node[mt] {audio plays} (0,-9.2);
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:seq}{Sequence diagram for a voice question}
+\end{minipage}\par\vspace{8pt}
+
+\subh{4.2.4 Entity relationship diagram}
+The database has five tables (Figure~\ref{fig:er}). Every row of fields, plantings, analyses and questions carries the user id, and every query filters on it, so one farmer can never read another's data. A field can have many plantings over the years, but only one active planting at a time; every question is linked to the field and to the planting that was active when it was asked, which keeps the chat of each season separate.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  ent/.style={draw, rectangle split, rectangle split parts=2, font=\fontsize{7.5}{9}\selectfont, align=left, text width=30mm, fill=white, rectangle split part fill={blue!8,white}},
+  rel/.style={draw, diamond, aspect=2, font=\fontsize{7}{8}\selectfont, fill=gray!8, inner sep=1pt},
+  cn/.style={font=\fontsize{7.5}{8}\selectfont}]
+\node[ent] (users) at (0,0) {\B{USERS}\nodepart{second}\underline{id}\\phone (unique)\\name\\pin\_hash\\lang, created};
+\node[ent] (fields) at (5.2,0) {\B{FIELDS}\nodepart{second}\underline{id}\\user\_id (FK)\\name, geometry\\area\_acre\\village, district, state\\archived};
+\node[ent] (plant) at (10.4,0) {\B{PLANTINGS}\nodepart{second}\underline{id}\\user\_id, field\_id (FK)\\crop, season\\sown\_on\\active};
+\node[ent] (ana) at (2.6,-4.6) {\B{ANALYSES}\nodepart{second}\underline{id}\\user\_id, field\_id (FK)\\season, irrigation\\objective, top\_crop\\summary};
+\node[ent] (q) at (8.6,-4.6) {\B{QUESTIONS}\nodepart{second}\underline{id}\\user\_id, field\_id,\\planting\_id (FK)\\lang, kind\\transcript, answer};
+\draw (users.east) -- node[cn, above] {1} ++(0.6,0) -- node[cn, above, pos=0.9] {N} (fields.west);
+\draw (fields.east) -- node[cn, above] {1} ++(0.6,0) -- node[cn, above, pos=0.9] {N} (plant.west);
+\draw (fields.south) -- ++(0,-1.2) -| node[cn, pos=0.9, left] {N} (ana.north);
+\draw (fields.south) ++(0.3,0) -- ++(0,-1.2) -| node[cn, pos=0.9, right] {N} (q.north);
+\draw (plant.south) |- node[cn, pos=0.95, above] {N} (q.east);
+\node[cn] at (5.0,-1.75) {1};
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:er}{Entity relationship diagram}
+\end{minipage}\par\vspace{8pt}
+
+\sect{4.3 User Interface Diagrams}
+The interface was designed for a farmer who may be using a smartphone app of this kind for the first time. Every screen has one main action, text is large, and every piece of advice can be heard as well as read. Figure~\ref{fig:uiflow} shows how the screens connect. Figure~\ref{fig:ui1} is the landing page, Figure~\ref{fig:ui2} the field finder with its three step guide, Figure~\ref{fig:ui3} the results in the Simple view and Figure~\ref{fig:ui4} the Ask tab of the crop diary.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  scr/.style={draw, rounded corners=3pt, fill=green!5, font=\fontsize{8}{9.5}\selectfont, align=center, text width=22mm, minimum height=13mm},
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  fl/.style={font=\fontsize{7}{8.5}\selectfont, fill=white, inner sep=1pt, align=center}]
+\node[scr] (a) at (0,0) {Landing\\(globe, language)};
+\node[scr] (b) at (3.1,0) {Find field\\(search, location, draw, demo)};
+\node[scr] (c) at (6.2,0) {Inputs filled in\\(season, water, goal)};
+\node[scr] (d) at (9.3,0) {Live analysis\\feed};
+\node[scr] (e) at (12.4,0) {Results: Simple and Detailed};
+\node[scr] (f) at (12.4,-2.6) {Season plan:\\"Already sown?"};
+\node[scr] (g) at (9.3,-2.6) {Login\\(phone and PIN)};
+\node[scr] (h) at (6.2,-2.6) {Crop diary:\\My crop tab};
+\node[scr] (i) at (3.1,-2.6) {Crop diary:\\Ask tab (chat)};
+\node[scr] (j) at (0,-2.6) {Spoken answer, saved history};
+\draw[arr] (a) -- (b); \draw[arr] (b) -- (c); \draw[arr] (c) -- node[fl, above] {Check} (d); \draw[arr] (d) -- (e);
+\draw[arr] (e) -- node[fl, right] {pick date} (f);
+\draw[arr] (f) -- node[fl, above] {save} (g); \draw[arr] (g) -- (h); \draw[arr] (h) -- node[fl, above] {Ask} (i); \draw[arr] (i) -- (j);
+\draw[arr, dashed] (e.north) -- ++(0,0.5) -| node[fl, near start, above] {alternatives, listen, share, print} (c.north);
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:uiflow}{Screen flow of the application}
+\end{minipage}\par\vspace{8pt}
+
+\fig[width=0.92\textwidth]{ui_landing.jpg}{fig:ui1}{Landing page with language choice}
+\fig[width=0.92\textwidth]{ui_finder.jpg}{fig:ui2}{Finding the field: three step guide, village search, location and drawing}
+\fig[width=0.92\textwidth]{ui_results.jpg}{fig:ui3}{Results in the Simple view: top five crops as cards, the best crop with yield, profit and irrigations}
+\fig[width=0.62\textwidth]{ui_chat_top.jpg}{fig:ui4}{Crop diary, Ask tab: a Hindi question and Kisan Sahayak's answer}

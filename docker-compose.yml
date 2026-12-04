@@ -1,0 +1,13 @@
+services:
+  agrisense:
+    build: .
+    ports: ["5055:5055"]
+    environment:
+      AGRISENSE_SECRET: ${AGRISENSE_SECRET:?set a long random secret}
+      DATA_GOV_IN_KEY: ${DATA_GOV_IN_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}          # farm assistant (Kisan Sahayak); without it the Ask tab says so
+      ELEVENLABS_API_KEY: ${ELEVENLABS_API_KEY:-}  # spoken answers; without it the browser voice is used
+      AGRISENSE_DB: /data/agrisense.db
+    volumes: ["agrisense-data:/data"]
+volumes:
+  agrisense-data:

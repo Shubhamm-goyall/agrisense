@@ -1,0 +1,13 @@
+{
+  "name": "AgriSense — ਫ਼ਸਲ ਸਲਾਹ",
+  "short_name": "AgriSense",
+  "description": "Crop advice for your field from satellite, soil and weather data — in Punjabi, Hindi and English.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040806",
+  "theme_color": "#040806",
+  "lang": "pa",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

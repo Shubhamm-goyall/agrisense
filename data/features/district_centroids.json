@@ -1,0 +1,4529 @@
+{
+ "Haryana|Jind": {
+  "lat": 29.31577,
+  "lon": 76.31502,
+  "match": "J\u012bnd, Jind, Haryana",
+  "query": "open-meteo:Jind"
+ },
+ "Haryana|Kaithal": {
+  "lat": 29.80153,
+  "lon": 76.39959,
+  "match": "Kaithal, Kaithal, Haryana",
+  "query": "open-meteo:Kaithal"
+ },
+ "Haryana|Kurukshetra": {
+  "lat": 29.9657,
+  "lon": 76.837,
+  "match": "Kurukshetra, Kurukshetra, Haryana",
+  "query": "open-meteo:Kurukshetra"
+ },
+ "Haryana|Mahendragarh": {
+  "lat": 28.26935,
+  "lon": 76.15253,
+  "match": "Mahendragarh, Mahendragarh, Haryana",
+  "query": "open-meteo:Mahendragarh"
+ },
+ "Haryana|Panchkula": {
+  "lat": 30.69461,
+  "lon": 76.8504,
+  "match": "Panchkula, Panchkula district, Haryana",
+  "query": "open-meteo:Panchkula"
+ },
+ "Haryana|Panipat": {
+  "lat": 29.38747,
+  "lon": 76.96825,
+  "match": "Panipat, Panipat District, Haryana",
+  "query": "open-meteo:Panipat"
+ },
+ "Haryana|Rewari": {
+  "lat": 28.199,
+  "lon": 76.6183,
+  "match": "Rew\u0101ri, Rewari, Haryana",
+  "query": "open-meteo:Rewari"
+ },
+ "Haryana|Rohtak": {
+  "lat": 28.89447,
+  "lon": 76.58917,
+  "match": "Rohtak, Rohtak, Haryana",
+  "query": "open-meteo:Rohtak"
+ },
+ "Haryana|Sirsa": {
+  "lat": 29.53489,
+  "lon": 75.02898,
+  "match": "Sirsa, Sirsa, Haryana",
+  "query": "open-meteo:Sirsa"
+ },
+ "Haryana|Sonipat": {
+  "lat": 28.99478,
+  "lon": 77.01937,
+  "match": "Son\u012bpat, Sonipat, Haryana",
+  "query": "open-meteo:Sonipat"
+ },
+ "Haryana|Yamunanagar": {
+  "lat": 30.12796,
+  "lon": 77.28371,
+  "match": "Yamunanagar, Yamunanagar District, Haryana",
+  "query": "open-meteo:Yamunanagar"
+ },
+ "Jammu And Kashmir|Anantnag": {
+  "lat": 33.73068,
+  "lon": 75.15418,
+  "match": "Anantnag, Anantnag, Jammu and Kashmir",
+  "query": "open-meteo:Anantnag"
+ },
+ "Jammu And Kashmir|Doda": {
+  "lat": 33.14916,
+  "lon": 75.54746,
+  "match": "Doda, Doda District, Jammu and Kashmir",
+  "query": "open-meteo:Doda"
+ },
+ "Jammu And Kashmir|Jammu": {
+  "lat": 32.73528,
+  "lon": 74.86167,
+  "match": "Jammu, Jammu district, Jammu and Kashmir",
+  "query": "open-meteo:Jammu"
+ },
+ "Jammu And Kashmir|Kathua": {
+  "lat": 32.36941,
+  "lon": 75.52539,
+  "match": "Kathua, Kathua District, Jammu and Kashmir",
+  "query": "open-meteo:Kathua"
+ },
+ "Jammu And Kashmir|Kupwara": {
+  "lat": 34.52856,
+  "lon": 74.26396,
+  "match": "Kopawor, Kupwara District, Jammu and Kashmir",
+  "query": "open-meteo:Kupwara"
+ },
+ "Jammu And Kashmir|Poonch": {
+  "lat": 33.77033,
+  "lon": 74.09254,
+  "match": "P\u016bnch, Poonch District, Jammu and Kashmir",
+  "query": "open-meteo:Poonch"
+ },
+ "Jammu And Kashmir|Pulwama": {
+  "lat": 33.87405,
+  "lon": 74.89955,
+  "match": "Pulwama, Pulwama, Jammu and Kashmir",
+  "query": "open-meteo:Pulwama"
+ },
+ "Jammu And Kashmir|Srinagar": {
+  "lat": 34.08565,
+  "lon": 74.80555,
+  "match": "Srinagar, Sr\u012bnagar District, Jammu and Kashmir",
+  "query": "open-meteo:Srinagar"
+ },
+ "Jammu And Kashmir|Udhampur": {
+  "lat": 32.92431,
+  "lon": 75.13573,
+  "match": "Udhampur, Udhampur district, Jammu and Kashmir",
+  "query": "open-meteo:Udhampur"
+ },
+ "Jharkhand|Bokaro": {
+  "lat": 23.66934,
+  "lon": 86.15161,
+  "match": "Bokaro, Bokaro district, Jharkhand",
+  "query": "open-meteo:Bokaro"
+ },
+ "Jharkhand|Chatra": {
+  "lat": 24.20645,
+  "lon": 84.87085,
+  "match": "Chatr\u0101, Chatra, Jharkhand",
+  "query": "open-meteo:Chatra"
+ },
+ "Jharkhand|Garhwa": {
+  "lat": 24.16002,
+  "lon": 83.80755,
+  "match": "Garhwa, Garhwa, Jharkhand",
+  "query": "open-meteo:Garhwa"
+ },
+ "Jharkhand|Deoghar": {
+  "lat": 24.48983,
+  "lon": 86.69902,
+  "match": "Deoghar, Deoghar, Jharkhand",
+  "query": "open-meteo:Deoghar"
+ },
+ "Jharkhand|Dhanbad": {
+  "lat": 23.79759,
+  "lon": 86.42992,
+  "match": "Dhanbad, Dhanbad District, Jharkhand",
+  "query": "open-meteo:Dhanbad"
+ },
+ "Jharkhand|Dumka": {
+  "lat": 24.26778,
+  "lon": 87.24855,
+  "match": "Dumka, Dumka District, Jharkhand",
+  "query": "open-meteo:Dumka"
+ },
+ "Jharkhand|Giridih": {
+  "lat": 24.18622,
+  "lon": 86.30875,
+  "match": "Giridih, Giridih, Jharkhand",
+  "query": "open-meteo:Giridih"
+ },
+ "Jharkhand|Godda": {
+  "lat": 24.827,
+  "lon": 87.2125,
+  "match": "Godda, Godda, Jharkhand",
+  "query": "open-meteo:Godda"
+ },
+ "Jharkhand|Gumla": {
+  "lat": 23.04268,
+  "lon": 84.54429,
+  "match": "Guml\u0101, Gumla, Jharkhand",
+  "query": "open-meteo:Gumla"
+ },
+ "Jharkhand|Hazaribagh": {
+  "lat": 23.99241,
+  "lon": 85.36162,
+  "match": "Hazaribagh, Haz\u0101rib\u0101gh District, Jharkhand",
+  "query": "open-meteo:Hazaribagh"
+ },
+ "Karnataka|Kolar": {
+  "lat": 13.13768,
+  "lon": 78.12999,
+  "match": "Kol\u0101r, Kolar district, Karnataka",
+  "query": "open-meteo:Kolar"
+ },
+ "Jharkhand|Lohardaga": {
+  "lat": 23.43305,
+  "lon": 84.67992,
+  "match": "Loh\u0101rdag\u0101, Lohardaga, Jharkhand",
+  "query": "open-meteo:Lohardaga"
+ },
+ "Jharkhand|Pakur": {
+  "lat": 24.63925,
+  "lon": 87.84239,
+  "match": "Pakur, Pakur, Jharkhand",
+  "query": "open-meteo:Pakur"
+ },
+ "Jharkhand|Ranchi": {
+  "lat": 23.34316,
+  "lon": 85.3094,
+  "match": "Ranchi, R\u0101nch\u012b District, Jharkhand",
+  "query": "open-meteo:Ranchi"
+ },
+ "Karnataka|Mysuru": {
+  "lat": 12.29791,
+  "lon": 76.63925,
+  "match": "Mysuru, Mysuru, Karnataka",
+  "query": "open-meteo:Mysuru"
+ },
+ "Karnataka|Ballari": {
+  "lat": 15.14205,
+  "lon": 76.92398,
+  "match": "Ballari, Ballari, Karnataka",
+  "query": "open-meteo:Ballari"
+ },
+ "Karnataka|Bidar": {
+  "lat": 17.90802,
+  "lon": 77.51524,
+  "match": "Bidar, B\u012bdar District, Karnataka",
+  "query": "open-meteo:Bidar"
+ },
+ "Karnataka|Chikkamagaluru": {
+  "lat": 13.32231,
+  "lon": 75.774,
+  "match": "Chikkamagaluru, Chikkamagaluru, Karnataka",
+  "query": "open-meteo:Chikkamagaluru"
+ },
+ "Karnataka|Chitradurga": {
+  "lat": 14.22262,
+  "lon": 76.40038,
+  "match": "Chitradurga, Chitradurga district, Karnataka",
+  "query": "open-meteo:Chitradurga"
+ },
+ "Karnataka|Dharwad": {
+  "lat": 15.46005,
+  "lon": 75.00778,
+  "match": "Dharwad, Dharwad district, Karnataka",
+  "query": "open-meteo:Dharwad"
+ },
+ "Karnataka|Hassan": {
+  "lat": 13.00715,
+  "lon": 76.0962,
+  "match": "Hassan, Hassan, Karnataka",
+  "query": "open-meteo:Hassan"
+ },
+ "Karnataka|Kalaburagi": {
+  "lat": 17.33583,
+  "lon": 76.83757,
+  "match": "Kalaburagi, Kalaburagi, Karnataka",
+  "query": "open-meteo:Kalaburagi"
+ },
+ "Karnataka|Mandya": {
+  "lat": 12.5223,
+  "lon": 76.89746,
+  "match": "Mandya, Mandya, Karnataka",
+  "query": "open-meteo:Mandya"
+ },
+ "Karnataka|Raichur": {
+  "lat": 16.20546,
+  "lon": 77.35567,
+  "match": "R\u0101ich\u016br, Raichur district, Karnataka",
+  "query": "open-meteo:Raichur"
+ },
+ "Kerala|Ernakulam": {
+  "lat": 9.96714,
+  "lon": 76.29036,
+  "match": "Ern\u0101kulam, Ernakulam District, Kerala",
+  "query": "open-meteo:Ernakulam"
+ },
+ "Kerala|Idukki": {
+  "lat": 9.85,
+  "lon": 76.96667,
+  "match": "Idukki, Idukki district, Kerala",
+  "query": "open-meteo:Idukki"
+ },
+ "Kerala|Kannur": {
+  "lat": 11.86752,
+  "lon": 75.35763,
+  "match": "Kannur, Kannur district, Kerala",
+  "query": "open-meteo:Kannur"
+ },
+ "Kerala|Kollam": {
+  "lat": 8.88113,
+  "lon": 76.58469,
+  "match": "Kollam, Kollam, Kerala",
+  "query": "open-meteo:Kollam"
+ },
+ "Kerala|Kottayam": {
+  "lat": 9.58692,
+  "lon": 76.52132,
+  "match": "Kottayam, Kottayam, Kerala",
+  "query": "open-meteo:Kottayam"
+ },
+ "Kerala|Kozhikode": {
+  "lat": 11.24802,
+  "lon": 75.7804,
+  "match": "Kozhikode, Kozhikode, Kerala",
+  "query": "open-meteo:Kozhikode"
+ },
+ "Kerala|Malappuram": {
+  "lat": 11.04199,
+  "lon": 76.08154,
+  "match": "Malappuram, Malappuram, Kerala",
+  "query": "open-meteo:Malappuram"
+ },
+ "Kerala|Palakkad": {
+  "lat": 10.77319,
+  "lon": 76.65366,
+  "match": "Palakkad, Palakkad, Kerala",
+  "query": "open-meteo:Palakkad"
+ },
+ "Kerala|Pathanamthitta": {
+  "lat": 9.26667,
+  "lon": 76.78333,
+  "match": "Pathan\u0101mthitta, Pathanamthitta, Kerala",
+  "query": "open-meteo:Pathanamthitta"
+ },
+ "Kerala|Thiruvananthapuram": {
+  "lat": 8.4855,
+  "lon": 76.94924,
+  "match": "Thiruvananthapuram, Thiruvananthapuram, Kerala",
+  "query": "open-meteo:Thiruvananthapuram"
+ },
+ "Maharashtra|Pune": {
+  "lat": 18.51957,
+  "lon": 73.85535,
+  "match": "Pune, Pune, Maharashtra",
+  "query": "open-meteo:Pune"
+ },
+ "Kerala|Thrissur": {
+  "lat": 10.51667,
+  "lon": 76.21667,
+  "match": "Thrissur, Thrissur, Kerala",
+  "query": "open-meteo:Thrissur"
+ },
+ "Ladakh|Kargil": {
+  "lat": 34.55765,
+  "lon": 76.12622,
+  "match": "Kargil, Kargil, Ladakh",
+  "query": "open-meteo:Kargil"
+ },
+ "Madhya Pradesh|Balaghat": {
+  "lat": 21.8156,
+  "lon": 80.18845,
+  "match": "B\u0101l\u0101gh\u0101t, B\u0101l\u0101gh\u0101t District, Madhya Pradesh",
+  "query": "open-meteo:Balaghat"
+ },
+ "Madhya Pradesh|Betul": {
+  "lat": 21.90056,
+  "lon": 77.90229,
+  "match": "Bet\u016bl, Bet\u016bl District, Madhya Pradesh",
+  "query": "open-meteo:Betul"
+ },
+ "Madhya Pradesh|Bhind": {
+  "lat": 26.56671,
+  "lon": 78.78728,
+  "match": "Bhind, Bhind, Madhya Pradesh",
+  "query": "open-meteo:Bhind"
+ },
+ "Madhya Pradesh|Bhopal": {
+  "lat": 23.25469,
+  "lon": 77.40289,
+  "match": "Bhopal, Bhopal District, Madhya Pradesh",
+  "query": "open-meteo:Bhopal"
+ },
+ "Madhya Pradesh|Chhatarpur": {
+  "lat": 24.9177,
+  "lon": 79.58871,
+  "match": "Chhatarpur, Chhatarpur, Madhya Pradesh",
+  "query": "open-meteo:Chhatarpur"
+ },
+ "Madhya Pradesh|Chhindwara": {
+  "lat": 22.05697,
+  "lon": 78.93958,
+  "match": "Chhindw\u0101ra, Chhindwara, Madhya Pradesh",
+  "query": "open-meteo:Chhindwara"
+ },
+ "Madhya Pradesh|Damoh": {
+  "lat": 23.83312,
+  "lon": 79.4419,
+  "match": "Damoh, Damoh, Madhya Pradesh",
+  "query": "open-meteo:Damoh"
+ },
+ "Madhya Pradesh|Datia": {
+  "lat": 25.67312,
+  "lon": 78.45908,
+  "match": "Datia, Datia, Madhya Pradesh",
+  "query": "open-meteo:Datia"
+ },
+ "Madhya Pradesh|Dewas": {
+  "lat": 22.96585,
+  "lon": 76.05526,
+  "match": "Dewas, Dewas district, Madhya Pradesh",
+  "query": "open-meteo:Dewas"
+ },
+ "Madhya Pradesh|Dhar": {
+  "lat": 22.59373,
+  "lon": 75.29774,
+  "match": "Dh\u0101r, Dhar, Madhya Pradesh",
+  "query": "open-meteo:Dhar"
+ },
+ "Madhya Pradesh|Guna": {
+  "lat": 24.64691,
+  "lon": 77.3113,
+  "match": "Guna, Guna, Madhya Pradesh",
+  "query": "open-meteo:Guna"
+ },
+ "Madhya Pradesh|Gwalior": {
+  "lat": 26.22983,
+  "lon": 78.17337,
+  "match": "Gwalior, Gwalior District, Madhya Pradesh",
+  "query": "open-meteo:Gwalior"
+ },
+ "Madhya Pradesh|Indore": {
+  "lat": 22.71792,
+  "lon": 75.8333,
+  "match": "Indore, Indore district, Madhya Pradesh",
+  "query": "open-meteo:Indore"
+ },
+ "Madhya Pradesh|Jabalpur": {
+  "lat": 23.16697,
+  "lon": 79.95006,
+  "match": "Jabalpur, Jabalpur district, Madhya Pradesh",
+  "query": "open-meteo:Jabalpur"
+ },
+ "Madhya Pradesh|Jhabua": {
+  "lat": 22.76772,
+  "lon": 74.59087,
+  "match": "Jh\u0101bua, Jhabua, Madhya Pradesh",
+  "query": "open-meteo:Jhabua"
+ },
+ "Madhya Pradesh|Mandla": {
+  "lat": 22.59879,
+  "lon": 80.37115,
+  "match": "Mandl\u0101, Mandla district, Madhya Pradesh",
+  "query": "open-meteo:Mandla"
+ },
+ "Maharashtra|Ratnagiri": {
+  "lat": 16.99154,
+  "lon": 73.31022,
+  "match": "Ratnagiri, Ratnagiri District, Maharashtra",
+  "query": "open-meteo:Ratnagiri"
+ },
+ "Madhya Pradesh|Morena": {
+  "lat": 26.49892,
+  "lon": 77.99534,
+  "match": "Morena, Morena, Madhya Pradesh",
+  "query": "open-meteo:Morena"
+ },
+ "Madhya Pradesh|Panna": {
+  "lat": 24.72094,
+  "lon": 80.18772,
+  "match": "Panna, Panna, Madhya Pradesh",
+  "query": "open-meteo:Panna"
+ },
+ "Madhya Pradesh|Raisen": {
+  "lat": 23.33033,
+  "lon": 77.7811,
+  "match": "Raisen, Raisen, Madhya Pradesh",
+  "query": "open-meteo:Raisen"
+ },
+ "Madhya Pradesh|Rajgarh": {
+  "lat": 24.00826,
+  "lon": 76.7325,
+  "match": "R\u0101jgarh, Rajgarh, Madhya Pradesh",
+  "query": "open-meteo:Rajgarh"
+ },
+ "Madhya Pradesh|Ratlam": {
+  "lat": 23.33033,
+  "lon": 75.04032,
+  "match": "Ratl\u0101m, Ratlam, Madhya Pradesh",
+  "query": "open-meteo:Ratlam"
+ },
+ "Madhya Pradesh|Rewa": {
+  "lat": 24.53256,
+  "lon": 81.29234,
+  "match": "Rewa, Rewa, Madhya Pradesh",
+  "query": "open-meteo:Rewa"
+ },
+ "Madhya Pradesh|Sagar": {
+  "lat": 23.83877,
+  "lon": 78.73874,
+  "match": "Saugor, Sagar, Madhya Pradesh",
+  "query": "open-meteo:Sagar"
+ },
+ "Madhya Pradesh|Satna": {
+  "lat": 24.57726,
+  "lon": 80.82719,
+  "match": "Satna, Satna, Madhya Pradesh",
+  "query": "open-meteo:Satna"
+ },
+ "Madhya Pradesh|Sehore": {
+  "lat": 23.2,
+  "lon": 77.08333,
+  "match": "Sehore, Sehore, Madhya Pradesh",
+  "query": "open-meteo:Sehore"
+ },
+ "Madhya Pradesh|Seoni": {
+  "lat": 22.08503,
+  "lon": 79.55037,
+  "match": "Seoni, Seoni, Madhya Pradesh",
+  "query": "open-meteo:Seoni"
+ },
+ "Madhya Pradesh|Shahdol": {
+  "lat": 23.29356,
+  "lon": 81.3619,
+  "match": "Shahdol, Shahdol, Madhya Pradesh",
+  "query": "open-meteo:Shahdol"
+ },
+ "Madhya Pradesh|Shajapur": {
+  "lat": 23.42637,
+  "lon": 76.27775,
+  "match": "Sh\u0101j\u0101pur, Sh\u0101j\u0101pur District, Madhya Pradesh",
+  "query": "open-meteo:Shajapur"
+ },
+ "Madhya Pradesh|Shivpuri": {
+  "lat": 25.42378,
+  "lon": 77.66223,
+  "match": "Shivpuri, Shivpuri, Madhya Pradesh",
+  "query": "open-meteo:Shivpuri"
+ },
+ "Madhya Pradesh|Sidhi": {
+  "lat": 24.4038,
+  "lon": 81.87954,
+  "match": "Sidhi, Sidhi, Madhya Pradesh",
+  "query": "open-meteo:Sidhi"
+ },
+ "Madhya Pradesh|Tikamgarh": {
+  "lat": 24.74327,
+  "lon": 78.83061,
+  "match": "T\u012bkamgarh, Tikamgarh, Madhya Pradesh",
+  "query": "open-meteo:Tikamgarh"
+ },
+ "Madhya Pradesh|Ujjain": {
+  "lat": 23.18239,
+  "lon": 75.77643,
+  "match": "Ujjain, Ujjain district, Madhya Pradesh",
+  "query": "open-meteo:Ujjain"
+ },
+ "Madhya Pradesh|Vidisha": {
+  "lat": 23.52604,
+  "lon": 77.81092,
+  "match": "Vidisha, Vidisha, Madhya Pradesh",
+  "query": "open-meteo:Vidisha"
+ },
+ "Maharashtra|Akola": {
+  "lat": 20.70957,
+  "lon": 76.9981,
+  "match": "Akola, Akola district, Maharashtra",
+  "query": "open-meteo:Akola"
+ },
+ "Maharashtra|Amravati": {
+  "lat": 20.93333,
+  "lon": 77.75,
+  "match": "Amravati, Amravati, Maharashtra",
+  "query": "open-meteo:Amravati"
+ },
+ "Maharashtra|Beed": {
+  "lat": 18.98921,
+  "lon": 75.75634,
+  "match": "Beed, Beed District, Maharashtra",
+  "query": "open-meteo:Beed"
+ },
+ "Nagaland|Wokha": {
+  "lat": 26.09717,
+  "lon": 94.25817,
+  "match": "Wokha, Wokha, Nagaland",
+  "query": "open-meteo:Wokha"
+ },
+ "Maharashtra|Bhandara": {
+  "lat": 21.16817,
+  "lon": 79.64885,
+  "match": "Bhand\u0101ra, Bhandara district, Maharashtra",
+  "query": "open-meteo:Bhandara"
+ },
+ "Maharashtra|Chandrapur": {
+  "lat": 19.95076,
+  "lon": 79.29523,
+  "match": "Chandrapur, Chandrapur, Maharashtra",
+  "query": "open-meteo:Chandrapur"
+ },
+ "Maharashtra|Dhule": {
+  "lat": 20.9013,
+  "lon": 74.77737,
+  "match": "Dhule, Dhule district, Maharashtra",
+  "query": "open-meteo:Dhule"
+ },
+ "Maharashtra|Gadchiroli": {
+  "lat": 20.18061,
+  "lon": 80.00522,
+  "match": "Garhchiroli, Gadchiroli, Maharashtra",
+  "query": "open-meteo:Gadchiroli"
+ },
+ "Maharashtra|Jalgaon": {
+  "lat": 21.00292,
+  "lon": 75.56602,
+  "match": "Jalgaon, Jalgaon, Maharashtra",
+  "query": "open-meteo:Jalgaon"
+ },
+ "Maharashtra|Jalna": {
+  "lat": 19.84102,
+  "lon": 75.88636,
+  "match": "J\u0101lna, Jalna District, Maharashtra",
+  "query": "open-meteo:Jalna"
+ },
+ "Maharashtra|Kolhapur": {
+  "lat": 16.69563,
+  "lon": 74.23167,
+  "match": "Kolh\u0101pur, Kolhapur, Maharashtra",
+  "query": "open-meteo:Kolhapur"
+ },
+ "Maharashtra|Latur": {
+  "lat": 18.39721,
+  "lon": 76.56784,
+  "match": "Latur, Latur District, Maharashtra",
+  "query": "open-meteo:Latur"
+ },
+ "Odisha|Balangir": {
+  "lat": 20.70419,
+  "lon": 83.49029,
+  "match": "Bal\u0101ng\u012br, Balangir, Odisha",
+  "query": "open-meteo:Balangir"
+ },
+ "Maharashtra|Nagpur": {
+  "lat": 21.14631,
+  "lon": 79.08491,
+  "match": "Nagpur, Nagpur, Maharashtra",
+  "query": "open-meteo:Nagpur"
+ },
+ "Maharashtra|Nanded": {
+  "lat": 19.16023,
+  "lon": 77.31497,
+  "match": "Nanded, Nanded District, Maharashtra",
+  "query": "open-meteo:Nanded"
+ },
+ "Maharashtra|Nashik": {
+  "lat": 19.99727,
+  "lon": 73.79096,
+  "match": "Nashik, Nashik, Maharashtra",
+  "query": "open-meteo:Nashik"
+ },
+ "Maharashtra|Parbhani": {
+  "lat": 19.26855,
+  "lon": 76.77081,
+  "match": "Parbhani, Parbhani District, Maharashtra",
+  "query": "open-meteo:Parbhani"
+ },
+ "Maharashtra|Sangli": {
+  "lat": 16.85438,
+  "lon": 74.56417,
+  "match": "Sangli, Sangli, Maharashtra",
+  "query": "open-meteo:Sangli"
+ },
+ "Maharashtra|Satara": {
+  "lat": 17.68589,
+  "lon": 73.99333,
+  "match": "Satara, Satara, Maharashtra",
+  "query": "open-meteo:Satara"
+ },
+ "Maharashtra|Sindhudurg": {
+  "lat": 15.99894,
+  "lon": 73.5347,
+  "match": "Sindhudurg Airport, Sindhudurg District, Maharashtra",
+  "query": "open-meteo:Sindhudurg"
+ },
+ "Maharashtra|Thane": {
+  "lat": 19.19704,
+  "lon": 72.96355,
+  "match": "Thane, Thane District, Maharashtra",
+  "query": "open-meteo:Thane"
+ },
+ "Maharashtra|Wardha": {
+  "lat": 20.73933,
+  "lon": 78.59784,
+  "match": "Wardha, Wardha district, Maharashtra",
+  "query": "open-meteo:Wardha"
+ },
+ "Maharashtra|Yavatmal": {
+  "lat": 20.39324,
+  "lon": 78.13201,
+  "match": "Yavatmal, Yavatmal District, Maharashtra",
+  "query": "open-meteo:Yavatmal"
+ },
+ "Manipur|Bishnupur": {
+  "lat": 24.62845,
+  "lon": 93.76179,
+  "match": "Bishnupur, Bishnupur, Manipur",
+  "query": "open-meteo:Bishnupur"
+ },
+ "Manipur|Chandel": {
+  "lat": 24.32987,
+  "lon": 94.00379,
+  "match": "Chandel, Chandel, Manipur",
+  "query": "open-meteo:Chandel"
+ },
+ "Manipur|Churachandpur": {
+  "lat": 24.33353,
+  "lon": 93.66999,
+  "match": "Chur\u0101ch\u0101ndpur, Churachandpur, Manipur",
+  "query": "open-meteo:Churachandpur"
+ },
+ "Manipur|Tamenglong": {
+  "lat": 25.0164,
+  "lon": 93.48545,
+  "match": "Tamenglong, Tamenglong, Manipur",
+  "query": "open-meteo:Tamenglong"
+ },
+ "Manipur|Thoubal": {
+  "lat": 24.63881,
+  "lon": 93.99639,
+  "match": "Thoub\u0101l, Thoubal, Manipur",
+  "query": "open-meteo:Thoubal"
+ },
+ "Manipur|Ukhrul": {
+  "lat": 25.11957,
+  "lon": 94.36417,
+  "match": "Ukhrul, Ukhrul, Manipur",
+  "query": "open-meteo:Ukhrul"
+ },
+ "Mizoram|Aizawl": {
+  "lat": 23.72894,
+  "lon": 92.71791,
+  "match": "Aizawl, Aizawl district, Mizoram",
+  "query": "open-meteo:Aizawl"
+ },
+ "Mizoram|Kolasib": {
+  "lat": 24.22388,
+  "lon": 92.67869,
+  "match": "Kolasib, Kolasib District, Mizoram",
+  "query": "open-meteo:Kolasib"
+ },
+ "Mizoram|Lunglei": {
+  "lat": 22.89247,
+  "lon": 92.74218,
+  "match": "Lunglei, Lunglei district, Mizoram",
+  "query": "open-meteo:Lunglei"
+ },
+ "Nagaland|Kohima": {
+  "lat": 25.67467,
+  "lon": 94.11099,
+  "match": "Kohima, Kohima, Nagaland",
+  "query": "open-meteo:Kohima"
+ },
+ "Nagaland|Mokokchung": {
+  "lat": 26.3248,
+  "lon": 94.51834,
+  "match": "Mokokch\u016bng, Mokokchung District, Nagaland",
+  "query": "open-meteo:Mokokchung"
+ },
+ "Nagaland|Mon": {
+  "lat": 26.73583,
+  "lon": 95.05841,
+  "match": "Mon, Mon, Nagaland",
+  "query": "open-meteo:Mon"
+ },
+ "Nagaland|Tuensang": {
+  "lat": 26.26704,
+  "lon": 94.82415,
+  "match": "Tuensang, Tuensang, Nagaland",
+  "query": "open-meteo:Tuensang"
+ },
+ "Nagaland|Zunheboto": {
+  "lat": 25.96667,
+  "lon": 94.51667,
+  "match": "Zunheboto, Zunheboto, Nagaland",
+  "query": "open-meteo:Zunheboto"
+ },
+ "Odisha|Balasore": {
+  "lat": 21.49266,
+  "lon": 86.93348,
+  "match": "Balasore, Balasore District, Odisha",
+  "query": "open-meteo:Balasore"
+ },
+ "Odisha|Bargarh": {
+  "lat": 21.33348,
+  "lon": 83.61905,
+  "match": "Bargarh, Bargarh, Odisha",
+  "query": "open-meteo:Bargarh"
+ },
+ "Odisha|Bhadrak": {
+  "lat": 21.05447,
+  "lon": 86.5156,
+  "match": "Bhadrak, Bhadrak, Odisha",
+  "query": "open-meteo:Bhadrak"
+ },
+ "Odisha|Cuttack": {
+  "lat": 20.46497,
+  "lon": 85.87927,
+  "match": "Cuttack, Cuttack District, Odisha",
+  "query": "open-meteo:Cuttack"
+ },
+ "Odisha|Deogarh": {
+  "lat": 21.53827,
+  "lon": 84.73337,
+  "match": "Deogarh, Deogarh, Odisha",
+  "query": "open-meteo:Deogarh"
+ },
+ "Odisha|Dhenkanal": {
+  "lat": 20.65744,
+  "lon": 85.59693,
+  "match": "Dhenk\u0101n\u0101l, Dhenk\u0101n\u0101l District, Odisha",
+  "query": "open-meteo:Dhenkanal"
+ },
+ "Odisha|Ganjam": {
+  "lat": 19.31151,
+  "lon": 84.7929,
+  "match": "Brahmapur, Ganjam, Odisha",
+  "query": "open-meteo:Ganjam"
+ },
+ "Odisha|Jagatsinghapur": {
+  "lat": 20.2557,
+  "lon": 86.17112,
+  "match": "Jagatsinghapur, Jagatsinghapur, Odisha",
+  "query": "open-meteo:Jagatsinghapur"
+ },
+ "Odisha|Jharsuguda": {
+  "lat": 21.85531,
+  "lon": 84.00698,
+  "match": "Jharsuguda, Jharsuguda, Odisha",
+  "query": "open-meteo:Jharsuguda"
+ },
+ "Odisha|Kendrapara": {
+  "lat": 20.50166,
+  "lon": 86.42227,
+  "match": "Kendr\u0101parha, Kendrapara, Odisha",
+  "query": "open-meteo:Kendrapara"
+ },
+ "Odisha|Khordha": {
+  "lat": 20.18268,
+  "lon": 85.61629,
+  "match": "Khordha, Khordha, Odisha",
+  "query": "open-meteo:Khordha"
+ },
+ "Odisha|Koraput": {
+  "lat": 18.81199,
+  "lon": 82.71048,
+  "match": "Koraput, Koraput District, Odisha",
+  "query": "open-meteo:Koraput"
+ },
+ "Odisha|Mayurbhanj": {
+  "lat": 21.93458,
+  "lon": 86.72852,
+  "match": "Barip\u0101da, Mayurbhanj, Odisha",
+  "query": "open-meteo:Mayurbhanj"
+ },
+ "Odisha|Nayagarh": {
+  "lat": 20.12882,
+  "lon": 85.09626,
+  "match": "Nay\u0101garh, Nayagarh, Odisha",
+  "query": "open-meteo:Nayagarh"
+ },
+ "Odisha|Nuapada": {
+  "lat": 20.8167,
+  "lon": 82.5333,
+  "match": "Nuapada, Nuapada, Odisha",
+  "query": "open-meteo:Nuapada"
+ },
+ "Odisha|Puri": {
+  "lat": 19.79825,
+  "lon": 85.82494,
+  "match": "Puri, Puri, Odisha",
+  "query": "open-meteo:Puri"
+ },
+ "Odisha|Rayagada": {
+  "lat": 19.17132,
+  "lon": 83.41428,
+  "match": "R\u0101yagada, Rayagada, Odisha",
+  "query": "open-meteo:Rayagada"
+ },
+ "Odisha|Sambalpur": {
+  "lat": 21.46527,
+  "lon": 83.97573,
+  "match": "Sambalpur, Sambalpur District, Odisha",
+  "query": "open-meteo:Sambalpur"
+ },
+ "Odisha|Sonepur": {
+  "lat": 20.83333,
+  "lon": 83.91667,
+  "match": "Sonepur, Sonepur, Odisha",
+  "query": "open-meteo:Sonepur"
+ },
+ "Punjab|Amritsar": {
+  "lat": 31.62234,
+  "lon": 74.87534,
+  "match": "Amritsar, Amritsar, Punjab",
+  "query": "open-meteo:Amritsar"
+ },
+ "Punjab|Bathinda": {
+  "lat": 30.20747,
+  "lon": 74.93893,
+  "match": "Bathinda, Bathinda, Punjab",
+  "query": "open-meteo:Bathinda"
+ },
+ "Punjab|Faridkot": {
+  "lat": 30.67399,
+  "lon": 74.75579,
+  "match": "Far\u012bdkot, Faridkot, Punjab",
+  "query": "open-meteo:Faridkot"
+ },
+ "Punjab|Gurdaspur": {
+  "lat": 32.03933,
+  "lon": 75.40318,
+  "match": "Gurdaspur, Gurdaspur district, Punjab",
+  "query": "open-meteo:Gurdaspur"
+ },
+ "Punjab|Hoshiarpur": {
+  "lat": 31.53723,
+  "lon": 75.91269,
+  "match": "Hoshi\u0101rpur, Hoshiarpur district, Punjab",
+  "query": "open-meteo:Hoshiarpur"
+ },
+ "Punjab|Jalandhar": {
+  "lat": 31.32556,
+  "lon": 75.57917,
+  "match": "Jalandhar, Jalandhar District, Punjab",
+  "query": "open-meteo:Jalandhar"
+ },
+ "Punjab|Kapurthala": {
+  "lat": 31.38011,
+  "lon": 75.38105,
+  "match": "Kapurthala Town, Kapurthala district, Punjab",
+  "query": "open-meteo:Kapurthala"
+ },
+ "Punjab|Ludhiana": {
+  "lat": 30.91204,
+  "lon": 75.85379,
+  "match": "Ludhiana, Ludhiana district, Punjab",
+  "query": "open-meteo:Ludhiana"
+ },
+ "Punjab|Mansa": {
+  "lat": 29.98844,
+  "lon": 75.40167,
+  "match": "M\u0101nsa, Mansa, Punjab",
+  "query": "open-meteo:Mansa"
+ },
+ "Punjab|Moga": {
+  "lat": 30.81383,
+  "lon": 75.16878,
+  "match": "Moga, Moga district, Punjab",
+  "query": "open-meteo:Moga"
+ },
+ "Punjab|Patiala": {
+  "lat": 30.33625,
+  "lon": 76.3922,
+  "match": "Pati\u0101la, Patiala district, Punjab",
+  "query": "open-meteo:Patiala"
+ },
+ "Punjab|Sangrur": {
+  "lat": 30.24506,
+  "lon": 75.84488,
+  "match": "Sangrur, Sangrur District, Punjab",
+  "query": "open-meteo:Sangrur"
+ },
+ "Punjab|Shahid Bhagat Singh Nagar": {
+  "lat": 31.125,
+  "lon": 76.116,
+  "match": "Nawanshahr (district HQ)",
+  "query": "manual"
+ },
+ "Rajasthan|Ajmer": {
+  "lat": 26.4521,
+  "lon": 74.63867,
+  "match": "Ajmer, Ajmer, Rajasthan",
+  "query": "open-meteo:Ajmer"
+ },
+ "Rajasthan|Alwar": {
+  "lat": 27.56246,
+  "lon": 76.625,
+  "match": "Alwar, Alwar, Rajasthan",
+  "query": "open-meteo:Alwar"
+ },
+ "Rajasthan|Banswara": {
+  "lat": 23.54109,
+  "lon": 74.4425,
+  "match": "B\u0101nsw\u0101ra, Banswara, Rajasthan",
+  "query": "open-meteo:Banswara"
+ },
+ "Rajasthan|Baran": {
+  "lat": 25.1,
+  "lon": 76.51667,
+  "match": "B\u0101r\u0101n, Baran, Rajasthan",
+  "query": "open-meteo:Baran"
+ },
+ "Rajasthan|Barmer": {
+  "lat": 25.74572,
+  "lon": 71.39211,
+  "match": "B\u0101rmer, B\u0101rmer District, Rajasthan",
+  "query": "open-meteo:Barmer"
+ },
+ "Rajasthan|Bharatpur": {
+  "lat": 27.21731,
+  "lon": 77.49009,
+  "match": "Bharatpur, Bharatpur, Rajasthan",
+  "query": "open-meteo:Bharatpur"
+ },
+ "Rajasthan|Bhilwara": {
+  "lat": 25.34707,
+  "lon": 74.64081,
+  "match": "Bhilwara, Bh\u012blw\u0101ra District, Rajasthan",
+  "query": "open-meteo:Bhilwara"
+ },
+ "Rajasthan|Bikaner": {
+  "lat": 28.01762,
+  "lon": 73.31495,
+  "match": "Bikaner, B\u012bk\u0101ner District, Rajasthan",
+  "query": "open-meteo:Bikaner"
+ },
+ "Rajasthan|Bundi": {
+  "lat": 25.43855,
+  "lon": 75.63735,
+  "match": "B\u016bndi, Bundi District, Rajasthan",
+  "query": "open-meteo:Bundi"
+ },
+ "Rajasthan|Chittorgarh": {
+  "lat": 24.88963,
+  "lon": 74.62403,
+  "match": "Chittorgarh, Chittorgarh, Rajasthan",
+  "query": "open-meteo:Chittorgarh"
+ },
+ "Rajasthan|Churu": {
+  "lat": 28.30415,
+  "lon": 74.96718,
+  "match": "Ch\u016bru, Churu, Rajasthan",
+  "query": "open-meteo:Churu"
+ },
+ "Rajasthan|Dausa": {
+  "lat": 26.89,
+  "lon": 76.33584,
+  "match": "Dausa, Dausa, Rajasthan",
+  "query": "open-meteo:Dausa"
+ },
+ "Rajasthan|Dholpur": {
+  "lat": 26.69286,
+  "lon": 77.87968,
+  "match": "Dhaulpur, Dholpur, Rajasthan",
+  "query": "open-meteo:Dholpur"
+ },
+ "Rajasthan|Dungarpur": {
+  "lat": 23.84306,
+  "lon": 73.71466,
+  "match": "D\u016bngarpur, Dungarpur, Rajasthan",
+  "query": "open-meteo:Dungarpur"
+ },
+ "Rajasthan|Hanumangarh": {
+  "lat": 29.58182,
+  "lon": 74.32938,
+  "match": "Hanum\u0101ngarh, Hanumangarh, Rajasthan",
+  "query": "open-meteo:Hanumangarh"
+ },
+ "Rajasthan|Jaipur": {
+  "lat": 26.91962,
+  "lon": 75.78781,
+  "match": "Jaipur, Jaipur, Rajasthan",
+  "query": "open-meteo:Jaipur"
+ },
+ "Rajasthan|Jaisalmer": {
+  "lat": 26.91763,
+  "lon": 70.90387,
+  "match": "Jaisalmer, Jaisalmer, Rajasthan",
+  "query": "open-meteo:Jaisalmer"
+ },
+ "Rajasthan|Jalore": {
+  "lat": 25.34558,
+  "lon": 72.61559,
+  "match": "Jalor, Jalore, Rajasthan",
+  "query": "open-meteo:Jalore"
+ },
+ "Rajasthan|Pali": {
+  "lat": 25.77276,
+  "lon": 73.32335,
+  "match": "P\u0101li, P\u0101li, Rajasthan",
+  "query": "open-meteo:Pali"
+ },
+ "Rajasthan|Jhalawar": {
+  "lat": 24.59633,
+  "lon": 76.16499,
+  "match": "Jh\u0101l\u0101w\u0101r, Jhalawar, Rajasthan",
+  "query": "open-meteo:Jhalawar"
+ },
+ "Rajasthan|Jhunjhunu": {
+  "lat": 28.12559,
+  "lon": 75.39797,
+  "match": "Jhunjhun\u016bn, Jhunjhunu, Rajasthan",
+  "query": "open-meteo:Jhunjhunu"
+ },
+ "Rajasthan|Jodhpur": {
+  "lat": 26.26841,
+  "lon": 73.00594,
+  "match": "Jodhpur, Jodhpur, Rajasthan",
+  "query": "open-meteo:Jodhpur"
+ },
+ "Rajasthan|Karauli": {
+  "lat": 26.49831,
+  "lon": 77.02755,
+  "match": "Karauli, Karauli, Rajasthan",
+  "query": "open-meteo:Karauli"
+ },
+ "Rajasthan|Kota": {
+  "lat": 25.18254,
+  "lon": 75.83907,
+  "match": "Kota, Kota District, Rajasthan",
+  "query": "open-meteo:Kota"
+ },
+ "Rajasthan|Nagaur": {
+  "lat": 27.20201,
+  "lon": 73.73394,
+  "match": "N\u0101gaur, Nagaur, Rajasthan",
+  "query": "open-meteo:Nagaur"
+ },
+ "Sikkim|Gangtok": {
+  "lat": 27.32574,
+  "lon": 88.61216,
+  "match": "Gangtok, Gangtok district, Sikkim",
+  "query": "open-meteo:Gangtok"
+ },
+ "Rajasthan|Sawai Madhopur": {
+  "lat": 26.02301,
+  "lon": 76.34408,
+  "match": "Sawai Madhopur, Sawai Madhopur, Rajasthan",
+  "query": "open-meteo:Sawai Madhopur"
+ },
+ "Rajasthan|Sikar": {
+  "lat": 27.61206,
+  "lon": 75.13996,
+  "match": "S\u012bkar, Sikar, Rajasthan",
+  "query": "open-meteo:Sikar"
+ },
+ "Rajasthan|Sirohi": {
+  "lat": 24.88838,
+  "lon": 72.84794,
+  "match": "Sirohi, Sirohi, Rajasthan",
+  "query": "open-meteo:Sirohi"
+ },
+ "Rajasthan|Tonk": {
+  "lat": 26.16638,
+  "lon": 75.78824,
+  "match": "Tonk, Tonk, Rajasthan",
+  "query": "open-meteo:Tonk"
+ },
+ "Rajasthan|Udaipur": {
+  "lat": 24.58584,
+  "lon": 73.71346,
+  "match": "Udaipur, Udaipur District, Rajasthan",
+  "query": "open-meteo:Udaipur"
+ },
+ "Tamil Nadu|Coimbatore": {
+  "lat": 11.00555,
+  "lon": 76.96612,
+  "match": "Coimbatore, Coimbatore district, Tamil Nadu",
+  "query": "open-meteo:Coimbatore"
+ },
+ "Tamil Nadu|Cuddalore": {
+  "lat": 11.75617,
+  "lon": 79.76693,
+  "match": "Cuddalore, Cuddalore, Tamil Nadu",
+  "query": "open-meteo:Cuddalore"
+ },
+ "Tamil Nadu|Dharmapuri": {
+  "lat": 12.1277,
+  "lon": 78.15794,
+  "match": "Dharmapuri, Dharmapuri, Tamil Nadu",
+  "query": "open-meteo:Dharmapuri"
+ },
+ "Tamil Nadu|Dindigul": {
+  "lat": 10.36896,
+  "lon": 77.98036,
+  "match": "Dindigul, Dindigul, Tamil Nadu",
+  "query": "open-meteo:Dindigul"
+ },
+ "Telangana|Khammam": {
+  "lat": 17.24767,
+  "lon": 80.14368,
+  "match": "Khammam, Khammam district, Telangana",
+  "query": "open-meteo:Khammam"
+ },
+ "Tamil Nadu|Erode": {
+  "lat": 11.3428,
+  "lon": 77.72741,
+  "match": "Erode, Erode, Tamil Nadu",
+  "query": "open-meteo:Erode"
+ },
+ "Tamil Nadu|Kanniyakumari": {
+  "lat": 8.09008,
+  "lon": 77.53841,
+  "match": "Kanniy\u0101kum\u0101ri, Kanniyakumari, Tamil Nadu",
+  "query": "open-meteo:Kanniyakumari"
+ },
+ "Tamil Nadu|Karur": {
+  "lat": 10.95771,
+  "lon": 78.08095,
+  "match": "Karur, Karur, Tamil Nadu",
+  "query": "open-meteo:Karur"
+ },
+ "Tamil Nadu|Madurai": {
+  "lat": 9.919,
+  "lon": 78.11953,
+  "match": "Madurai, Madurai, Tamil Nadu",
+  "query": "open-meteo:Madurai"
+ },
+ "Tamil Nadu|Nagapattinam": {
+  "lat": 10.76377,
+  "lon": 79.84313,
+  "match": "Nagapattinam, Nagapattinam, Tamil Nadu",
+  "query": "open-meteo:Nagapattinam"
+ },
+ "Tamil Nadu|Namakkal": {
+  "lat": 11.22126,
+  "lon": 78.16524,
+  "match": "Namakkal, Namakkal, Tamil Nadu",
+  "query": "open-meteo:Namakkal"
+ },
+ "Tamil Nadu|Perambalur": {
+  "lat": 11.23333,
+  "lon": 78.88333,
+  "match": "Perambalur, Perambalur, Tamil Nadu",
+  "query": "open-meteo:Perambalur"
+ },
+ "Tamil Nadu|Pudukkottai": {
+  "lat": 10.38128,
+  "lon": 78.82141,
+  "match": "Pudukkottai, Pudukkottai, Tamil Nadu",
+  "query": "open-meteo:Pudukkottai"
+ },
+ "Tamil Nadu|Ramanathapuram": {
+  "lat": 9.37158,
+  "lon": 78.83077,
+  "match": "Ramanathapuram, Ramanathapuram, Tamil Nadu",
+  "query": "open-meteo:Ramanathapuram"
+ },
+ "Tamil Nadu|Salem": {
+  "lat": 11.65376,
+  "lon": 78.15538,
+  "match": "Salem, Salem district, Tamil Nadu",
+  "query": "open-meteo:Salem"
+ },
+ "Tamil Nadu|Sivaganga": {
+  "lat": 9.84701,
+  "lon": 78.48358,
+  "match": "Sivaganga, Sivaganga, Tamil Nadu",
+  "query": "open-meteo:Sivaganga"
+ },
+ "Tamil Nadu|Thanjavur": {
+  "lat": 10.78523,
+  "lon": 79.13909,
+  "match": "Thanjavur, Thanjavur, Tamil Nadu",
+  "query": "open-meteo:Thanjavur"
+ },
+ "Tamil Nadu|Theni": {
+  "lat": 10.01115,
+  "lon": 77.47772,
+  "match": "Theni, Theni District, Tamil Nadu",
+  "query": "open-meteo:Theni"
+ },
+ "Tamil Nadu|Thiruvarur": {
+  "lat": 10.77269,
+  "lon": 79.6368,
+  "match": "Thiruvarur, Thiruvarur District, Tamil Nadu",
+  "query": "open-meteo:Thiruvarur"
+ },
+ "Tamil Nadu|Tirunelveli": {
+  "lat": 8.72742,
+  "lon": 77.6838,
+  "match": "Tirunelveli, Tirunelveli, Tamil Nadu",
+  "query": "open-meteo:Tirunelveli"
+ },
+ "Tamil Nadu|Tiruvannamalai": {
+  "lat": 12.22662,
+  "lon": 79.07461,
+  "match": "Tiruvannamalai, Tiruvannamalai, Tamil Nadu",
+  "query": "open-meteo:Tiruvannamalai"
+ },
+ "Tamil Nadu|Vellore": {
+  "lat": 12.9184,
+  "lon": 79.13255,
+  "match": "Vellore, Vellore district, Tamil Nadu",
+  "query": "open-meteo:Vellore"
+ },
+ "Telangana|Adilabad": {
+  "lat": 19.67203,
+  "lon": 78.5359,
+  "match": "Adilabad, Adilabad District, Telangana",
+  "query": "open-meteo:Adilabad"
+ },
+ "Telangana|Hyderabad": {
+  "lat": 17.38405,
+  "lon": 78.45636,
+  "match": "Hyderabad, Hyderabad District, Telangana",
+  "query": "open-meteo:Hyderabad"
+ },
+ "Telangana|Medak": {
+  "lat": 18.04531,
+  "lon": 78.26078,
+  "match": "Medak, Medak District, Telangana",
+  "query": "open-meteo:Medak"
+ },
+ "Telangana|Nalgonda": {
+  "lat": 17.05439,
+  "lon": 79.26707,
+  "match": "Nalgonda, Nalgonda District, Telangana",
+  "query": "open-meteo:Nalgonda"
+ },
+ "Telangana|Nizamabad": {
+  "lat": 18.67154,
+  "lon": 78.0988,
+  "match": "Niz\u0101m\u0101b\u0101d, Nizamabad District, Telangana",
+  "query": "open-meteo:Nizamabad"
+ },
+ "Telangana|Warangal": {
+  "lat": 17.9144,
+  "lon": 79.6022,
+  "match": "Warangal Airport, Warangal Rural, Telangana",
+  "query": "open-meteo:Warangal"
+ },
+ "Uttar Pradesh|Agra": {
+  "lat": 27.18333,
+  "lon": 78.01667,
+  "match": "Agra, Agra, Uttar Pradesh",
+  "query": "open-meteo:Agra"
+ },
+ "Uttar Pradesh|Aligarh": {
+  "lat": 27.88145,
+  "lon": 78.07464,
+  "match": "Aligarh, Al\u012bgarh District, Uttar Pradesh",
+  "query": "open-meteo:Aligarh"
+ },
+ "Uttar Pradesh|Amroha": {
+  "lat": 28.90314,
+  "lon": 78.46984,
+  "match": "Amroha, Amroha district, Uttar Pradesh",
+  "query": "open-meteo:Amroha"
+ },
+ "Uttar Pradesh|Auraiya": {
+  "lat": 26.46517,
+  "lon": 79.50918,
+  "match": "Auraiya, Auraiya, Uttar Pradesh",
+  "query": "open-meteo:Auraiya"
+ },
+ "Uttar Pradesh|Ayodhya": {
+  "lat": 26.79909,
+  "lon": 82.2047,
+  "match": "Ayodhya, Ayodhya, Uttar Pradesh",
+  "query": "open-meteo:Ayodhya"
+ },
+ "Uttar Pradesh|Azamgarh": {
+  "lat": 26.06832,
+  "lon": 83.18358,
+  "match": "Azamgarh, Azamgarh District, Uttar Pradesh",
+  "query": "open-meteo:Azamgarh"
+ },
+ "Uttar Pradesh|Baghpat": {
+  "lat": 28.94485,
+  "lon": 77.21865,
+  "match": "Bagpat, Baghpat District, Uttar Pradesh",
+  "query": "open-meteo:Baghpat"
+ },
+ "Uttar Pradesh|Bahraich": {
+  "lat": 27.57429,
+  "lon": 81.59474,
+  "match": "Bahraich, Bahraich district, Uttar Pradesh",
+  "query": "open-meteo:Bahraich"
+ },
+ "Uttar Pradesh|Ballia": {
+  "lat": 25.75666,
+  "lon": 84.1488,
+  "match": "Ballia, Ballia, Uttar Pradesh",
+  "query": "open-meteo:Ballia"
+ },
+ "Uttar Pradesh|Balrampur": {
+  "lat": 27.42949,
+  "lon": 82.18545,
+  "match": "Balr\u0101mpur, Balrampur, Uttar Pradesh",
+  "query": "open-meteo:Balrampur"
+ },
+ "Uttar Pradesh|Banda": {
+  "lat": 25.47758,
+  "lon": 80.33491,
+  "match": "B\u0101nda, B\u0101nda District, Uttar Pradesh",
+  "query": "open-meteo:Banda"
+ },
+ "Uttar Pradesh|Bara Banki": {
+  "lat": 26.92384,
+  "lon": 81.17927,
+  "match": "B\u0101ra Bank\u012b, Barabanki, Uttar Pradesh",
+  "query": "open-meteo:Bara Banki"
+ },
+ "Uttar Pradesh|Bareilly": {
+  "lat": 28.36678,
+  "lon": 79.43167,
+  "match": "Bareilly, Bareilly district, Uttar Pradesh",
+  "query": "open-meteo:Bareilly"
+ },
+ "Uttar Pradesh|Basti": {
+  "lat": 26.78817,
+  "lon": 82.71617,
+  "match": "Basti, Basti district, Uttar Pradesh",
+  "query": "open-meteo:Basti"
+ },
+ "Uttar Pradesh|Bhadohi": {
+  "lat": 25.39526,
+  "lon": 82.5703,
+  "match": "Bhadohi, Bhadohi district, Uttar Pradesh",
+  "query": "open-meteo:Bhadohi"
+ },
+ "Uttar Pradesh|Bijnor": {
+  "lat": 29.373,
+  "lon": 78.13636,
+  "match": "Bijnor, Bijnor district, Uttar Pradesh",
+  "query": "open-meteo:Bijnor"
+ },
+ "Uttar Pradesh|Budaun": {
+  "lat": 28.03811,
+  "lon": 79.12668,
+  "match": "Budaun, Budaun district, Uttar Pradesh",
+  "query": "open-meteo:Budaun"
+ },
+ "Uttar Pradesh|Bulandshahr": {
+  "lat": 28.40392,
+  "lon": 77.85773,
+  "match": "Bulandshahr, Bulandshahr district, Uttar Pradesh",
+  "query": "open-meteo:Bulandshahr"
+ },
+ "Uttar Pradesh|Chandauli": {
+  "lat": 25.25803,
+  "lon": 83.26825,
+  "match": "Chandauli, Chandauli, Uttar Pradesh",
+  "query": "open-meteo:Chandauli"
+ },
+ "Uttar Pradesh|Chitrakoot": {
+  "lat": 25.21473,
+  "lon": 80.91645,
+  "match": "Chitrakoot Dham, Chitrakoot, Uttar Pradesh",
+  "query": "open-meteo:Chitrakoot"
+ },
+ "Uttar Pradesh|Deoria": {
+  "lat": 26.50167,
+  "lon": 83.77936,
+  "match": "Deoria, Deoria, Uttar Pradesh",
+  "query": "open-meteo:Deoria"
+ },
+ "Uttar Pradesh|Etah": {
+  "lat": 27.55879,
+  "lon": 78.65692,
+  "match": "Etah, Etah district, Uttar Pradesh",
+  "query": "open-meteo:Etah"
+ },
+ "Uttar Pradesh|Etawah": {
+  "lat": 26.77615,
+  "lon": 79.02133,
+  "match": "Et\u0101wah, Et\u0101wah District, Uttar Pradesh",
+  "query": "open-meteo:Etawah"
+ },
+ "Uttar Pradesh|Farrukhabad": {
+  "lat": 27.39134,
+  "lon": 79.5793,
+  "match": "Farrukh\u0101b\u0101d, Farrukh\u0101b\u0101d District, Uttar Pradesh",
+  "query": "open-meteo:Farrukhabad"
+ },
+ "Uttar Pradesh|Fatehpur": {
+  "lat": 25.92774,
+  "lon": 80.81266,
+  "match": "Fatehpur, Fatehpur District, Uttar Pradesh",
+  "query": "open-meteo:Fatehpur"
+ },
+ "Uttar Pradesh|Firozabad": {
+  "lat": 27.15092,
+  "lon": 78.39781,
+  "match": "Firozabad, Firozabad, Uttar Pradesh",
+  "query": "open-meteo:Firozabad"
+ },
+ "Uttar Pradesh|Ghaziabad": {
+  "lat": 28.66535,
+  "lon": 77.43915,
+  "match": "Ghaziabad, Ghaziabad, Uttar Pradesh",
+  "query": "open-meteo:Ghaziabad"
+ },
+ "Uttar Pradesh|Ghazipur": {
+  "lat": 25.58333,
+  "lon": 83.58526,
+  "match": "Ghaz\u012bpur, Ghazipur, Uttar Pradesh",
+  "query": "open-meteo:Ghazipur"
+ },
+ "Uttar Pradesh|Gorakhpur": {
+  "lat": 26.76628,
+  "lon": 83.36889,
+  "match": "Gorakhpur, Gorakhpur District, Uttar Pradesh",
+  "query": "open-meteo:Gorakhpur"
+ },
+ "Uttar Pradesh|Hamirpur": {
+  "lat": 25.9553,
+  "lon": 80.14842,
+  "match": "Ham\u012brpur, Hamirpur, Uttar Pradesh",
+  "query": "open-meteo:Hamirpur"
+ },
+ "Uttar Pradesh|Hardoi": {
+  "lat": 27.39491,
+  "lon": 80.13165,
+  "match": "Hardo\u012b, Hardoi district, Uttar Pradesh",
+  "query": "open-meteo:Hardoi"
+ },
+ "Uttar Pradesh|Hathras": {
+  "lat": 27.59551,
+  "lon": 78.05201,
+  "match": "H\u0101thras, Hathras, Uttar Pradesh",
+  "query": "open-meteo:Hathras"
+ },
+ "Uttar Pradesh|Jalaun": {
+  "lat": 26.1451,
+  "lon": 79.3366,
+  "match": "J\u0101laun, Jalaun, Uttar Pradesh",
+  "query": "open-meteo:Jalaun"
+ },
+ "Uttar Pradesh|Jaunpur": {
+  "lat": 25.75356,
+  "lon": 82.68689,
+  "match": "Jaunpur, Jaunpur district, Uttar Pradesh",
+  "query": "open-meteo:Jaunpur"
+ },
+ "Uttar Pradesh|Jhansi": {
+  "lat": 25.45887,
+  "lon": 78.57994,
+  "match": "Jh\u0101nsi, Jh\u0101nsi District, Uttar Pradesh",
+  "query": "open-meteo:Jhansi"
+ },
+ "Uttar Pradesh|Kannauj": {
+  "lat": 27.05524,
+  "lon": 79.9188,
+  "match": "Kannauj, Kannauj, Uttar Pradesh",
+  "query": "open-meteo:Kannauj"
+ },
+ "Uttar Pradesh|Kheri": {
+  "lat": 27.90354,
+  "lon": 80.79754,
+  "match": "Kheri, Kheri, Uttar Pradesh",
+  "query": "open-meteo:Kheri"
+ },
+ "Uttar Pradesh|Kushinagar": {
+  "lat": 26.74134,
+  "lon": 83.88689,
+  "match": "Kushinagar, Kushi Nagar, Uttar Pradesh",
+  "query": "open-meteo:Kushinagar"
+ },
+ "Uttar Pradesh|Lalitpur": {
+  "lat": 24.69007,
+  "lon": 78.41915,
+  "match": "Lalitpur, Lalitpur, Uttar Pradesh",
+  "query": "open-meteo:Lalitpur"
+ },
+ "Uttar Pradesh|Lucknow": {
+  "lat": 26.83928,
+  "lon": 80.92313,
+  "match": "Lucknow, Lucknow, Uttar Pradesh",
+  "query": "open-meteo:Lucknow"
+ },
+ "Uttar Pradesh|Mahoba": {
+  "lat": 25.2905,
+  "lon": 79.87533,
+  "match": "Mahoba, Mahoba Quarter, Uttar Pradesh",
+  "query": "open-meteo:Mahoba"
+ },
+ "Uttar Pradesh|Mainpuri": {
+  "lat": 27.22857,
+  "lon": 79.02882,
+  "match": "Mainpuri, Mainpuri district, Uttar Pradesh",
+  "query": "open-meteo:Mainpuri"
+ },
+ "Uttar Pradesh|Mathura": {
+  "lat": 27.5035,
+  "lon": 77.67215,
+  "match": "Mathura, Mathura district, Uttar Pradesh",
+  "query": "open-meteo:Mathura"
+ },
+ "Uttar Pradesh|Mau": {
+  "lat": 25.94167,
+  "lon": 83.56111,
+  "match": "Mau, Mau, Uttar Pradesh",
+  "query": "open-meteo:Mau"
+ },
+ "Uttar Pradesh|Meerut": {
+  "lat": 28.98002,
+  "lon": 77.70636,
+  "match": "Meerut, Meerut, Uttar Pradesh",
+  "query": "open-meteo:Meerut"
+ },
+ "Uttar Pradesh|Mirzapur": {
+  "lat": 25.1449,
+  "lon": 82.56534,
+  "match": "Mirz\u0101pur, Mirzapur, Uttar Pradesh",
+  "query": "open-meteo:Mirzapur"
+ },
+ "Uttar Pradesh|Moradabad": {
+  "lat": 28.83893,
+  "lon": 78.77684,
+  "match": "Mor\u0101d\u0101b\u0101d, Moradabad, Uttar Pradesh",
+  "query": "open-meteo:Moradabad"
+ },
+ "Uttar Pradesh|Pilibhit": {
+  "lat": 28.63124,
+  "lon": 79.80436,
+  "match": "P\u012blibh\u012bt, Pilibhit District, Uttar Pradesh",
+  "query": "open-meteo:Pilibhit"
+ },
+ "Uttar Pradesh|Muzaffarnagar": {
+  "lat": 29.47091,
+  "lon": 77.70332,
+  "match": "Muzaffarnagar, Muzaffarnagar district, Uttar Pradesh",
+  "query": "open-meteo:Muzaffarnagar"
+ },
+ "Uttar Pradesh|Prayagraj": {
+  "lat": 25.44478,
+  "lon": 81.84322,
+  "match": "Prayagraj, Prayagraj, Uttar Pradesh",
+  "query": "open-meteo:Prayagraj"
+ },
+ "Uttar Pradesh|Rampur": {
+  "lat": 28.81014,
+  "lon": 79.02699,
+  "match": "R\u0101mpur, Rampur, Uttar Pradesh",
+  "query": "open-meteo:Rampur"
+ },
+ "Uttar Pradesh|Rae Bareli": {
+  "lat": 26.2309,
+  "lon": 81.23315,
+  "match": "Raebareli, Rae Bareli, Uttar Pradesh",
+  "query": "open-meteo:Rae Bareli"
+ },
+ "Uttar Pradesh|Saharanpur": {
+  "lat": 29.9679,
+  "lon": 77.54522,
+  "match": "Sah\u0101ranpur, Sah\u0101ranpur District, Uttar Pradesh",
+  "query": "open-meteo:Saharanpur"
+ },
+ "Uttarakhand|Dehradun": {
+  "lat": 30.32443,
+  "lon": 78.03392,
+  "match": "Dehradun, Dehradun, Uttarakhand",
+  "query": "open-meteo:Dehradun"
+ },
+ "Uttar Pradesh|Shahjahanpur": {
+  "lat": 27.88165,
+  "lon": 79.90918,
+  "match": "Shahjahanpur, Sh\u0101hjah\u0101npur District, Uttar Pradesh",
+  "query": "open-meteo:Shahjahanpur"
+ },
+ "Uttar Pradesh|Sitapur": {
+  "lat": 27.56192,
+  "lon": 80.68265,
+  "match": "S\u012bt\u0101pur, S\u012bt\u0101pur District, Uttar Pradesh",
+  "query": "open-meteo:Sitapur"
+ },
+ "Uttar Pradesh|Sultanpur": {
+  "lat": 26.25788,
+  "lon": 82.07269,
+  "match": "Sult\u0101npur, Sult\u0101npur District, Uttar Pradesh",
+  "query": "open-meteo:Sultanpur"
+ },
+ "Uttar Pradesh|Varanasi": {
+  "lat": 25.31668,
+  "lon": 83.01041,
+  "match": "Varanasi, Varanasi, Uttar Pradesh",
+  "query": "open-meteo:Varanasi"
+ },
+ "Uttarakhand|Almora": {
+  "lat": 29.59713,
+  "lon": 79.65911,
+  "match": "Almora, Almora district, Uttarakhand",
+  "query": "open-meteo:Almora"
+ },
+ "Uttarakhand|Chamoli": {
+  "lat": 30.40271,
+  "lon": 79.33303,
+  "match": "Chamoli, Chamoli district, Uttarakhand",
+  "query": "open-meteo:Chamoli"
+ },
+ "Uttarakhand|Haridwar": {
+  "lat": 29.94791,
+  "lon": 78.16025,
+  "match": "Haridwar, Haridwar, Uttarakhand",
+  "query": "open-meteo:Haridwar"
+ },
+ "Uttarakhand|Nainital": {
+  "lat": 29.39743,
+  "lon": 79.44686,
+  "match": "Nainital, Nainital, Uttarakhand",
+  "query": "open-meteo:Nainital"
+ },
+ "Uttarakhand|Pithoragarh": {
+  "lat": 29.58349,
+  "lon": 80.20947,
+  "match": "Pithor\u0101garh, Pithoragarh, Uttarakhand",
+  "query": "open-meteo:Pithoragarh"
+ },
+ "Uttarakhand|Tehri Garhwal": {
+  "lat": 30.39086,
+  "lon": 78.4803,
+  "match": "Tehri, Tehri Garhwal, Uttarakhand",
+  "query": "open-meteo:Tehri Garhwal"
+ },
+ "Uttarakhand|Uttarkashi": {
+  "lat": 30.72986,
+  "lon": 78.44342,
+  "match": "Uttark\u0101shi, Uttar Kashi, Uttarakhand",
+  "query": "open-meteo:Uttarkashi"
+ },
+ "West Bengal|Bankura": {
+  "lat": 23.23241,
+  "lon": 87.0716,
+  "match": "B\u0101nkura, B\u0101nkura District, West Bengal",
+  "query": "open-meteo:Bankura"
+ },
+ "West Bengal|Cooch Behar": {
+  "lat": 26.32539,
+  "lon": 89.44508,
+  "match": "Koch Bih\u0101r, Cooch Behar, West Bengal",
+  "query": "open-meteo:Cooch Behar"
+ },
+ "West Bengal|Darjeeling": {
+  "lat": 27.03333,
+  "lon": 88.26667,
+  "match": "Darjeeling, Darjeeling, West Bengal",
+  "query": "open-meteo:Darjeeling"
+ },
+ "West Bengal|Hooghly": {
+  "lat": 22.90877,
+  "lon": 88.39674,
+  "match": "Hugli, Hooghly, West Bengal",
+  "query": "open-meteo:Hooghly"
+ },
+ "West Bengal|Howrah": {
+  "lat": 22.57688,
+  "lon": 88.31857,
+  "match": "Howrah, Howrah, West Bengal",
+  "query": "open-meteo:Howrah"
+ },
+ "West Bengal|Jalpaiguri": {
+  "lat": 26.51667,
+  "lon": 88.73333,
+  "match": "Jalp\u0101iguri, Jalpaiguri District, West Bengal",
+  "query": "open-meteo:Jalpaiguri"
+ },
+ "West Bengal|Malda": {
+  "lat": 25.00447,
+  "lon": 88.14573,
+  "match": "Malda, Malda, West Bengal",
+  "query": "open-meteo:Malda"
+ },
+ "West Bengal|Murshidabad": {
+  "lat": 24.1839,
+  "lon": 88.27171,
+  "match": "Murshid\u0101b\u0101d, Murshidabad District, West Bengal",
+  "query": "open-meteo:Murshidabad"
+ },
+ "West Bengal|Purulia": {
+  "lat": 23.33062,
+  "lon": 86.36303,
+  "match": "Puruliya, Purulia, West Bengal",
+  "query": "open-meteo:Purulia"
+ },
+ "Chandigarh|Chandigarh": {
+  "lat": 30.73629,
+  "lon": 76.7884,
+  "match": "Chandigarh, Chandigarh District, Chandigarh",
+  "query": "open-meteo:Chandigarh"
+ },
+ "Chhattisgarh|Dhamtari": {
+  "lat": 20.70718,
+  "lon": 81.54874,
+  "match": "Dhamtari, Dhamtari, Chhattisgarh",
+  "query": "open-meteo:Dhamtari"
+ },
+ "Chhattisgarh|Jashpur": {
+  "lat": 22.88783,
+  "lon": 84.13864,
+  "match": "Jashpur Nagar, Jashpur, Chhattisgarh",
+  "query": "open-meteo:Jashpur"
+ },
+ "Chhattisgarh|Korba": {
+  "lat": 22.3458,
+  "lon": 82.69633,
+  "match": "Korba, Korba, Chhattisgarh",
+  "query": "open-meteo:Korba"
+ },
+ "Chhattisgarh|Mahasamund": {
+  "lat": 21.10743,
+  "lon": 82.0948,
+  "match": "Mah\u0101samund, Mahasamund, Chhattisgarh",
+  "query": "open-meteo:Mahasamund"
+ },
+ "Himachal Pradesh|Bilaspur": {
+  "lat": 31.33027,
+  "lon": 76.75663,
+  "match": "Bilaspur, Bilaspur District, Himachal Pradesh",
+  "query": "open-meteo:Bilaspur"
+ },
+ "Himachal Pradesh|Chamba": {
+  "lat": 32.55531,
+  "lon": 76.12647,
+  "match": "Chamba, Chamba, Himachal Pradesh",
+  "query": "open-meteo:Chamba"
+ },
+ "Himachal Pradesh|Hamirpur": {
+  "lat": 31.68411,
+  "lon": 76.52506,
+  "match": "Ham\u012brpur, Hamirpur, Himachal Pradesh",
+  "query": "open-meteo:Hamirpur"
+ },
+ "Himachal Pradesh|Kangra": {
+  "lat": 32.09135,
+  "lon": 76.26267,
+  "match": "Kangra, K\u0101ngra District, Himachal Pradesh",
+  "query": "open-meteo:Kangra"
+ },
+ "Himachal Pradesh|Kinnaur": {
+  "lat": 31.52105,
+  "lon": 78.3628,
+  "match": "Kail\u0101sh, Kinnaur district, Himachal Pradesh",
+  "query": "open-meteo:Kinnaur"
+ },
+ "Himachal Pradesh|Kullu": {
+  "lat": 31.95835,
+  "lon": 77.10823,
+  "match": "Kullu, Kullu, Himachal Pradesh",
+  "query": "open-meteo:Kullu"
+ },
+ "Himachal Pradesh|Mandi": {
+  "lat": 31.71194,
+  "lon": 76.93273,
+  "match": "Mandi, Mandi, Himachal Pradesh",
+  "query": "open-meteo:Mandi"
+ },
+ "Himachal Pradesh|Shimla": {
+  "lat": 31.10442,
+  "lon": 77.16662,
+  "match": "Shimla, Shimla district, Himachal Pradesh",
+  "query": "open-meteo:Shimla"
+ },
+ "Himachal Pradesh|Solan": {
+  "lat": 30.90908,
+  "lon": 77.10869,
+  "match": "Solan, Solan, Himachal Pradesh",
+  "query": "open-meteo:Solan"
+ },
+ "Himachal Pradesh|Una": {
+  "lat": 31.46493,
+  "lon": 76.26914,
+  "match": "Una, Una, Himachal Pradesh",
+  "query": "open-meteo:Una"
+ },
+ "Karnataka|Chamarajanagar": {
+  "lat": 11.92312,
+  "lon": 76.93949,
+  "match": "Chamrajnagar, Chamarajanagar, Karnataka",
+  "query": "open-meteo:Chamarajanagar"
+ },
+ "Karnataka|Gadag": {
+  "lat": 15.4167,
+  "lon": 75.6167,
+  "match": "Gadag-Betageri, Gadag, Karnataka",
+  "query": "open-meteo:Gadag"
+ },
+ "Karnataka|Haveri": {
+  "lat": 14.79354,
+  "lon": 75.40448,
+  "match": "H\u0101veri, Haveri, Karnataka",
+  "query": "open-meteo:Haveri"
+ },
+ "Karnataka|Koppal": {
+  "lat": 15.34522,
+  "lon": 76.15478,
+  "match": "Koppal, Koppal, Karnataka",
+  "query": "open-meteo:Koppal"
+ },
+ "Karnataka|Udupi": {
+  "lat": 13.33467,
+  "lon": 74.74617,
+  "match": "Udupi, Udupi, Karnataka",
+  "query": "open-meteo:Udupi"
+ },
+ "Madhya Pradesh|Barwani": {
+  "lat": 22.03232,
+  "lon": 74.89982,
+  "match": "Barw\u0101ni, Barwani, Madhya Pradesh",
+  "query": "open-meteo:Barwani"
+ },
+ "Madhya Pradesh|Dindori": {
+  "lat": 22.94141,
+  "lon": 81.07975,
+  "match": "Dindori, Dindori, Madhya Pradesh",
+  "query": "open-meteo:Dindori"
+ },
+ "Madhya Pradesh|Harda": {
+  "lat": 22.34414,
+  "lon": 77.09536,
+  "match": "Harda, Harda, Madhya Pradesh",
+  "query": "open-meteo:Harda"
+ },
+ "Madhya Pradesh|Katni": {
+  "lat": 23.83776,
+  "lon": 80.39405,
+  "match": "Murw\u0101ra, Katni, Madhya Pradesh",
+  "query": "open-meteo:Katni"
+ },
+ "Madhya Pradesh|Sheopur": {
+  "lat": 25.66472,
+  "lon": 76.69616,
+  "match": "Sheopur, Sheopur, Madhya Pradesh",
+  "query": "open-meteo:Sheopur"
+ },
+ "Madhya Pradesh|Umaria": {
+  "lat": 23.52473,
+  "lon": 80.83716,
+  "match": "Umaria, Umaria, Madhya Pradesh",
+  "query": "open-meteo:Umaria"
+ },
+ "Puducherry|Karaikal": {
+  "lat": 10.91667,
+  "lon": 79.83333,
+  "match": "K\u0101raik\u0101l, Karaikal, Puducherry",
+  "query": "open-meteo:Karaikal"
+ },
+ "Uttarakhand|Bageshwar": {
+  "lat": 29.83738,
+  "lon": 79.77161,
+  "match": "B\u0101geshwar, Bageshwar, Uttarakhand",
+  "query": "open-meteo:Bageshwar"
+ },
+ "Uttarakhand|Champawat": {
+  "lat": 29.33501,
+  "lon": 80.07783,
+  "match": "Champawat, Champawat, Uttarakhand",
+  "query": "open-meteo:Champawat"
+ },
+ "Uttarakhand|Rudraprayag": {
+  "lat": 30.28467,
+  "lon": 78.98354,
+  "match": "Rudrapray\u0101g, Rudra Prayag, Uttarakhand",
+  "query": "open-meteo:Rudraprayag"
+ },
+ "Maharashtra|Gondia": {
+  "lat": 21.46026,
+  "lon": 80.19205,
+  "match": "Gondi\u0101, Gondia, Maharashtra",
+  "query": "open-meteo:Gondia"
+ },
+ "Maharashtra|Hingoli": {
+  "lat": 19.71464,
+  "lon": 77.14238,
+  "match": "Hingoli, Hingoli District, Maharashtra",
+  "query": "open-meteo:Hingoli"
+ },
+ "Maharashtra|Nandurbar": {
+  "lat": 21.36671,
+  "lon": 74.24051,
+  "match": "Nandurbar, Nandurbar, Maharashtra",
+  "query": "open-meteo:Nandurbar"
+ },
+ "Maharashtra|Washim": {
+  "lat": 20.11128,
+  "lon": 77.133,
+  "match": "W\u0101sh\u012bm, Washim, Maharashtra",
+  "query": "open-meteo:Washim"
+ },
+ "Rajasthan|Pratapgarh": {
+  "lat": 24.03215,
+  "lon": 74.78162,
+  "match": "Prat\u0101pgarh, Pratapgarh District, Rajasthan",
+  "query": "open-meteo:Pratapgarh"
+ },
+ "Tamil Nadu|Krishnagiri": {
+  "lat": 12.51921,
+  "lon": 78.21382,
+  "match": "Krishnagiri, Krishnagiri, Tamil Nadu",
+  "query": "open-meteo:Krishnagiri"
+ },
+ "Chhattisgarh|Raigarh": {
+  "lat": 21.89764,
+  "lon": 83.3966,
+  "match": "Raigarh, Raigarh district, Chhattisgarh",
+  "query": "open-meteo:Raigarh"
+ },
+ "Nagaland|Dimapur": {
+  "lat": 25.91174,
+  "lon": 93.7217,
+  "match": "Dim\u0101pur, Dimapur, Nagaland",
+  "query": "open-meteo:Dimapur"
+ },
+ "Gujarat|Patan": {
+  "lat": 23.8507,
+  "lon": 72.12963,
+  "match": "P\u0101tan, Patan, Gujarat",
+  "query": "open-meteo:Patan"
+ },
+ "Madhya Pradesh|Anuppur": {
+  "lat": 23.10344,
+  "lon": 81.69083,
+  "match": "An\u016bppur, Anuppur, Madhya Pradesh",
+  "query": "open-meteo:Anuppur"
+ },
+ "Gujarat|Anand": {
+  "lat": 22.55251,
+  "lon": 72.9552,
+  "match": "Anand, Anand DIstrict, Gujarat",
+  "query": "open-meteo:Anand"
+ },
+ "Gujarat|Navsari": {
+  "lat": 20.94237,
+  "lon": 72.92467,
+  "match": "Navsari, Navsari, Gujarat",
+  "query": "open-meteo:Navsari"
+ },
+ "Bihar|Arwal": {
+  "lat": 25.24281,
+  "lon": 84.66571,
+  "match": "Arwal, Arwal, Bihar",
+  "query": "open-meteo:Arwal"
+ },
+ "Gujarat|Porbandar": {
+  "lat": 21.64219,
+  "lon": 69.60929,
+  "match": "Porbandar, Porbandar, Gujarat",
+  "query": "open-meteo:Porbandar"
+ },
+ "Jharkhand|Jamtara": {
+  "lat": 23.963,
+  "lon": 86.80285,
+  "match": "J\u0101mt\u0101ra, Jamtara, Jharkhand",
+  "query": "open-meteo:Jamtara"
+ },
+ "Jharkhand|Latehar": {
+  "lat": 23.74423,
+  "lon": 84.49984,
+  "match": "L\u0101teh\u0101r, Latehar, Jharkhand",
+  "query": "open-meteo:Latehar"
+ },
+ "Jharkhand|Simdega": {
+  "lat": 22.61523,
+  "lon": 84.50208,
+  "match": "Simdega, Simdega, Jharkhand",
+  "query": "open-meteo:Simdega"
+ },
+ "Madhya Pradesh|Ashoknagar": {
+  "lat": 24.57578,
+  "lon": 77.73123,
+  "match": "Ashoknagar, Ashoknagar District, Madhya Pradesh",
+  "query": "open-meteo:Ashoknagar"
+ },
+ "Madhya Pradesh|Burhanpur": {
+  "lat": 21.30868,
+  "lon": 76.23026,
+  "match": "Burh\u0101npur, Burhanpur, Madhya Pradesh",
+  "query": "open-meteo:Burhanpur"
+ },
+ "Mizoram|Mamit": {
+  "lat": 23.92703,
+  "lon": 92.48968,
+  "match": "Mamit, Mamit district, Mizoram",
+  "query": "open-meteo:Mamit"
+ },
+ "Haryana|Nuh": {
+  "lat": 28.10296,
+  "lon": 77.00144,
+  "match": "N\u016bh, Nuh, Haryana",
+  "query": "open-meteo:Nuh"
+ },
+ "Mizoram|Lawngtlai": {
+  "lat": 22.53254,
+  "lon": 92.89902,
+  "match": "Lawngtlai, Lawngtlai, Mizoram",
+  "query": "open-meteo:Lawngtlai"
+ },
+ "Mizoram|Serchhip": {
+  "lat": 23.29312,
+  "lon": 92.84679,
+  "match": "Serchh\u012bp, Serchhip district, Mizoram",
+  "query": "open-meteo:Serchhip"
+ },
+ "Assam|Udalguri": {
+  "lat": 26.75367,
+  "lon": 92.10215,
+  "match": "Udalguri, Udalguri, Assam",
+  "query": "open-meteo:Udalguri"
+ },
+ "Chhattisgarh|Narayanpur": {
+  "lat": 19.71794,
+  "lon": 81.24437,
+  "match": "Narayanpur, Narayanpur, Chhattisgarh",
+  "query": "open-meteo:Narayanpur"
+ },
+ "Maharashtra|Palghar": {
+  "lat": 19.69693,
+  "lon": 72.76543,
+  "match": "P\u0101lghar, Palghar, Maharashtra",
+  "query": "open-meteo:Palghar"
+ },
+ "Tripura|Khowai": {
+  "lat": 24.07964,
+  "lon": 91.59972,
+  "match": "Khowai, Khowai, Tripura",
+  "query": "open-meteo:Khowai"
+ },
+ "Chhattisgarh|Bijapur": {
+  "lat": 18.79387,
+  "lon": 80.81599,
+  "match": "B\u012bj\u0101pur, Bijapur district, Chhattisgarh",
+  "query": "open-meteo:Bijapur"
+ },
+ "Punjab|Pathankot": {
+  "lat": 32.27484,
+  "lon": 75.65287,
+  "match": "Pathankot, Pathankot, Punjab",
+  "query": "open-meteo:Pathankot"
+ },
+ "Punjab|Tarn Taran": {
+  "lat": 31.45191,
+  "lon": 74.92777,
+  "match": "Tarn Taran, Tarn Taran, Punjab",
+  "query": "open-meteo:Tarn Taran"
+ },
+ "Tamil Nadu|Chennai": {
+  "lat": 13.08784,
+  "lon": 80.27847,
+  "match": "Chennai, Chennai district, Tamil Nadu",
+  "query": "open-meteo:Chennai"
+ },
+ "Jammu And Kashmir|Ganderbal": {
+  "lat": 34.22619,
+  "lon": 74.77478,
+  "match": "Ganderbal, Ganderbal District, Jammu and Kashmir",
+  "query": "open-meteo:Ganderbal"
+ },
+ "Jammu And Kashmir|Kishtwar": {
+  "lat": 33.31346,
+  "lon": 75.76726,
+  "match": "Kishtw\u0101r, Kishtwar, Jammu and Kashmir",
+  "query": "open-meteo:Kishtwar"
+ },
+ "Jammu And Kashmir|Kulgam": {
+  "lat": 33.64456,
+  "lon": 75.01923,
+  "match": "Kulgam, Kulgam, Jammu and Kashmir",
+  "query": "open-meteo:Kulgam"
+ },
+ "Jammu And Kashmir|Ramban": {
+  "lat": 33.24278,
+  "lon": 75.23513,
+  "match": "R\u0101mban, Ramban District, Jammu and Kashmir",
+  "query": "open-meteo:Ramban"
+ },
+ "Jammu And Kashmir|Reasi": {
+  "lat": 33.08115,
+  "lon": 74.83242,
+  "match": "Reasi, Reasi, Jammu and Kashmir",
+  "query": "open-meteo:Reasi"
+ },
+ "Jammu And Kashmir|Samba": {
+  "lat": 32.56245,
+  "lon": 75.11993,
+  "match": "S\u0101mba, Samba District, Jammu and Kashmir",
+  "query": "open-meteo:Samba"
+ },
+ "Jammu And Kashmir|Shopian": {
+  "lat": 33.71723,
+  "lon": 74.83413,
+  "match": "Shopian, Shopian, Jammu and Kashmir",
+  "query": "open-meteo:Shopian"
+ },
+ "Punjab|Barnala": {
+  "lat": 30.37451,
+  "lon": 75.5487,
+  "match": "Barn\u0101la, Barnala, Punjab",
+  "query": "open-meteo:Barnala"
+ },
+ "Haryana|Palwal": {
+  "lat": 28.14469,
+  "lon": 77.32546,
+  "match": "Palwal, Palwal District, Haryana",
+  "query": "open-meteo:Palwal"
+ },
+ "Jharkhand|Khunti": {
+  "lat": 23.07602,
+  "lon": 85.27818,
+  "match": "Khunti, Khunti District, Jharkhand",
+  "query": "open-meteo:Khunti"
+ },
+ "Jharkhand|Ramgarh": {
+  "lat": 23.6303,
+  "lon": 85.52156,
+  "match": "R\u0101mgarh, Ramgarh District, Jharkhand",
+  "query": "open-meteo:Ramgarh"
+ },
+ "Madhya Pradesh|Alirajpur": {
+  "lat": 22.30393,
+  "lon": 74.35568,
+  "match": "Alirajpur, Alirajpur, Madhya Pradesh",
+  "query": "open-meteo:Alirajpur"
+ },
+ "Madhya Pradesh|Singrauli": {
+  "lat": 24.19973,
+  "lon": 82.67535,
+  "match": "Singrauli, Singrauli, Madhya Pradesh",
+  "query": "open-meteo:Singrauli"
+ },
+ "Nagaland|Peren": {
+  "lat": 25.56743,
+  "lon": 93.76056,
+  "match": "Lakema, Peren District, Nagaland",
+  "query": "open-meteo:Peren"
+ },
+ "Nagaland|Kiphire": {
+  "lat": 25.86785,
+  "lon": 94.78572,
+  "match": "Kiphire, Kiphire District, Nagaland",
+  "query": "open-meteo:Kiphire"
+ },
+ "Nagaland|Longleng": {
+  "lat": 26.48989,
+  "lon": 94.81772,
+  "match": "Longleng, Longleng, Nagaland",
+  "query": "open-meteo:Longleng"
+ },
+ "Tamil Nadu|Ariyalur": {
+  "lat": 11.13849,
+  "lon": 79.07556,
+  "match": "Ariyal\u016br, Ariyalur District, Tamil Nadu",
+  "query": "open-meteo:Ariyalur"
+ },
+ "Tamil Nadu|Tiruppur": {
+  "lat": 11.11541,
+  "lon": 77.35456,
+  "match": "Tirupur, Tiruppur, Tamil Nadu",
+  "query": "open-meteo:Tiruppur"
+ },
+ "Uttar Pradesh|Kasganj": {
+  "lat": 27.80882,
+  "lon": 78.64579,
+  "match": "Kasganj, Kasganj District, Uttar Pradesh",
+  "query": "open-meteo:Kasganj"
+ },
+ "Karnataka|Yadgir": {
+  "lat": 16.77007,
+  "lon": 77.13755,
+  "match": "Yadgir, Yadgir, Karnataka",
+  "query": "open-meteo:Yadgir"
+ },
+ "Uttar Pradesh|Amethi": {
+  "lat": 26.15696,
+  "lon": 81.80519,
+  "match": "Ameth\u012b, Amethi, Uttar Pradesh",
+  "query": "open-meteo:Amethi"
+ },
+ "Chhattisgarh|Balod": {
+  "lat": 20.73081,
+  "lon": 81.20578,
+  "match": "Balod, Balod, Chhattisgarh",
+  "query": "open-meteo:Balod"
+ },
+ "Chhattisgarh|Bemetara": {
+  "lat": 21.71556,
+  "lon": 81.53423,
+  "match": "Bemet\u0101ra, Bemetara, Chhattisgarh",
+  "query": "open-meteo:Bemetara"
+ },
+ "Chhattisgarh|Kondagaon": {
+  "lat": 19.59083,
+  "lon": 81.664,
+  "match": "Kondagaon, Kondagaon, Chhattisgarh",
+  "query": "open-meteo:Kondagaon"
+ },
+ "Chhattisgarh|Mungeli": {
+  "lat": 22.06566,
+  "lon": 81.68543,
+  "match": "Mungeli, Mungeli, Chhattisgarh",
+  "query": "open-meteo:Mungeli"
+ },
+ "Chhattisgarh|Sukma": {
+  "lat": 18.39014,
+  "lon": 81.65941,
+  "match": "Sukma, Sukma, Chhattisgarh",
+  "query": "open-meteo:Sukma"
+ },
+ "Chhattisgarh|Surajpur": {
+  "lat": 23.21347,
+  "lon": 82.86836,
+  "match": "Surajpur, Surajpur, Chhattisgarh",
+  "query": "open-meteo:Surajpur"
+ },
+ "Punjab|Fazilka": {
+  "lat": 30.40207,
+  "lon": 74.02836,
+  "match": "Fazilka, Fazilka, Punjab",
+  "query": "open-meteo:Fazilka"
+ },
+ "Uttar Pradesh|Hapur": {
+  "lat": 28.72985,
+  "lon": 77.78068,
+  "match": "H\u0101pur, Hapur, Uttar Pradesh",
+  "query": "open-meteo:Hapur"
+ },
+ "Uttar Pradesh|Sambhal": {
+  "lat": 28.58498,
+  "lon": 78.56959,
+  "match": "Sambhal, Sambhal, Uttar Pradesh",
+  "query": "open-meteo:Sambhal"
+ },
+ "Uttar Pradesh|Shamli": {
+  "lat": 29.4497,
+  "lon": 77.30959,
+  "match": "Shamli, Shamli, Uttar Pradesh",
+  "query": "open-meteo:Shamli"
+ },
+ "Arunachal Pradesh|Longding": {
+  "lat": 26.88412,
+  "lon": 95.31946,
+  "match": "Longding, Longding, Arunachal Pradesh",
+  "query": "open-meteo:Longding"
+ },
+ "Arunachal Pradesh|Namsai": {
+  "lat": 27.66904,
+  "lon": 95.86395,
+  "match": "Namsai, Namsai, Arunachal Pradesh",
+  "query": "open-meteo:Namsai"
+ },
+ "Gujarat|Botad": {
+  "lat": 22.16917,
+  "lon": 71.66671,
+  "match": "Botad, Botad, Gujarat",
+  "query": "open-meteo:Botad"
+ },
+ "Telangana|Jagitial": {
+  "lat": 18.79972,
+  "lon": 78.92829,
+  "match": "Jagitial, Jagitial, Telangana",
+  "query": "open-meteo:Jagitial"
+ },
+ "Telangana|Mancherial": {
+  "lat": 18.87074,
+  "lon": 79.42863,
+  "match": "Mancherial, Mancherial, Telangana",
+  "query": "open-meteo:Mancherial"
+ },
+ "Telangana|Nirmal": {
+  "lat": 19.09685,
+  "lon": 78.34407,
+  "match": "Nirmal, Nirmal, Telangana",
+  "query": "open-meteo:Nirmal"
+ },
+ "Telangana|Peddapalli": {
+  "lat": 18.61357,
+  "lon": 79.37442,
+  "match": "Peddapalli, Peddapalli, Telangana",
+  "query": "open-meteo:Peddapalli"
+ },
+ "Telangana|Siddipet": {
+  "lat": 18.10483,
+  "lon": 78.84858,
+  "match": "Siddipet, Siddipet, Telangana",
+  "query": "open-meteo:Siddipet"
+ },
+ "Telangana|Suryapet": {
+  "lat": 17.14054,
+  "lon": 79.62045,
+  "match": "Suri\u0101pet, Suryapet, Telangana",
+  "query": "open-meteo:Suryapet"
+ },
+ "Telangana|Vikarabad": {
+  "lat": 17.3381,
+  "lon": 77.90441,
+  "match": "Vik\u0101r\u0101b\u0101d, Vikarabad, Telangana",
+  "query": "open-meteo:Vikarabad"
+ },
+ "Telangana|Wanaparthy": {
+  "lat": 16.36738,
+  "lon": 78.06889,
+  "match": "Wanparti, Wanaparthy, Telangana",
+  "query": "open-meteo:Wanaparthy"
+ },
+ "West Bengal|Jhargram": {
+  "lat": 22.45384,
+  "lon": 86.99497,
+  "match": "Jh\u0101rgr\u0101m, Jhargram, West Bengal",
+  "query": "open-meteo:Jhargram"
+ },
+ "West Bengal|Kalimpong": {
+  "lat": 27.05623,
+  "lon": 88.46207,
+  "match": "Kalimpong, \u041a\u0440\u0443\u043a\u0435\u0442\u0438, Kalimpong, West Bengal",
+  "query": "open-meteo:Kalimpong"
+ },
+ "Telangana|Mulugu": {
+  "lat": 18.191,
+  "lon": 79.943,
+  "match": "Mulugu, Mulugu, Telangana",
+  "query": "open-meteo:Mulugu"
+ },
+ "Telangana|Narayanpet": {
+  "lat": 16.74799,
+  "lon": 77.4954,
+  "match": "N\u0101r\u0101yanpet, Narayanpet, Telangana",
+  "query": "open-meteo:Narayanpet"
+ },
+ "Arunachal Pradesh|Shi Yomi": {
+  "lat": 28.52999,
+  "lon": 94.37322,
+  "match": "Shi Yomi, Shi Yomi, Arunachal Pradesh",
+  "query": "open-meteo:Shi Yomi"
+ },
+ "Assam|Biswanath": {
+  "lat": 26.72577,
+  "lon": 93.14659,
+  "match": "Biswanath Chariali, Biswanath, Assam",
+  "query": "open-meteo:Biswanath"
+ },
+ "Assam|Hojai": {
+  "lat": 26.00281,
+  "lon": 92.85605,
+  "match": "Hoj\u0101i, Hojai, Assam",
+  "query": "open-meteo:Hojai"
+ },
+ "Assam|Majuli": {
+  "lat": 26.95,
+  "lon": 94.16667,
+  "match": "M\u0101juli, Majuli, Assam",
+  "query": "open-meteo:Majuli"
+ },
+ "Tamil Nadu|Chengalpattu": {
+  "lat": 12.69184,
+  "lon": 79.97661,
+  "match": "Chengalpattu, Chengalpattu district, Tamil Nadu",
+  "query": "open-meteo:Chengalpattu"
+ },
+ "Tamil Nadu|Kallakurichi": {
+  "lat": 11.73379,
+  "lon": 78.95925,
+  "match": "Kallakurichi, Kallakurichi district, Tamil Nadu",
+  "query": "open-meteo:Kallakurichi"
+ },
+ "Tamil Nadu|Ranipet": {
+  "lat": 12.92471,
+  "lon": 79.33331,
+  "match": "Ranipet, Ranipet district, Tamil Nadu",
+  "query": "open-meteo:Ranipet"
+ },
+ "Tamil Nadu|Tenkasi": {
+  "lat": 8.96003,
+  "lon": 77.31525,
+  "match": "Thenkasi, Tenkasi district, Tamil Nadu",
+  "query": "open-meteo:Tenkasi"
+ },
+ "Mizoram|Hnahthial": {
+  "lat": 22.96611,
+  "lon": 92.92966,
+  "match": "Hnahthial, Hnahthial, Mizoram",
+  "query": "open-meteo:Hnahthial"
+ },
+ "Mizoram|Khawzawl": {
+  "lat": 23.51771,
+  "lon": 93.18886,
+  "match": "Khawzawl, Khawzawl, Mizoram",
+  "query": "open-meteo:Khawzawl"
+ },
+ "Mizoram|Saitual": {
+  "lat": 23.68307,
+  "lon": 92.96712,
+  "match": "Saitual, Saitual, Mizoram",
+  "query": "open-meteo:Saitual"
+ },
+ "Tamil Nadu|Mayiladuthurai": {
+  "lat": 11.10354,
+  "lon": 79.655,
+  "match": "Mayiladuthurai, Mayiladuthurai district, Tamil Nadu",
+  "query": "open-meteo:Mayiladuthurai"
+ },
+ "Nagaland|Noklak": {
+  "lat": 26.19845,
+  "lon": 95.01658,
+  "match": "Noklak, Noklak, Nagaland",
+  "query": "open-meteo:Noklak"
+ },
+ "Sikkim|Pakyong": {
+  "lat": 27.24184,
+  "lon": 88.59838,
+  "match": "P\u0101kyong, Pakyong, Sikkim",
+  "query": "open-meteo:Pakyong"
+ },
+ "Andhra Pradesh|Bapatla": {
+  "lat": 15.90422,
+  "lon": 80.46743,
+  "match": "B\u0101patla, Bapatla, Andhra Pradesh",
+  "query": "open-meteo:Bapatla"
+ },
+ "Andhra Pradesh|Eluru": {
+  "lat": 16.71311,
+  "lon": 81.10437,
+  "match": "Eluru, Eluru, Andhra Pradesh",
+  "query": "open-meteo:Eluru"
+ },
+ "Andhra Pradesh|Kakinada": {
+  "lat": 16.96036,
+  "lon": 82.23809,
+  "match": "K\u0101kin\u0101da, Kakinada, Andhra Pradesh",
+  "query": "open-meteo:Kakinada"
+ },
+ "Andhra Pradesh|Nandyal": {
+  "lat": 15.47799,
+  "lon": 78.4836,
+  "match": "Nandy\u0101l, Nandyal, Andhra Pradesh",
+  "query": "open-meteo:Nandyal"
+ },
+ "Andhra Pradesh|Sri Sathya Sai": {
+  "lat": 14.14864,
+  "lon": 77.79097,
+  "match": "Sri Sathya Sai Airport, Sri Sathya Sai, Andhra Pradesh",
+  "query": "open-meteo:Sri Sathya Sai"
+ },
+ "Andhra Pradesh|Tirupati": {
+  "lat": 13.63551,
+  "lon": 79.41989,
+  "match": "Tirupati, Tirupati, Andhra Pradesh",
+  "query": "open-meteo:Tirupati"
+ },
+ "Chhattisgarh|Sakti": {
+  "lat": 22.02662,
+  "lon": 82.96091,
+  "match": "Sakt\u012b, Sakti, Chhattisgarh",
+  "query": "open-meteo:Sakti"
+ },
+ "Nagaland|Tseminyu": {
+  "lat": 25.92474,
+  "lon": 94.21615,
+  "match": "Tseminyu, Tseminyu, Nagaland",
+  "query": "open-meteo:Tseminyu"
+ },
+ "Sikkim|Soreng": {
+  "lat": 27.16902,
+  "lon": 88.20263,
+  "match": "Soreng, Soreng, Sikkim",
+  "query": "open-meteo:Soreng"
+ },
+ "Andhra Pradesh|Ananthapuramu": null,
+ "Andhra Pradesh|Chittoor": {
+  "lat": 13.21055,
+  "lon": 79.0956,
+  "match": "Chittoor, Chittoor, Andhra Pradesh",
+  "query": "open-meteo:Chittoor"
+ },
+ "Andhra Pradesh|East Godavari": {
+  "lat": 16.9956639,
+  "lon": 81.7154378,
+  "match": "East Godavari District, Andhra Pradesh, India",
+  "query": "East Godavari district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Guntur": {
+  "lat": 16.29974,
+  "lon": 80.45729,
+  "match": "Guntur, Gunt\u016br District, Andhra Pradesh",
+  "query": "open-meteo:Guntur"
+ },
+ "Andhra Pradesh|Krishna": {
+  "lat": 16.2135466,
+  "lon": 81.0277844,
+  "match": "Krishna District, Andhra Pradesh, India",
+  "query": "Krishna district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Kurnool": {
+  "lat": 15.82887,
+  "lon": 78.03602,
+  "match": "Kurnool, Kurnool district, Andhra Pradesh",
+  "query": "open-meteo:Kurnool"
+ },
+ "Andhra Pradesh|Prakasam": {
+  "lat": 15.5641955,
+  "lon": 80.0066786,
+  "match": "Prakasam District, Andhra Pradesh, India",
+  "query": "Prakasam district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Sri Potti Sriramulu Nellore": {
+  "lat": 14.557001,
+  "lon": 79.7234781,
+  "match": "Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, India",
+  "query": "Sri Potti Sriramulu Nellore district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Srikakulam": {
+  "lat": 18.2989,
+  "lon": 83.89751,
+  "match": "Srikakulam, Srikakulam district, Andhra Pradesh",
+  "query": "open-meteo:Srikakulam"
+ },
+ "Assam|Marigaon": {
+  "lat": 26.290712,
+  "lon": 92.2922184,
+  "match": "Marigaon, Assam, India",
+  "query": "Marigaon district, Assam, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Visakhapatnam": {
+  "lat": 17.8053222,
+  "lon": 83.2827677,
+  "match": "Visakhapatnam District, Andhra Pradesh, India",
+  "query": "Visakhapatnam district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Vizianagaram": {
+  "lat": 18.11692,
+  "lon": 83.41148,
+  "match": "Vizianagaram, Vizianagaram District, Andhra Pradesh",
+  "query": "open-meteo:Vizianagaram"
+ },
+ "Andhra Pradesh|West Godavari": {
+  "lat": 16.6443029,
+  "lon": 81.5885247,
+  "match": "West Godavari District, Andhra Pradesh, India",
+  "query": "West Godavari district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Y.S.R. Kadapa": {
+  "lat": 14.4632276,
+  "lon": 78.8322637,
+  "match": "Y.S.Nagar, Kadapa, Kadapa Mandal, YSR  Kadapa District, Andhra Pradesh, 516004, India",
+  "query": "Y.S.R. Kadapa district, Andhra Pradesh, India",
+  "class": "place"
+ },
+ "Arunachal Pradesh|Changlang": {
+  "lat": 27.13177,
+  "lon": 95.73486,
+  "match": "Changlang, Changlang, Arunachal Pradesh",
+  "query": "open-meteo:Changlang"
+ },
+ "Arunachal Pradesh|Dibang Valley": {
+  "lat": 28.8291115,
+  "lon": 95.9553817,
+  "match": "Dibang Valley, Arunachal Pradesh, India",
+  "query": "Dibang Valley district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|East Kameng": {
+  "lat": 27.557781,
+  "lon": 93.0753012,
+  "match": "East Kameng, Arunachal Pradesh, 790102, India",
+  "query": "East Kameng district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|East Siang": {
+  "lat": 28.0742219,
+  "lon": 95.4178149,
+  "match": "East Siang district, Arunachal Pradesh, 791104, India",
+  "query": "East Siang district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Lohit": {
+  "lat": 28.0350162,
+  "lon": 96.1713515,
+  "match": "Lohit, Arunachal Pradesh, 792001, India",
+  "query": "Lohit district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Lower Subansiri": {
+  "lat": 27.6059753,
+  "lon": 93.8669707,
+  "match": "Lower Subansiri, Arunachal Pradesh, 791120, India",
+  "query": "Lower Subansiri district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Papum Pare": {
+  "lat": 27.2863667,
+  "lon": 93.6187716,
+  "match": "Papum Pare, Arunachal Pradesh, India",
+  "query": "Papum Pare district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Tawang": {
+  "lat": 27.57417,
+  "lon": 91.795,
+  "match": "Tawang Town, Tawang, Arunachal Pradesh",
+  "query": "open-meteo:Tawang"
+ },
+ "Arunachal Pradesh|Tirap": {
+  "lat": 27.030169,
+  "lon": 95.4979175,
+  "match": "Tirap, Arunachal Pradesh, India",
+  "query": "Tirap district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Upper Siang": {
+  "lat": 28.7312046,
+  "lon": 95.0377315,
+  "match": "Upper Siang district, Arunachal Pradesh, India",
+  "query": "Upper Siang district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Upper Subansiri": {
+  "lat": 28.2596054,
+  "lon": 94.0938106,
+  "match": "Upper Subansiri, Arunachal Pradesh, 791122, India",
+  "query": "Upper Subansiri district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|West Kameng": {
+  "lat": 27.2986936,
+  "lon": 92.4741211,
+  "match": "West Kameng, Arunachal Pradesh, India",
+  "query": "West Kameng district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|West Siang": {
+  "lat": 28.1970922,
+  "lon": 94.48407,
+  "match": "West Siang district, Arunachal Pradesh, 791001, India",
+  "query": "West Siang district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Assam|Barpeta": {
+  "lat": 26.32293,
+  "lon": 91.00632,
+  "match": "Barpeta, Barpeta, Assam",
+  "query": "open-meteo:Barpeta"
+ },
+ "Assam|Bongaigaon": {
+  "lat": 26.47703,
+  "lon": 90.55815,
+  "match": "Bongaigaon, Bongaigaon, Assam",
+  "query": "open-meteo:Bongaigaon"
+ },
+ "Assam|Cachar": {
+  "lat": 24.75864,
+  "lon": 92.8816648,
+  "match": "Cachar, Assam, India",
+  "query": "Cachar district, Assam, India",
+  "class": "boundary"
+ },
+ "Assam|Darrang": {
+  "lat": 26.4373481,
+  "lon": 92.0047145,
+  "match": "Darrang, Assam, India",
+  "query": "Darrang district, Assam, India",
+  "class": "boundary"
+ },
+ "Assam|Dhemaji": {
+  "lat": 27.48333,
+  "lon": 94.58333,
+  "match": "Dhem\u0101ji, Dhemaji, Assam",
+  "query": "open-meteo:Dhemaji"
+ },
+ "Bihar|Araria": {
+  "lat": 26.14934,
+  "lon": 87.51323,
+  "match": "Ar\u0101ria, Araria, Bihar",
+  "query": "open-meteo:Araria"
+ },
+ "Assam|Dhubri": {
+  "lat": 26.01856,
+  "lon": 89.98564,
+  "match": "Dhubri, Dhubri, Assam",
+  "query": "open-meteo:Dhubri"
+ },
+ "Assam|Dibrugarh": {
+  "lat": 27.47989,
+  "lon": 94.90837,
+  "match": "Dibrugarh, Dibrugarh district, Assam",
+  "query": "open-meteo:Dibrugarh"
+ },
+ "Assam|Dima Hasao": {
+  "lat": 25.4003625,
+  "lon": 93.0752292,
+  "match": "Dima Hasao, Assam, India",
+  "query": "Dima Hasao district, Assam, India",
+  "class": "boundary"
+ },
+ "Assam|Goalpara": {
+  "lat": 26.17668,
+  "lon": 90.62634,
+  "match": "Go\u0101lp\u0101ra, Go\u0101lp\u0101ra District, Assam",
+  "query": "open-meteo:Goalpara"
+ },
+ "Assam|Golaghat": {
+  "lat": 26.51167,
+  "lon": 93.95951,
+  "match": "Gol\u0101gh\u0101t, Golaghat, Assam",
+  "query": "open-meteo:Golaghat"
+ },
+ "Assam|Hailakandi": {
+  "lat": 24.68394,
+  "lon": 92.56097,
+  "match": "Hail\u0101k\u0101ndi, Hailakandi, Assam",
+  "query": "open-meteo:Hailakandi"
+ },
+ "Bihar|Banka": {
+  "lat": 24.88091,
+  "lon": 86.92257,
+  "match": "B\u0101nka, Banka, Bihar",
+  "query": "open-meteo:Banka"
+ },
+ "Assam|Jorhat": {
+  "lat": 26.75751,
+  "lon": 94.20306,
+  "match": "Jorhat, Jorhat district, Assam",
+  "query": "open-meteo:Jorhat"
+ },
+ "Assam|Kamrup": {
+  "lat": 26.1468861,
+  "lon": 91.2227397,
+  "match": "Kamrup, Assam, India",
+  "query": "Kamrup district, Assam, India",
+  "class": "boundary"
+ },
+ "Assam|Karbi Anglong": {
+  "lat": 26.0712781,
+  "lon": 93.4552969,
+  "match": "Karbi Anglong, Assam, India",
+  "query": "Karbi Anglong district, Assam, India",
+  "class": "boundary"
+ },
+ "Assam|Kokrajhar": {
+  "lat": 26.40107,
+  "lon": 90.27286,
+  "match": "Kokrajhar, Kokrajhar, Assam",
+  "query": "open-meteo:Kokrajhar"
+ },
+ "Assam|Lakhimpur": {
+  "lat": 27.23517,
+  "lon": 94.10357,
+  "match": "North Lakhimpur, Lakhimpur district, Assam",
+  "query": "open-meteo:Lakhimpur"
+ },
+ "Assam|Nagaon": {
+  "lat": 26.35,
+  "lon": 92.66667,
+  "match": "Nagaon, Nagaon district, Assam",
+  "query": "open-meteo:Nagaon"
+ },
+ "Assam|Nalbari": {
+  "lat": 26.43937,
+  "lon": 91.44041,
+  "match": "Nalb\u0101ri, Nalbari, Assam",
+  "query": "open-meteo:Nalbari"
+ },
+ "Assam|Sivasagar": {
+  "lat": 26.993972,
+  "lon": 94.6203887,
+  "match": "Sivasagar, Assam, India",
+  "query": "Sivasagar district, Assam, India",
+  "class": "boundary"
+ },
+ "Bihar|Bhojpur": {
+  "lat": 25.4501182,
+  "lon": 84.5635193,
+  "match": "Bhojpur, Bihar, India",
+  "query": "Bhojpur district, Bihar, India",
+  "class": "boundary"
+ },
+ "Assam|Sonitpur": {
+  "lat": 26.78196,
+  "lon": 92.44907,
+  "match": "Sonitpur, Sonitpur, Assam",
+  "query": "open-meteo:Sonitpur"
+ },
+ "Assam|Sribhumi": null,
+ "Assam|Tinsukia": {
+  "lat": 27.48905,
+  "lon": 95.35992,
+  "match": "Tinsukia, Tinsukia, Assam",
+  "query": "open-meteo:Tinsukia"
+ },
+ "Bihar|Gaya": {
+  "lat": 24.79686,
+  "lon": 85.00385,
+  "match": "Gaya, Gaya District, Bihar",
+  "query": "open-meteo:Gaya"
+ },
+ "Bihar|Aurangabad": {
+  "lat": 24.75204,
+  "lon": 84.3742,
+  "match": "Aurang\u0101b\u0101d, Aurangabad, Bihar",
+  "query": "open-meteo:Aurangabad"
+ },
+ "Bihar|Begusarai": {
+  "lat": 25.41853,
+  "lon": 86.13389,
+  "match": "Begusarai, Begusarai, Bihar",
+  "query": "open-meteo:Begusarai"
+ },
+ "Bihar|Bhagalpur": {
+  "lat": 25.24446,
+  "lon": 86.97183,
+  "match": "Bhagalpur, Bh\u0101galpur District, Bihar",
+  "query": "open-meteo:Bhagalpur"
+ },
+ "Bihar|Buxar": {
+  "lat": 25.57548,
+  "lon": 83.98043,
+  "match": "Buxar, Buxar, Bihar",
+  "query": "open-meteo:Buxar"
+ },
+ "Bihar|Darbhanga": {
+  "lat": 26.15216,
+  "lon": 85.89707,
+  "match": "Darbhanga, Darbhanga district, Bihar",
+  "query": "open-meteo:Darbhanga"
+ },
+ "Bihar|Gopalganj": {
+  "lat": 26.46734,
+  "lon": 84.44041,
+  "match": "Gop\u0101lganj, Gopalganj, Bihar",
+  "query": "open-meteo:Gopalganj"
+ },
+ "Bihar|Jehanabad": {
+  "lat": 25.21368,
+  "lon": 84.9871,
+  "match": "Jah\u0101n\u0101b\u0101d, Jehanabad, Bihar",
+  "query": "open-meteo:Jehanabad"
+ },
+ "Bihar|Jamui": {
+  "lat": 24.92606,
+  "lon": 86.22531,
+  "match": "Jam\u016b\u012b, Jamui, Bihar",
+  "query": "open-meteo:Jamui"
+ },
+ "Bihar|Kaimur (Bhabua)": null,
+ "Bihar|Katihar": {
+  "lat": 25.53852,
+  "lon": 87.57044,
+  "match": "Katihar, Katihar, Bihar",
+  "query": "open-meteo:Katihar"
+ },
+ "Bihar|Munger": {
+  "lat": 25.37459,
+  "lon": 86.47455,
+  "match": "Munger, Munger District, Bihar",
+  "query": "open-meteo:Munger"
+ },
+ "Bihar|Khagaria": {
+  "lat": 25.5022,
+  "lon": 86.46708,
+  "match": "Khagaria, Khagaria, Bihar",
+  "query": "open-meteo:Khagaria"
+ },
+ "Bihar|Kishanganj": {
+  "lat": 26.10224,
+  "lon": 87.95534,
+  "match": "Kishanganj, Kishanganj, Bihar",
+  "query": "open-meteo:Kishanganj"
+ },
+ "Bihar|Lakhisarai": {
+  "lat": 25.1543938,
+  "lon": 86.1744959,
+  "match": "Lakhisarai, Bihar, India",
+  "query": "Lakhisarai district, Bihar, India",
+  "class": "boundary"
+ },
+ "Bihar|Madhepura": {
+  "lat": 25.92127,
+  "lon": 86.79271,
+  "match": "Madhepura, Madhepura, Bihar",
+  "query": "open-meteo:Madhepura"
+ },
+ "Bihar|Madhubani": {
+  "lat": 26.35367,
+  "lon": 86.07169,
+  "match": "Madhubani, Madhubani, Bihar",
+  "query": "open-meteo:Madhubani"
+ },
+ "Bihar|Muzaffarpur": {
+  "lat": 26.12259,
+  "lon": 85.39055,
+  "match": "Muzaffarpur, Muzaffarpur district, Bihar",
+  "query": "open-meteo:Muzaffarpur"
+ },
+ "Bihar|Patna": {
+  "lat": 25.59408,
+  "lon": 85.13563,
+  "match": "Patna, Patna district, Bihar",
+  "query": "open-meteo:Patna"
+ },
+ "Bihar|Nalanda": {
+  "lat": 25.211599,
+  "lon": 85.4484611,
+  "match": "Nalanda, Bihar, India",
+  "query": "Nalanda district, Bihar, India",
+  "class": "boundary"
+ },
+ "Bihar|Nawada": {
+  "lat": 24.8867,
+  "lon": 85.54364,
+  "match": "Naw\u0101da, Nawada District, Bihar",
+  "query": "open-meteo:Nawada"
+ },
+ "Bihar|Pashchim Champaran": {
+  "lat": 27.0,
+  "lon": 84.5,
+  "match": "Pashchim Champ\u0101ran, West Champaran, Bihar, India",
+  "query": "Pashchim Champaran district, Bihar, India",
+  "class": "place"
+ },
+ "Bihar|Purbi Champaran": null,
+ "Bihar|Purnia": {
+  "lat": 25.77895,
+  "lon": 87.47422,
+  "match": "Purnia, Purnia, Bihar",
+  "query": "open-meteo:Purnia"
+ },
+ "Bihar|Rohtas": {
+  "lat": 24.62978,
+  "lon": 83.92,
+  "match": "Rohtas, Rohtas District, Bihar",
+  "query": "open-meteo:Rohtas"
+ },
+ "Bihar|Saharsa": {
+  "lat": 25.87498,
+  "lon": 86.59611,
+  "match": "Saharsa, Saharsa, Bihar",
+  "query": "open-meteo:Saharsa"
+ },
+ "Bihar|Samastipur": {
+  "lat": 25.86222,
+  "lon": 85.77953,
+  "match": "Sam\u0101stipur, Samastipur, Bihar",
+  "query": "open-meteo:Samastipur"
+ },
+ "Bihar|Saran": {
+  "lat": 25.69336,
+  "lon": 85.1718,
+  "match": "Sonpur, S\u00e1ran District, Bihar",
+  "query": "open-meteo:Saran"
+ },
+ "Bihar|Sheikhpura": {
+  "lat": 25.13994,
+  "lon": 85.84096,
+  "match": "Sheikhpura, Sheikhpura, Bihar",
+  "query": "open-meteo:Sheikhpura"
+ },
+ "Bihar|Sheohar": {
+  "lat": 26.51393,
+  "lon": 85.29341,
+  "match": "Sheohar, Sheohar District, Bihar",
+  "query": "open-meteo:Sheohar"
+ },
+ "Bihar|Sitamarhi": {
+  "lat": 26.59357,
+  "lon": 85.4906,
+  "match": "S\u012bt\u0101marhi, S\u012bt\u0101marhi District, Bihar",
+  "query": "open-meteo:Sitamarhi"
+ },
+ "Bihar|Siwan": {
+  "lat": 26.22096,
+  "lon": 84.35609,
+  "match": "Siw\u0101n, Siwan, Bihar",
+  "query": "open-meteo:Siwan"
+ },
+ "Bihar|Supaul": {
+  "lat": 26.11527,
+  "lon": 86.59509,
+  "match": "Supaul, Supaul, Bihar",
+  "query": "open-meteo:Supaul"
+ },
+ "Bihar|Vaishali": {
+  "lat": 25.7491703,
+  "lon": 85.3972164,
+  "match": "Vaishali, Bihar, India",
+  "query": "Vaishali district, Bihar, India",
+  "class": "boundary"
+ },
+ "Chhattisgarh|Bastar": {
+  "lat": 19.20306,
+  "lon": 81.92959,
+  "match": "Bastar, Bastar, Chhattisgarh",
+  "query": "open-meteo:Bastar"
+ },
+ "Chhattisgarh|Bilaspur": {
+  "lat": 22.08005,
+  "lon": 82.15543,
+  "match": "Bil\u0101spur, Bil\u0101spur District, Chhattisgarh",
+  "query": "open-meteo:Bilaspur"
+ },
+ "Chhattisgarh|Durg": {
+  "lat": 21.19147,
+  "lon": 81.27619,
+  "match": "Durg, Durg district, Chhattisgarh",
+  "query": "open-meteo:Durg"
+ },
+ "Chhattisgarh|Raipur": {
+  "lat": 21.23333,
+  "lon": 81.63333,
+  "match": "Raipur, Raipur district, Chhattisgarh",
+  "query": "open-meteo:Raipur"
+ },
+ "Chhattisgarh|Rajnandgaon": {
+  "lat": 21.0684425,
+  "lon": 80.7970779,
+  "match": "Rajnandgaon, Chhattisgarh, India",
+  "query": "Rajnandgaon district, Chhattisgarh, India",
+  "class": "boundary"
+ },
+ "Chhattisgarh|Surguja": {
+  "lat": 22.9470108,
+  "lon": 83.1656868,
+  "match": "Surguja, Chhattisgarh, India",
+  "query": "Surguja district, Chhattisgarh, India",
+  "class": "boundary"
+ },
+ "Goa|North Goa": {
+  "lat": 15.6038925,
+  "lon": 73.9967006,
+  "match": "North Goa, Goa, India",
+  "query": "North Goa district, Goa, India",
+  "class": "boundary"
+ },
+ "Goa|South Goa": {
+  "lat": 15.3376121,
+  "lon": 73.9937035,
+  "match": "South Goa, Goa, India",
+  "query": "South Goa district, Goa, India",
+  "class": "boundary"
+ },
+ "Gujarat|Ahmedabad": {
+  "lat": 22.745539,
+  "lon": 72.2974907,
+  "match": "Ahmedabad, Gujarat, India",
+  "query": "Ahmedabad district, Gujarat, India",
+  "class": "boundary"
+ },
+ "Gujarat|Amreli": {
+  "lat": 21.59983,
+  "lon": 71.21169,
+  "match": "Amreli, Amreli district, Gujarat",
+  "query": "open-meteo:Amreli"
+ },
+ "Gujarat|Banas Kantha": {
+  "lat": 24.25,
+  "lon": 72.5,
+  "match": "Ban\u0101s K\u0101ntha, Banaskantha, Gujarat, India",
+  "query": "Banas Kantha district, Gujarat, India",
+  "class": "place"
+ },
+ "Gujarat|Bharuch": {
+  "lat": 21.69482,
+  "lon": 72.9805,
+  "match": "Bhar\u016bch, Bhar\u016bch District, Gujarat",
+  "query": "open-meteo:Bharuch"
+ },
+ "Gujarat|Jamnagar": {
+  "lat": 22.47292,
+  "lon": 70.06673,
+  "match": "Jamnagar, Jamnagar, Gujarat",
+  "query": "open-meteo:Jamnagar"
+ },
+ "Gujarat|Bhavnagar": {
+  "lat": 21.76287,
+  "lon": 72.15331,
+  "match": "Bhavnagar, Bhavnagar, Gujarat",
+  "query": "open-meteo:Bhavnagar"
+ },
+ "Gujarat|Dangs": {
+  "lat": 20.75,
+  "lon": 73.75,
+  "match": "The D\u0101ngs, Dang, Gujarat, India",
+  "query": "Dangs district, Gujarat, India",
+  "class": "place"
+ },
+ "Gujarat|Mahesana": {
+  "lat": 23.5705467,
+  "lon": 72.4568752,
+  "match": "Mahesana, Gujarat, India",
+  "query": "Mahesana district, Gujarat, India",
+  "class": "boundary"
+ },
+ "Gujarat|Gandhinagar": {
+  "lat": 23.21667,
+  "lon": 72.68333,
+  "match": "Gandhinagar, G\u0101ndh\u012bnagar District, Gujarat",
+  "query": "open-meteo:Gandhinagar"
+ },
+ "Gujarat|Junagadh": {
+  "lat": 21.51966,
+  "lon": 70.45981,
+  "match": "J\u016bn\u0101gadh, J\u016bn\u0101gadh District, Gujarat",
+  "query": "open-meteo:Junagadh"
+ },
+ "Gujarat|Valsad": {
+  "lat": 20.4321957,
+  "lon": 73.1409893,
+  "match": "Valsad, Gujarat, India",
+  "query": "Valsad district, Gujarat, India",
+  "class": "boundary"
+ },
+ "Gujarat|Kachchh": {
+  "lat": 23.583333,
+  "lon": 70.0,
+  "match": "Kutch, Gujarat, India",
+  "query": "Kachchh, Gujarat, India",
+  "class": "boundary"
+ },
+ "Gujarat|Kheda": {
+  "lat": 22.75218,
+  "lon": 72.68533,
+  "match": "Kheda, Kheda district, Gujarat",
+  "query": "open-meteo:Kheda"
+ },
+ "Gujarat|Panch Mahals": {
+  "lat": 23.0,
+  "lon": 74.0,
+  "match": "P\u0101nch Mah\u0101ls, Dahod, Gujarat, 389175, India",
+  "query": "Panch Mahals district, Gujarat, India",
+  "class": "place"
+ },
+ "Haryana|Ambala": {
+  "lat": 30.36099,
+  "lon": 76.79782,
+  "match": "Amb\u0101la, Ambala, Haryana",
+  "query": "open-meteo:Ambala"
+ },
+ "Gujarat|Rajkot": {
+  "lat": 22.29161,
+  "lon": 70.79322,
+  "match": "Rajkot, Rajkot, Gujarat",
+  "query": "open-meteo:Rajkot"
+ },
+ "Gujarat|Sabar Kantha": {
+  "lat": 23.5,
+  "lon": 73.25,
+  "match": "Sabar K\u0101ntha, Aravalli, Gujarat, 383315, India",
+  "query": "Sabar Kantha district, Gujarat, India",
+  "class": "place"
+ },
+ "Gujarat|Surat": {
+  "lat": 21.19594,
+  "lon": 72.83023,
+  "match": "Surat, Surat District, Gujarat",
+  "query": "open-meteo:Surat"
+ },
+ "Haryana|Karnal": {
+  "lat": 29.69197,
+  "lon": 76.98448,
+  "match": "Karn\u0101l, Karn\u0101l District, Haryana",
+  "query": "open-meteo:Karnal"
+ },
+ "Gujarat|Surendranagar": {
+  "lat": 22.72706,
+  "lon": 71.64856,
+  "match": "Surendranagar, Surendranagar, Gujarat",
+  "query": "open-meteo:Surendranagar"
+ },
+ "Gujarat|Vadodara": {
+  "lat": 22.29941,
+  "lon": 73.20812,
+  "match": "Vadodara, Vadodara, Gujarat",
+  "query": "open-meteo:Vadodara"
+ },
+ "Haryana|Bhiwani": {
+  "lat": 28.79304,
+  "lon": 76.13968,
+  "match": "Bhiw\u0101ni, Bhiwani, Haryana",
+  "query": "open-meteo:Bhiwani"
+ },
+ "Haryana|Faridabad": {
+  "lat": 28.41124,
+  "lon": 77.31316,
+  "match": "Faridabad, Faridabad, Haryana",
+  "query": "open-meteo:Faridabad"
+ },
+ "Haryana|Fatehabad": {
+  "lat": 29.51525,
+  "lon": 75.45554,
+  "match": "Fateh\u0101b\u0101d, Fatehabad, Haryana",
+  "query": "open-meteo:Fatehabad"
+ },
+ "Haryana|Gurugram": {
+  "lat": 28.4601,
+  "lon": 77.02635,
+  "match": "Gurugram, Gurugram, Haryana",
+  "query": "open-meteo:Gurugram"
+ },
+ "Haryana|Hisar": {
+  "lat": 29.2396596,
+  "lon": 75.8174505,
+  "match": "Hisar, Haryana, India",
+  "query": "Hisar district, Haryana, India",
+  "class": "boundary"
+ },
+ "Haryana|Jhajjar": {
+  "lat": 28.6063,
+  "lon": 76.6565,
+  "match": "Jhajjar, Jhajjar, Haryana",
+  "query": "open-meteo:Jhajjar"
+ },
+ "Jammu And Kashmir|Baramulla": {
+  "lat": 34.1774032,
+  "lon": 74.3150048,
+  "match": "Baramulla, Jammu and Kashmir, India",
+  "query": "Baramulla district, Jammu And Kashmir, India",
+  "class": "boundary"
+ },
+ "Jammu And Kashmir|Budgam": {
+  "lat": 33.9098746,
+  "lon": 74.6270357,
+  "match": "Budgam, Jammu and Kashmir, India",
+  "query": "Budgam district, Jammu And Kashmir, India",
+  "class": "boundary"
+ },
+ "Jammu And Kashmir|Rajouri": {
+  "lat": 33.2663678,
+  "lon": 74.343847,
+  "match": "Rajouri, Jammu and Kashmir, India",
+  "query": "Rajouri district, Jammu And Kashmir, India",
+  "class": "boundary"
+ },
+ "Jharkhand|East Singhbum": null,
+ "Jharkhand|Koderma": {
+  "lat": 24.4931239,
+  "lon": 85.5560811,
+  "match": "Koderma, Kodarma, Jharkhand, India",
+  "query": "Koderma district, Jharkhand, India",
+  "class": "boundary"
+ },
+ "Jharkhand|Palamu": {
+  "lat": 24.2212983,
+  "lon": 84.1725565,
+  "match": "Palamu, Jharkhand, India",
+  "query": "Palamu district, Jharkhand, India",
+  "class": "boundary"
+ },
+ "Jharkhand|Sahebganj": {
+  "lat": 25.0320437,
+  "lon": 87.691764,
+  "match": "Sahibganj, Jharkhand, India",
+  "query": "Sahebganj district, Jharkhand, India",
+  "class": "boundary"
+ },
+ "Jharkhand|West Singhbhum": {
+  "lat": 22.4282857,
+  "lon": 85.5317483,
+  "match": "West Singhbhum, Jharkhand, India",
+  "query": "West Singhbhum district, Jharkhand, India",
+  "class": "boundary"
+ },
+ "Karnataka|Belagavi": {
+  "lat": 16.1587846,
+  "lon": 74.888862,
+  "match": "Belagavi, Karnataka, India",
+  "query": "Belagavi district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Karnataka|Bengaluru Rural": {
+  "lat": 13.1826245,
+  "lon": 77.3395681,
+  "match": "Bengaluru North, Karnataka, India",
+  "query": "Bengaluru Rural, Karnataka, India",
+  "class": "boundary"
+ },
+ "Karnataka|Bengaluru Urban": {
+  "lat": 12.9461554,
+  "lon": 77.5503844,
+  "match": "Bengaluru Urban, Karnataka, India",
+  "query": "Bengaluru Urban district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Karnataka|Dakshina Kannada": {
+  "lat": 12.8226434,
+  "lon": 75.2265036,
+  "match": "Dakshina Kannada, Karnataka, India",
+  "query": "Dakshina Kannada district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Karnataka|Kodagu": {
+  "lat": 12.3827332,
+  "lon": 75.6640715,
+  "match": "Kodagu, Karnataka, India",
+  "query": "Kodagu district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Karnataka|Shivamogga": {
+  "lat": 14.0556503,
+  "lon": 75.2380553,
+  "match": "Shimoga, Karnataka, India",
+  "query": "Shivamogga district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Karnataka|Tumakuru": {
+  "lat": 13.4192512,
+  "lon": 76.8810004,
+  "match": "Tumakuru, Karnataka, India",
+  "query": "Tumakuru district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Karnataka|Uttara Kannada": {
+  "lat": 14.7253795,
+  "lon": 74.6403389,
+  "match": "Uttara Kannada, Karnataka, India",
+  "query": "Uttara Kannada district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Karnataka|Vijayapura": {
+  "lat": 16.814415,
+  "lon": 75.8933856,
+  "match": "Vijayapura, Karnataka, India",
+  "query": "Vijayapura district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Kerala|Alappuzha": {
+  "lat": 9.5003416,
+  "lon": 76.4123364,
+  "match": "Alappuzha, Kerala, India",
+  "query": "Alappuzha district, Kerala, India",
+  "class": "boundary"
+ },
+ "Kerala|Kasaragod": {
+  "lat": 12.4221964,
+  "lon": 75.1904446,
+  "match": "Kasaragod, Kerala, India",
+  "query": "Kasaragod district, Kerala, India",
+  "class": "boundary"
+ },
+ "Kerala|Wayanad": {
+  "lat": 11.7151291,
+  "lon": 76.1271185,
+  "match": "Wayanad, Kerala, India",
+  "query": "Wayanad district, Kerala, India",
+  "class": "boundary"
+ },
+ "Ladakh|Leh Ladakh": null,
+ "Madhya Pradesh|Khandwa (East Nimar)": null,
+ "Madhya Pradesh|Khargone (West Nimar)": {
+  "lat": 21.825599,
+  "lon": 75.614182,
+  "match": "Khargone, Khargone Tahsil, Khargone, Madhya Pradesh, 451001, India",
+  "query": "Khargone (West Nimar) district, Madhya Pradesh, India",
+  "class": "place"
+ },
+ "Madhya Pradesh|Mandsaur": {
+  "lat": 24.2628148,
+  "lon": 75.385692,
+  "match": "Mandsaur, Madhya Pradesh, India",
+  "query": "Mandsaur district, Madhya Pradesh, India",
+  "class": "boundary"
+ },
+ "Madhya Pradesh|Narmadapuram": {
+  "lat": 22.6002833,
+  "lon": 77.9269848,
+  "match": "Narmadapuram, Madhya Pradesh, India",
+  "query": "Narmadapuram district, Madhya Pradesh, India",
+  "class": "boundary"
+ },
+ "Madhya Pradesh|Narsimhapur": {
+  "lat": 22.916667,
+  "lon": 79.166667,
+  "match": "Narsimhapur, Narsinghpur, Madhya Pradesh, 487110, India",
+  "query": "Narsimhapur district, Madhya Pradesh, India",
+  "class": "place"
+ },
+ "Maharashtra|Ahilyanagar": {
+  "lat": 19.1627725,
+  "lon": 74.8580243,
+  "match": "Ahilyanagar District, Maharashtra, India",
+  "query": "Ahilyanagar district, Maharashtra, India",
+  "class": "boundary"
+ },
+ "Maharashtra|Buldhana": {
+  "lat": 20.562845,
+  "lon": 76.4086986,
+  "match": "Buldhana, Maharashtra, India",
+  "query": "Buldhana district, Maharashtra, India",
+  "class": "boundary"
+ },
+ "Maharashtra|Chhatrapati Sambhajinagar": {
+  "lat": 20.0224932,
+  "lon": 75.1515442,
+  "match": "Chhatrapati Sambhajinagar, Maharashtra, India",
+  "query": "Chhatrapati Sambhajinagar district, Maharashtra, India",
+  "class": "boundary"
+ },
+ "Maharashtra|Dharashiv": {
+  "lat": 18.169844,
+  "lon": 76.1179632,
+  "match": "Dharashiv, Maharashtra, India",
+  "query": "Dharashiv district, Maharashtra, India",
+  "class": "boundary"
+ },
+ "Maharashtra|Mumbai": {
+  "lat": 19.054999,
+  "lon": 72.8692035,
+  "match": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+  "query": "Mumbai, Maharashtra, India",
+  "class": "boundary"
+ },
+ "Maharashtra|Raigad": {
+  "lat": 18.4928092,
+  "lon": 73.138071,
+  "match": "Raigad, Maharashtra, India",
+  "query": "Raigad district, Maharashtra, India",
+  "class": "boundary"
+ },
+ "Maharashtra|Solapur": {
+  "lat": 17.8499067,
+  "lon": 75.2763203,
+  "match": "Solapur, Maharashtra, India",
+  "query": "Solapur district, Maharashtra, India",
+  "class": "boundary"
+ },
+ "Manipur|Imphal East": {
+  "lat": 24.8326698,
+  "lon": 94.0168859,
+  "match": "Imphal East, Manipur, India",
+  "query": "Imphal East district, Manipur, India",
+  "class": "boundary"
+ },
+ "Manipur|Imphal West": {
+  "lat": 24.7590802,
+  "lon": 93.8617365,
+  "match": "Imphal West, Manipur, India",
+  "query": "Imphal West district, Manipur, India",
+  "class": "boundary"
+ },
+ "Manipur|Senapati": {
+  "lat": 25.3933697,
+  "lon": 94.1501773,
+  "match": "Senapati, Manipur, India",
+  "query": "Senapati district, Manipur, India",
+  "class": "boundary"
+ },
+ "Meghalaya|East Garo Hills": {
+  "lat": 25.6184946,
+  "lon": 90.6342162,
+  "match": "East Garo Hills, Meghalaya, 794111, India",
+  "query": "East Garo Hills district, Meghalaya, India",
+  "class": "boundary"
+ },
+ "Meghalaya|East Jaintia Hills": {
+  "lat": 25.2515761,
+  "lon": 92.4840501,
+  "match": "East Jaintia Hills, Meghalaya, India",
+  "query": "East Jaintia Hills district, Meghalaya, India",
+  "class": "boundary"
+ },
+ "Meghalaya|Ri Bhoi": {
+  "lat": 25.8764026,
+  "lon": 91.8567574,
+  "match": "Ri-Bhoi, Meghalaya, India",
+  "query": "Ri Bhoi district, Meghalaya, India",
+  "class": "boundary"
+ },
+ "Meghalaya|East Khasi Hills": {
+  "lat": 25.4023736,
+  "lon": 91.8317178,
+  "match": "East Khasi Hills, Meghalaya, India",
+  "query": "East Khasi Hills district, Meghalaya, India",
+  "class": "boundary"
+ },
+ "Meghalaya|South Garo Hills": {
+  "lat": 25.347969,
+  "lon": 90.5657773,
+  "match": "South Garo Hills, Meghalaya, India",
+  "query": "South Garo Hills district, Meghalaya, India",
+  "class": "boundary"
+ },
+ "Meghalaya|West Garo Hills": {
+  "lat": 25.6065343,
+  "lon": 90.2038335,
+  "match": "West Garo Hills, Meghalaya, India",
+  "query": "West Garo Hills district, Meghalaya, India",
+  "class": "boundary"
+ },
+ "Meghalaya|West Khasi Hills": {
+  "lat": 25.5814429,
+  "lon": 91.0851094,
+  "match": "West Khasi Hills, Meghalaya, 793119, India",
+  "query": "West Khasi Hills district, Meghalaya, India",
+  "class": "boundary"
+ },
+ "Mizoram|Champhai": {
+  "lat": 23.5443743,
+  "lon": 93.3479506,
+  "match": "Champhai district, Mizoram, India",
+  "query": "Champhai district, Mizoram, India",
+  "class": "boundary"
+ },
+ "Nagaland|Phek": {
+  "lat": 25.6700924,
+  "lon": 94.3843925,
+  "match": "Phek, Nagaland, India",
+  "query": "Phek district, Nagaland, India",
+  "class": "boundary"
+ },
+ "Odisha|Angul": {
+  "lat": 21.102538,
+  "lon": 84.9536825,
+  "match": "Angul, Odisha, India",
+  "query": "Angul district, Odisha, India",
+  "class": "boundary"
+ },
+ "Odisha|Boudh": {
+  "lat": 20.6407463,
+  "lon": 83.9969704,
+  "match": "Boudh, Odisha, India",
+  "query": "Boudh district, Odisha, India",
+  "class": "boundary"
+ },
+ "Odisha|Gajapati": {
+  "lat": 19.1966026,
+  "lon": 84.1930634,
+  "match": "Gajapati, Odisha, India",
+  "query": "Gajapati district, Odisha, India",
+  "class": "boundary"
+ },
+ "Odisha|Jajpur": {
+  "lat": 20.8746788,
+  "lon": 86.1215393,
+  "match": "Jajpur, Odisha, India",
+  "query": "Jajpur district, Odisha, India",
+  "class": "boundary"
+ },
+ "Odisha|Kalahandi": {
+  "lat": 19.8265757,
+  "lon": 83.0408702,
+  "match": "Kalahandi, Odisha, India",
+  "query": "Kalahandi district, Odisha, India",
+  "class": "boundary"
+ },
+ "Odisha|Kandhamal": {
+  "lat": 20.1306939,
+  "lon": 84.0790476,
+  "match": "Kandhamal, Odisha, India",
+  "query": "Kandhamal district, Odisha, India",
+  "class": "boundary"
+ },
+ "Odisha|Keonjhar": {
+  "lat": 21.5,
+  "lon": 85.5,
+  "match": "Keonjhar, Kendujhar, Odisha, 758018, India",
+  "query": "Keonjhar district, Odisha, India",
+  "class": "place"
+ },
+ "Odisha|Malkangiri": {
+  "lat": 18.2744685,
+  "lon": 81.9520316,
+  "match": "Malkangiri, Odisha, India",
+  "query": "Malkangiri district, Odisha, India",
+  "class": "boundary"
+ },
+ "Odisha|Nabarangpur": null,
+ "Odisha|Sundargarh": {
+  "lat": 22.0605153,
+  "lon": 83.9359154,
+  "match": "Sundargarh, Odisha, India",
+  "query": "Sundargarh district, Odisha, India",
+  "class": "boundary"
+ },
+ "Punjab|Fatehgarh Sahib": {
+  "lat": 30.6634042,
+  "lon": 76.3803,
+  "match": "Fatehgarh Sahib, Punjab, India",
+  "query": "Fatehgarh Sahib district, Punjab, India",
+  "class": "boundary"
+ },
+ "Punjab|Ferozepur": {
+  "lat": 30.6839733,
+  "lon": 76.3594033,
+  "match": "Ferozepur, Fatehgarh Sahib Tahsil, Fatehgarh Sahib, Punjab, 140407, India",
+  "query": "Ferozepur, Punjab, India",
+  "class": "place"
+ },
+ "Punjab|Rupnagar": {
+  "lat": 31.0917102,
+  "lon": 76.5289701,
+  "match": "Rupnagar, Punjab, India",
+  "query": "Rupnagar district, Punjab, India",
+  "class": "boundary"
+ },
+ "Punjab|Sri Muktsar Sahib": {
+  "lat": 30.2867162,
+  "lon": 74.5262234,
+  "match": "Sri Muktsar Sahib, Punjab, India",
+  "query": "Sri Muktsar Sahib district, Punjab, India",
+  "class": "boundary"
+ },
+ "Rajasthan|Ganganagar": {
+  "lat": 29.5,
+  "lon": 74.0,
+  "match": "Gang\u0101nagar, Hanumangarh, Rajasthan, India",
+  "query": "Ganganagar district, Rajasthan, India",
+  "class": "place"
+ },
+ "Rajasthan|Rajsamand": {
+  "lat": 25.2892459,
+  "lon": 73.8241077,
+  "match": "Rajsamand, Rajasthan, India",
+  "query": "Rajsamand district, Rajasthan, India",
+  "class": "boundary"
+ },
+ "Sikkim|Gyalshing": {
+  "lat": 27.4185174,
+  "lon": 88.1808338,
+  "match": "Gyalshing, Sikkim, India",
+  "query": "Gyalshing district, Sikkim, India",
+  "class": "boundary"
+ },
+ "Sikkim|Mangan": {
+  "lat": 27.7497442,
+  "lon": 88.5212055,
+  "match": "Mangan, Sikkim, India",
+  "query": "Mangan district, Sikkim, India",
+  "class": "boundary"
+ },
+ "Sikkim|Namchi": {
+  "lat": 27.3031019,
+  "lon": 88.3785961,
+  "match": "Namchi, Sikkim, India",
+  "query": "Namchi district, Sikkim, India",
+  "class": "boundary"
+ },
+ "Tamil Nadu|Kancheepuram": {
+  "lat": 12.8796052,
+  "lon": 79.7042762,
+  "match": "Kancheepuram, Kanchipuram, Tamil Nadu, India",
+  "query": "Kancheepuram, Tamil Nadu, India",
+  "class": "boundary"
+ },
+ "Tamil Nadu|The Nilgiris": {
+  "lat": 11.4,
+  "lon": 76.7,
+  "match": "The Nilgiris, Nilgiris, Tamil Nadu, 643001, India",
+  "query": "The Nilgiris district, Tamil Nadu, India",
+  "class": "place"
+ },
+ "Tamil Nadu|Thiruvallur": {
+  "lat": 13.2537619,
+  "lon": 80.0562572,
+  "match": "Thiruvallur, Tamil Nadu, India",
+  "query": "Thiruvallur district, Tamil Nadu, India",
+  "class": "boundary"
+ },
+ "Tamil Nadu|Thoothukkudi": {
+  "lat": 8.7567452,
+  "lon": 78.0797527,
+  "match": "Thoothukkudi, Thoothukudi, Tamil Nadu, India",
+  "query": "Thoothukkudi, Tamil Nadu, India",
+  "class": "boundary"
+ },
+ "Tamil Nadu|Tiruchirappalli": {
+  "lat": 10.8504608,
+  "lon": 78.724533,
+  "match": "Tiruchirappalli, Tamil Nadu, India",
+  "query": "Tiruchirappalli district, Tamil Nadu, India",
+  "class": "boundary"
+ },
+ "Tamil Nadu|Viluppuram": {
+  "lat": 12.1166967,
+  "lon": 79.5989236,
+  "match": "Viluppuram, Tamil Nadu, India",
+  "query": "Viluppuram district, Tamil Nadu, India",
+  "class": "boundary"
+ },
+ "Tamil Nadu|Virudhunagar": {
+  "lat": 9.4926289,
+  "lon": 77.8631831,
+  "match": "Virudhunagar, Tamil Nadu, India",
+  "query": "Virudhunagar district, Tamil Nadu, India",
+  "class": "boundary"
+ },
+ "Telangana|Karimnagar": {
+  "lat": 18.4075996,
+  "lon": 79.2182933,
+  "match": "Karimnagar, Telangana, India",
+  "query": "Karimnagar district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Mahabubnagar": {
+  "lat": 16.6965686,
+  "lon": 77.9591146,
+  "match": "Mahabubnagar, Telangana, India",
+  "query": "Mahabubnagar district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Ranga Reddy": {
+  "lat": 17.1333954,
+  "lon": 78.3970979,
+  "match": "Ranga Reddy, Telangana, India",
+  "query": "Ranga Reddy district, Telangana, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Ambedkar Nagar": {
+  "lat": 26.4045941,
+  "lon": 82.6065154,
+  "match": "Ambedkar Nagar, Uttar Pradesh, India",
+  "query": "Ambedkar Nagar district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Gautam Buddha Nagar": {
+  "lat": 28.368716,
+  "lon": 77.5970121,
+  "match": "Gautam Buddha Nagar, Uttar Pradesh, India",
+  "query": "Gautam Buddha Nagar district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Gonda": {
+  "lat": 27.1103723,
+  "lon": 81.9238906,
+  "match": "Gonda, Uttar Pradesh, India",
+  "query": "Gonda district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Kanpur Dehat": {
+  "lat": 26.4585639,
+  "lon": 79.8548052,
+  "match": "Kanpur Dehat, Uttar Pradesh, India",
+  "query": "Kanpur Dehat district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Kanpur Nagar": {
+  "lat": 26.4410107,
+  "lon": 80.2652803,
+  "match": "Kanpur Nagar, Uttar Pradesh, India",
+  "query": "Kanpur Nagar district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Kaushambi": {
+  "lat": 25.5342456,
+  "lon": 81.4493567,
+  "match": "Kaushambi, Uttar Pradesh, India",
+  "query": "Kaushambi district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Mahrajganj": {
+  "lat": 27.1837263,
+  "lon": 83.4917301,
+  "match": "Mahrajganj, Uttar Pradesh, India",
+  "query": "Mahrajganj district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Pratapgarh": {
+  "lat": 25.75,
+  "lon": 81.75,
+  "match": "Pratapgarh, Uttar Pradesh, India",
+  "query": "Pratapgarh district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Sant Kabir Nagar": {
+  "lat": 26.755082,
+  "lon": 83.0398545,
+  "match": "Sant Kabir Nagar, Uttar Pradesh, India",
+  "query": "Sant Kabir Nagar district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Shrawasti": null,
+ "Uttar Pradesh|Siddharthnagar": {
+  "lat": 27.2511724,
+  "lon": 82.8716528,
+  "match": "Siddharthnagar, Uttar Pradesh, India",
+  "query": "Siddharthnagar district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Sonbhadra": {
+  "lat": 24.4148159,
+  "lon": 83.0637517,
+  "match": "Sonbhadra, Uttar Pradesh, India",
+  "query": "Sonbhadra district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttar Pradesh|Unnao": {
+  "lat": 26.5673264,
+  "lon": 80.6198193,
+  "match": "Unnao, Uttar Pradesh, India",
+  "query": "Unnao district, Uttar Pradesh, India",
+  "class": "boundary"
+ },
+ "Uttarakhand|Pauri Garhwal": {
+  "lat": 29.8473168,
+  "lon": 78.7070479,
+  "match": "Pauri Garhwal, Uttarakhand, India",
+  "query": "Pauri Garhwal district, Uttarakhand, India",
+  "class": "boundary"
+ },
+ "Uttarakhand|Udham Singh Nagar": {
+  "lat": 29.0478314,
+  "lon": 79.4326164,
+  "match": "Udham Singh Nagar, Uttarakhand, India",
+  "query": "Udham Singh Nagar district, Uttarakhand, India",
+  "class": "boundary"
+ },
+ "West Bengal|Birbhum": {
+  "lat": 24.0621532,
+  "lon": 87.6982823,
+  "match": "Birbhum, West Bengal, India",
+  "query": "Birbhum district, West Bengal, India",
+  "class": "boundary"
+ },
+ "West Bengal|Dakshin Dinajpur": {
+  "lat": 25.385807,
+  "lon": 88.5063362,
+  "match": "Dakshin Dinajpur, West Bengal, India",
+  "query": "Dakshin Dinajpur district, West Bengal, India",
+  "class": "boundary"
+ },
+ "West Bengal|Nadia": {
+  "lat": 23.4847374,
+  "lon": 88.5567067,
+  "match": "Nadia, West Bengal, India",
+  "query": "Nadia district, West Bengal, India",
+  "class": "boundary"
+ },
+ "West Bengal|North 24 Parganas": {
+  "lat": 22.6926815,
+  "lon": 88.6625795,
+  "match": "North 24 Parganas, West Bengal, India",
+  "query": "North 24 Parganas district, West Bengal, India",
+  "class": "boundary"
+ },
+ "West Bengal|Paschim Medinipur": {
+  "lat": 22.3600119,
+  "lon": 87.4111505,
+  "match": "Paschim Medinipur, West Bengal, India",
+  "query": "Paschim Medinipur district, West Bengal, India",
+  "class": "boundary"
+ },
+ "West Bengal|Purba Bardhaman": {
+  "lat": 23.388517,
+  "lon": 87.9068097,
+  "match": "Purba Bardhaman, West Bengal, India",
+  "query": "Purba Bardhaman district, West Bengal, India",
+  "class": "boundary"
+ },
+ "West Bengal|Purba Medinipur": {
+  "lat": 22.0648451,
+  "lon": 87.8377586,
+  "match": "Purba Medinipur, West Bengal, India",
+  "query": "Purba Medinipur district, West Bengal, India",
+  "class": "boundary"
+ },
+ "West Bengal|South 24 Parganas": {
+  "lat": 22.1776733,
+  "lon": 88.5307853,
+  "match": "South 24 Parganas, West Bengal, India",
+  "query": "South 24 Parganas district, West Bengal, India",
+  "class": "boundary"
+ },
+ "West Bengal|Uttar Dinajpur": {
+  "lat": 25.8721428,
+  "lon": 87.961986,
+  "match": "Uttar Dinajpur, West Bengal, India",
+  "query": "Uttar Dinajpur district, West Bengal, India",
+  "class": "boundary"
+ },
+ "Chhattisgarh|Dakshin Bastar Dantewada": null,
+ "Chhattisgarh|Janjgir-Champa": {
+  "lat": 21.986403,
+  "lon": 82.5536606,
+  "match": "Janjgir-Champa, Chhattisgarh, India",
+  "query": "Janjgir-Champa district, Chhattisgarh, India",
+  "class": "boundary"
+ },
+ "Chhattisgarh|Kabeerdham": null,
+ "Chhattisgarh|Korea": {
+  "lat": 23.2382999,
+  "lon": 82.3906588,
+  "match": "Korea, Khadganva Tahsil, Manendragarh-Chirimiri-Bharatpur, Chhattisgarh, 497451, India",
+  "query": "Korea district, Chhattisgarh, India",
+  "class": "place"
+ },
+ "Chhattisgarh|Uttar Bastar Kanker": {
+  "lat": 20.1286893,
+  "lon": 80.98453,
+  "match": "Uttar Bastar Kanker, Chhattisgarh, India",
+  "query": "Uttar Bastar Kanker district, Chhattisgarh, India",
+  "class": "boundary"
+ },
+ "Himachal Pradesh|Lahaul And Spiti": {
+  "lat": 32.501886,
+  "lon": 77.5793852,
+  "match": "Lahaul and Spiti, Himachal Pradesh, India",
+  "query": "Lahaul And Spiti district, Himachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Himachal Pradesh|Sirmaur": {
+  "lat": 30.6991321,
+  "lon": 77.4465304,
+  "match": "Sirmaur, Himachal Pradesh, India",
+  "query": "Sirmaur district, Himachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Karnataka|Bagalkote": {
+  "lat": 16.2903648,
+  "lon": 75.5915819,
+  "match": "Bagalkote, Karnataka, India",
+  "query": "Bagalkote district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Karnataka|Davanagere": {
+  "lat": 14.2558835,
+  "lon": 75.8303421,
+  "match": "Davanagere, Karnataka, India",
+  "query": "Davanagere district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Madhya Pradesh|Neemuch": {
+  "lat": 24.6305517,
+  "lon": 75.1829,
+  "match": "Neemuch, Madhya Pradesh, India",
+  "query": "Neemuch district, Madhya Pradesh, India",
+  "class": "boundary"
+ },
+ "Puducherry|Puducherry": {
+  "lat": 11.9220116,
+  "lon": 79.7951365,
+  "match": "Puducherry, India",
+  "query": "Puducherry district, Puducherry, India",
+  "class": "boundary"
+ },
+ "The Dadra And Nagar Haveli And Daman And Diu|Dadra And Nagar Haveli": null,
+ "Tripura|Dhalai": {
+  "lat": 23.8253158,
+  "lon": 91.9732227,
+  "match": "Dhalai, Tripura, India",
+  "query": "Dhalai district, Tripura, India",
+  "class": "boundary"
+ },
+ "Tripura|North Tripura": {
+  "lat": 24.0921476,
+  "lon": 92.2451214,
+  "match": "North Tripura, Tripura, India",
+  "query": "North Tripura district, Tripura, India",
+  "class": "boundary"
+ },
+ "Tripura|South Tripura": {
+  "lat": 23.1708278,
+  "lon": 91.638817,
+  "match": "South Tripura, Tripura, India",
+  "query": "South Tripura district, Tripura, India",
+  "class": "boundary"
+ },
+ "Tripura|West Tripura": {
+  "lat": 23.9153329,
+  "lon": 91.3879341,
+  "match": "West Tripura, Tripura, India",
+  "query": "West Tripura district, Tripura, India",
+  "class": "boundary"
+ },
+ "Andaman And Nicobar Islands|Nicobars": null,
+ "Andaman And Nicobar Islands|North And Middle Andaman": {
+  "lat": 12.6112387,
+  "lon": 92.8316541,
+  "match": "North and Middle Andaman, Andaman and Nicobar Islands, India",
+  "query": "North And Middle Andaman district, Andaman And Nicobar Islands, India",
+  "class": "boundary"
+ },
+ "Andaman And Nicobar Islands|South Andamans": null,
+ "Arunachal Pradesh|Kurung Kumey": {
+  "lat": 27.9863677,
+  "lon": 93.1578347,
+  "match": "Kurung Kumey, Arunachal Pradesh, 791118, India",
+  "query": "Kurung Kumey district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Lower Dibang Valley": {
+  "lat": 28.2149563,
+  "lon": 95.878774,
+  "match": "Lower Dibang Valley, Arunachal Pradesh, 792110, India",
+  "query": "Lower Dibang Valley district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Gujarat|Dahod": {
+  "lat": 22.9194099,
+  "lon": 74.1342725,
+  "match": "Dahod, Gujarat, India",
+  "query": "Dahod district, Gujarat, India",
+  "class": "boundary"
+ },
+ "Gujarat|Narmada": {
+  "lat": 21.7392624,
+  "lon": 73.6262458,
+  "match": "Narmada, Gujarat, India",
+  "query": "Narmada district, Gujarat, India",
+  "class": "boundary"
+ },
+ "Jharkhand|Saraikela Kharsawan": {
+  "lat": 22.7464225,
+  "lon": 85.9168929,
+  "match": "Saraikela, Seraikela-Kharsawan, Jharkhand, 833219, India",
+  "query": "Saraikela Kharsawan district, Jharkhand, India",
+  "class": "boundary"
+ },
+ "Mizoram|Siaha": {
+  "lat": 22.4899565,
+  "lon": 92.9812107,
+  "match": "Siaha, Saiha, Mizoram, 796901, India",
+  "query": "Siaha district, Mizoram, India",
+  "class": "place"
+ },
+ "Assam|Chirang": {
+  "lat": 26.6464231,
+  "lon": 90.624157,
+  "match": "Chirang, Assam, India",
+  "query": "Chirang district, Assam, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Anjaw": {
+  "lat": 28.1562362,
+  "lon": 96.8408917,
+  "match": "Anjaw district, Arunachal Pradesh, India",
+  "query": "Anjaw district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Assam|Baksa": {
+  "lat": 26.6275689,
+  "lon": 91.3388551,
+  "match": "Baksa, Assam, India",
+  "query": "Baksa district, Assam, India",
+  "class": "boundary"
+ },
+ "Assam|Kamrup Metro": null,
+ "Gujarat|Tapi": {
+  "lat": 21.1916567,
+  "lon": 73.5560631,
+  "match": "Tapi, Gujarat, India",
+  "query": "Tapi district, Gujarat, India",
+  "class": "boundary"
+ },
+ "Punjab|S.A.S Nagar": {
+  "lat": 30.6811687,
+  "lon": 76.7279902,
+  "match": "IT-C2, First Floor, Sector 67 Mohali - India, Chandi Path, Sector 80, Mohali, S.A.S. Nagar (Mohali) Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 160062, India",
+  "query": "S.A.S Nagar district, Punjab, India",
+  "class": "place"
+ },
+ "Jammu And Kashmir|Bandipora": {
+  "lat": 34.4232433,
+  "lon": 74.635965,
+  "match": "Bandipora, Bandipore, Jammu and Kashmir, 193502, India",
+  "query": "Bandipora, Jammu And Kashmir, India",
+  "class": "place"
+ },
+ "Karnataka|Bengaluru South": {
+  "lat": 12.720006,
+  "lon": 77.3184199,
+  "match": "Bengaluru South, Karnataka, India",
+  "query": "Bengaluru South district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Karnataka|Chikkaballapura": {
+  "lat": 13.5897941,
+  "lon": 77.778793,
+  "match": "Chikkaballapura, Karnataka, India",
+  "query": "Chikkaballapura district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Chhattisgarh|Balodabazar-Bhatapara": null,
+ "Chhattisgarh|Balrampur-Ramanujganj": null,
+ "Chhattisgarh|Gariyaband": {
+  "lat": 20.5267561,
+  "lon": 82.1917217,
+  "match": "Bindranavagarh(Gariyaband) Tahsil, Gariaband, Chhattisgarh, India",
+  "query": "Gariyaband district, Chhattisgarh, India",
+  "class": "boundary"
+ },
+ "Tripura|Gomati": {
+  "lat": 23.4278179,
+  "lon": 91.6149726,
+  "match": "Gomati, Tripura, India",
+  "query": "Gomati district, Tripura, India",
+  "class": "boundary"
+ },
+ "Tripura|Sepahijala": null,
+ "Tripura|Unakoti": {
+  "lat": 24.1909849,
+  "lon": 92.0460483,
+  "match": "Unakoti, Tripura, India",
+  "query": "Unakoti district, Tripura, India",
+  "class": "boundary"
+ },
+ "Madhya Pradesh|Agar-Malwa": {
+  "lat": 23.935092,
+  "lon": 76.1449595,
+  "match": "Agar Malwa, Madhya Pradesh, India",
+  "query": "Agar-Malwa district, Madhya Pradesh, India",
+  "class": "boundary"
+ },
+ "Meghalaya|North Garo Hills": {
+  "lat": 25.8619841,
+  "lon": 90.7017705,
+  "match": "North Garo Hills, Meghalaya, India",
+  "query": "North Garo Hills district, Meghalaya, India",
+  "class": "boundary"
+ },
+ "Meghalaya|South West Garo Hills": {
+  "lat": 25.444631,
+  "lon": 89.9969655,
+  "match": "South West Garo Hills, Meghalaya, India",
+  "query": "South West Garo Hills district, Meghalaya, India",
+  "class": "boundary"
+ },
+ "Meghalaya|South West Khasi Hills": {
+  "lat": 25.3307221,
+  "lon": 91.3217388,
+  "match": "South West Khasi Hills, Meghalaya, India",
+  "query": "South West Khasi Hills district, Meghalaya, India",
+  "class": "boundary"
+ },
+ "Meghalaya|West Jaintia Hills": {
+  "lat": 25.4425965,
+  "lon": 92.2988275,
+  "match": "West Jaintia Hills, Meghalaya, India",
+  "query": "West Jaintia Hills district, Meghalaya, India",
+  "class": "boundary"
+ },
+ "The Dadra And Nagar Haveli And Daman And Diu|Daman": null,
+ "The Dadra And Nagar Haveli And Daman And Diu|Diu": null,
+ "Gujarat|Arvalli": null,
+ "Gujarat|Chhotaudepur": null,
+ "Gujarat|Devbhumi Dwarka": {
+  "lat": 22.2424747,
+  "lon": 68.9671448,
+  "match": "Devbhumi Dwarka, Okhamandal Taluka, Devbhumi Dwaraka, Gujarat, 361335, India",
+  "query": "Devbhumi Dwarka, Gujarat, India",
+  "class": "place"
+ },
+ "Gujarat|Gir Somnath": {
+  "lat": 20.9298181,
+  "lon": 70.7627578,
+  "match": "Gir Somnath, Gujarat, India",
+  "query": "Gir Somnath district, Gujarat, India",
+  "class": "boundary"
+ },
+ "Gujarat|Mahisagar": {
+  "lat": 23.1912194,
+  "lon": 73.6644398,
+  "match": "Mahisagar, Gujarat, India",
+  "query": "Mahisagar district, Gujarat, India",
+  "class": "boundary"
+ },
+ "Gujarat|Morbi": {
+  "lat": 22.8003959,
+  "lon": 70.886232,
+  "match": "Morbi, Gujarat, India",
+  "query": "Morbi district, Gujarat, India",
+  "class": "boundary"
+ },
+ "Haryana|Charkhi Dadri": {
+  "lat": 28.6000997,
+  "lon": 76.1123707,
+  "match": "Charkhi Dadri, Haryana, India",
+  "query": "Charkhi Dadri district, Haryana, India",
+  "class": "boundary"
+ },
+ "West Bengal|Alipurduar": {
+  "lat": 26.6288169,
+  "lon": 89.4537824,
+  "match": "Alipurduar, West Bengal, India",
+  "query": "Alipurduar district, West Bengal, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Kra Daadi": {
+  "lat": 27.9635418,
+  "lon": 93.7665654,
+  "match": "Kra Daadi, Arunachal Pradesh, India",
+  "query": "Kra Daadi district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Siang": {
+  "lat": 28.477492,
+  "lon": 94.8165573,
+  "match": "Siang district, Arunachal Pradesh, 791102, India",
+  "query": "Siang district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Maharashtra|Mumbai Suburban": {
+  "lat": 19.1309844,
+  "lon": 72.8894618,
+  "match": "Mumbai Suburban District, Maharashtra, India",
+  "query": "Mumbai Suburban district, Maharashtra, India",
+  "class": "boundary"
+ },
+ "Telangana|Bhadradri Kothagudem": {
+  "lat": 17.7166633,
+  "lon": 80.5712609,
+  "match": "Bhadradri Kothagudem, Telangana, India",
+  "query": "Bhadradri Kothagudem district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Hanumakonda": {
+  "lat": 18.032699,
+  "lon": 79.4283969,
+  "match": "Hanumakonda, Telangana, India",
+  "query": "Hanumakonda district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Jangoan": {
+  "lat": 17.7557919,
+  "lon": 79.1323896,
+  "match": "Jangoan mandal, Jangaon, Telangana, 506167, India",
+  "query": "Jangoan, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Jayashankar Bhupalapally": {
+  "lat": 18.5159872,
+  "lon": 79.9693966,
+  "match": "Jayashankar Bhupalapally, Telangana, India",
+  "query": "Jayashankar Bhupalapally district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Kamareddy": {
+  "lat": 18.316551,
+  "lon": 78.0539381,
+  "match": "Kamareddy, Telangana, India",
+  "query": "Kamareddy district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Jogulamba Gadwal": {
+  "lat": 16.0999202,
+  "lon": 77.7341584,
+  "match": "Jogulamba Gadwal, Telangana, India",
+  "query": "Jogulamba Gadwal district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Kumuram Bheem Asifabad": {
+  "lat": 19.3338189,
+  "lon": 79.4219793,
+  "match": "Kumuram Bheem Asifabad, Telangana, India",
+  "query": "Kumuram Bheem Asifabad district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Mahabubabad": {
+  "lat": 17.7138983,
+  "lon": 80.0413425,
+  "match": "Mahabubabad, Telangana, India",
+  "query": "Mahabubabad district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Medchal Malkajgiri": {
+  "lat": 17.5349835,
+  "lon": 78.5246387,
+  "match": "Medchal\u2013Malkajgiri, Telangana, India",
+  "query": "Medchal Malkajgiri district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Nagarkurnool": {
+  "lat": 16.4157626,
+  "lon": 78.6830433,
+  "match": "Nagarkurnool, Telangana, India",
+  "query": "Nagarkurnool district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Rajanna Sircilla": {
+  "lat": 18.452116,
+  "lon": 78.7645584,
+  "match": "Rajanna Sircilla, Telangana, India",
+  "query": "Rajanna Sircilla district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Sangareddy": {
+  "lat": 17.8684342,
+  "lon": 77.8227189,
+  "match": "Sangareddy, Telangana, India",
+  "query": "Sangareddy district, Telangana, India",
+  "class": "boundary"
+ },
+ "Telangana|Yadadri Bhuvanagiri": {
+  "lat": 17.4281967,
+  "lon": 79.090491,
+  "match": "Yadadri Bhuvanagiri, Telangana, India",
+  "query": "Yadadri Bhuvanagiri district, Telangana, India",
+  "class": "boundary"
+ },
+ "West Bengal|Paschim Bardhaman": {
+  "lat": 23.6461884,
+  "lon": 87.1587969,
+  "match": "Paschim Bardhaman, West Bengal, India",
+  "query": "Paschim Bardhaman district, West Bengal, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Kamle": {
+  "lat": 27.7312325,
+  "lon": 94.0964663,
+  "match": "Kamle, Arunachal Pradesh, India",
+  "query": "Kamle district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Lower Siang": {
+  "lat": 27.8006983,
+  "lon": 94.5650233,
+  "match": "Lower Siang, Arunachal Pradesh, 787052, India",
+  "query": "Lower Siang district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Arunachal Pradesh|Leparada": null,
+ "Arunachal Pradesh|Pakke Kessang": {
+  "lat": 27.1582856,
+  "lon": 93.1561502,
+  "match": "Pakke-Kessang, Arunachal Pradesh, 790103, India",
+  "query": "Pakke Kessang district, Arunachal Pradesh, India",
+  "class": "boundary"
+ },
+ "Assam|Charaideo": {
+  "lat": 27.0696859,
+  "lon": 95.0642272,
+  "match": "Charaideo, Assam, India",
+  "query": "Charaideo district, Assam, India",
+  "class": "boundary"
+ },
+ "Assam|South Salmara Mancachar": null,
+ "Assam|West Karbi Anglong": {
+  "lat": 25.8529142,
+  "lon": 92.5875681,
+  "match": "West Karbi Anglong, Assam, India",
+  "query": "West Karbi Anglong district, Assam, India",
+  "class": "boundary"
+ },
+ "Chhattisgarh|Gaurela-Pendra-Marwahi": {
+  "lat": 22.8313186,
+  "lon": 81.958966,
+  "match": "Gaurela-Pendra-Marwahi, Chhattisgarh, India",
+  "query": "Gaurela-Pendra-Marwahi district, Chhattisgarh, India",
+  "class": "boundary"
+ },
+ "Madhya Pradesh|Niwari": {
+  "lat": 25.3123152,
+  "lon": 78.667564,
+  "match": "Niwari, Madhya Pradesh, India",
+  "query": "Niwari district, Madhya Pradesh, India",
+  "class": "boundary"
+ },
+ "Tamil Nadu|Tirupathur": {
+  "lat": 12.4529622,
+  "lon": 78.5531439,
+  "match": "Tirupathur, Tirupattur, Tamil Nadu, India",
+  "query": "Tirupathur, Tamil Nadu, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Annamayya": {
+  "lat": 13.7883575,
+  "lon": 78.6346286,
+  "match": "Annamayya, Andhra Pradesh, India",
+  "query": "Annamayya district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Punjab|Malerkotla": {
+  "lat": 30.5372203,
+  "lon": 75.9088832,
+  "match": "Malerkotla, Punjab, India",
+  "query": "Malerkotla district, Punjab, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Alluri Sitharama Raju": {
+  "lat": 18.0591962,
+  "lon": 82.6749006,
+  "match": "Alluri Sitharama Raju District, Andhra Pradesh, India",
+  "query": "Alluri Sitharama Raju district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Anakapalli": {
+  "lat": 17.6715331,
+  "lon": 82.7747567,
+  "match": "Anakapalli District, Andhra Pradesh, India",
+  "query": "Anakapalli district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Dr. B.R. Ambedkar Konaseema": {
+  "lat": 16.6294048,
+  "lon": 82.081931,
+  "match": "Dr. B.R. Ambedkar Konaseema District, Andhra Pradesh, India",
+  "query": "Dr. B.R. Ambedkar Konaseema district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Ntr": {
+  "lat": 16.8169118,
+  "lon": 80.2502299,
+  "match": "NTR District, Andhra Pradesh, India",
+  "query": "Ntr district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Palnadu": {
+  "lat": 16.3231038,
+  "lon": 79.6975049,
+  "match": "Palnadu District, Andhra Pradesh, India",
+  "query": "Palnadu district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Andhra Pradesh|Parvathipuram Manyam": {
+  "lat": 18.7514985,
+  "lon": 83.5487473,
+  "match": "Parvathipuram Manyam District, Andhra Pradesh, India",
+  "query": "Parvathipuram Manyam district, Andhra Pradesh, India",
+  "class": "boundary"
+ },
+ "Chhattisgarh|Khairagarh-Chhuikhadan-Gandai": {
+  "lat": 21.528849,
+  "lon": 80.9484326,
+  "match": "Khairagarh-Chhuikhadan-Gandai, Chhattisgarh, India",
+  "query": "Khairagarh-Chhuikhadan-Gandai district, Chhattisgarh, India",
+  "class": "boundary"
+ },
+ "Chhattisgarh|Manendragarh-Chirmiri-Bharatpur(M C B)": null,
+ "Chhattisgarh|Mohla-Manpur-Ambagarh Chouki": null,
+ "Chhattisgarh|Sarangarh-Bilaigarh": {
+  "lat": 21.5427809,
+  "lon": 83.1261357,
+  "match": "Sarangarh-Bilaigarh, Chhattisgarh, India",
+  "query": "Sarangarh-Bilaigarh district, Chhattisgarh, India",
+  "class": "boundary"
+ },
+ "Karnataka|Vijayanagara": {
+  "lat": 14.9428567,
+  "lon": 76.0448007,
+  "match": "Vijayanagara, Karnataka, India",
+  "query": "Vijayanagara district, Karnataka, India",
+  "class": "boundary"
+ },
+ "Nagaland|Chumoukedima": {
+  "lat": 25.808681,
+  "lon": 93.714867,
+  "match": "Ch\u00fcmoukedima, Nagaland, India",
+  "query": "Chumoukedima district, Nagaland, India",
+  "class": "boundary"
+ },
+ "Nagaland|Niuland": {
+  "lat": 25.8504955,
+  "lon": 93.9180019,
+  "match": "Niuland, Nagaland, India",
+  "query": "Niuland district, Nagaland, India",
+  "class": "boundary"
+ },
+ "Nagaland|Shamator": {
+  "lat": 26.0714153,
+  "lon": 94.8745224,
+  "match": "Shamator, Nagaland, India",
+  "query": "Shamator district, Nagaland, India",
+  "class": "boundary"
+ }
+}

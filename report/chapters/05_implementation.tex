@@ -1,0 +1,432 @@
+%================== CHAPTER 5 : IMPLEMENTATION AND EXPERIMENTAL RESULTS ==================
+\chapterpage{5 -IMPLEMENTATION AND EXPERIMENTAL RESULTS}{IMPLEMENTATION AND EXPERIMENTAL RESULTS}
+\vspace{-14pt}
+\sect{5.1 Experimental Setup}
+All experiments and the application ran on one laptop, so the timings in this chapter are what a small deployment would see. Table~\ref{tab:setup} lists the setup.
+\begin{tbl}
+\tcap{tab:setup}{Experimental setup}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.6in}|X|}
+\hline
+\B{Item} & \B{Details}\\ \hline
+Hardware & Apple M4 laptop, 16 GB memory, macOS 26.5\\ \hline
+Language and runtime & Python 3.12.16; Node.js 24.16 for building the interface\\ \hline
+Main libraries & scikit-learn 1.5.0, NumPy 1.26.4, pandas 2.2.3, SHAP 0.49.1, Flask 3.1.3, React 19, Vite 6, MapLibre GL 5, Tailwind CSS 3\\ \hline
+AI services & Google Gemini API, model gemini-4-hydrogen, structured JSON output, low thinking for text and voice, medium for photos; ElevenLabs API, eleven\_flash\_v2\_5 for Hindi and English, eleven\_v3 for Punjabi\\ \hline
+Browsers tested & Google Chrome on desktop (1440 by 900) and phone emulation (390 by 844 and 375 by 812)\\ \hline
+Reproducibility & Fixed random seed 42 for every model; every dataset is fetched and cached by a script; tests run with an isolated database and a fake Gemini client\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\sect{5.2 Experimental Analysis}
+\subsect{5.2.1 Data}
+\B{Data sources.} Table~\ref{tab:data} lists every dataset used. All are public, and each is downloaded by our fetch scripts with its source recorded.
+\begin{tbl}
+\tcap{tab:data}{Datasets used}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.45in}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}p{1.55in}|}
+\hline
+\B{Dataset} & \B{Coverage} & \B{Use}\\ \hline
+APY district statistics [28] & Area, production and yield by district, crop and season, 1997 to 2023, 737 districts & Training targets: established crops and yields\\ \hline
+NASA POWER climatology [30] & 30 year monthly temperature, rain, humidity and sunshine at each district and at the field & Climate features\\ \hline
+SoilGrids 2.0 [15] & Topsoil (0 to 30 cm) pH, organic carbon, nitrogen, clay, sand, silt, CEC, bulk density at 1 km & Soil features\\ \hline
+ICRISAT district panel [29] & Gross irrigated and gross cropped area, 1990 to 2015 & Irrigated share feature and auto-filled water source\\ \hline
+NASA POWER monthly and daily series & District weather by year, 1997 to 2024, and daily temperature extremes & Weather to yield anomaly model\\ \hline
+Open-Meteo (ERA5, forecast, SEAS5) [10][11][31] & Recent climate normals, 7 day forecast, 6 month seasonal anomalies & Water budget, alerts, forecast effect\\ \hline
+Soil Health Card [32] & 43,384 village level test results for Punjab, 2023 to 2025 & Nearby soil shortages shown to the farmer and given to the assistant\\ \hline
+Agmarknet 2.0 [33] & Official monthly average wholesale prices in Punjab, 72 months, 2021 to 2026 & Prices for crops without MSP\\ \hline
+FAO GAEZ v4 [24] & Attainable yield at 5 arc minutes for high input irrigated conditions & Alternatives\\ \hline
+GADM [42] & District boundaries of India and the Punjab outline & District matching and the Punjab geolock\\ \hline
+PAU Package of Practices [26][27] & Rabi 2025-26 and Kharif 2026 books, 392 pages extracted to text & Sowing windows, fertiliser plans, water-saving methods, assistant reference\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\B{Cleaning, pruning and feature extraction.} Figure~\ref{fig:datawf} shows the workflow that turns these sources into the training table.
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+\item \B{Cleaning.} APY rows with zero area or the "Total" season are dropped. District names are normalised (accents and punctuation removed) and matched to boundaries, climate points and the ICRISAT panel with fuzzy matching at a similarity of 0.8, so that renamed districts are linked correctly.
+\item \B{Unit alignment.} APY reports cotton in bales of lint and rice as milled rice, while MSP is for seed cotton and paddy. Yields are converted (cotton lint to seed cotton by 0.17/0.34, rice to paddy by 1/0.67) so that yield and price refer to the same product.
+\item \B{Pruning.} Only the years 2012-13 to 2022-23 are used for the targets, to describe current practice. Yields from token areas (less than 0.2 percent of a district's cropped area) are removed as noise. Districts without climate or soil data are dropped, which leaves 664 districts in 31 states and 13,280 district and crop rows, of which 3,909 are established crops and 5,830 have a usable yield.
+\item \B{Feature extraction.} Climate features are computed over the months the crop actually occupies the field, using PAU sowing months and FAO-56 stage lengths: mean, maximum and minimum temperature, rain, humidity and sunshine in the season, plus annual temperature, annual rain, monsoon share, coldest and hottest month. Soil features are depth weighted averages of the 0 to 5, 5 to 15 and 15 to 30 cm layers. The irrigated share is the 2005 to 2015 mean. The crop itself is a categorical feature.
+\end{enumerate}
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  st/.style={draw, rounded corners=3pt, fill=blue!5, font=\fontsize{8}{9.5}\selectfont, align=center, text width=25mm, minimum height=12mm},
+  src/.style={draw, fill=green!6, font=\fontsize{8}{9.5}\selectfont, align=center, text width=25mm, minimum height=9mm},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[src] (a) at (0,0) {APY 1997 to 2023};
+\node[src] (b) at (0,-1.2) {NASA POWER climate};
+\node[src] (c) at (0,-2.4) {SoilGrids 2.0};
+\node[src] (d) at (0,-3.6) {ICRISAT irrigation};
+\node[st] (e) at (3.6,0) {Clean, align units, keep 2012 to 2023};
+\node[st] (f) at (3.6,-2.4) {Match districts (names, fuzzy 0.8)};
+\node[st] (g) at (7.2,-1.2) {Crop window features + soil + irrigation};
+\node[st] (h) at (10.8,-1.2) {Training table: 13,280 rows, 22 features};
+\node[st] (i) at (10.8,-3.6) {Targets: established (1\% share), yield (t/ha)};
+\draw[arr] (a) -- (e); \draw[arr] (b) -- (f); \draw[arr] (c) -- (f); \draw[arr] (d) -- (f);
+\draw[arr] (e) -- (g); \draw[arr] (f) -- (g); \draw[arr] (g) -- (h); \draw[arr] (e.south east) to[out=-30,in=180] (i.west);
+\draw[arr] (i) -- (h);
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:datawf}{Data preparation workflow for the district model}
+\end{minipage}\par\vspace{8pt}
+
+\subsect{5.2.2 Performance Parameters}
+Table~\ref{tab:metrics} lists the measures used. Ranking measures matter most because a farmer sees the top of the list first; probability measures tell us whether a "70 percent" really means 70 percent.
+\begin{tbl}
+\tcap{tab:metrics}{Performance parameters}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.5in}|X|}
+\hline
+\B{Measure} & \B{Definition and reason}\\ \hline
+ROC AUC & Probability that a randomly chosen established crop is scored above a randomly chosen non established one. Threshold free.\\ \hline
+Average precision (AP) & Area under the precision and recall curve. Suits the imbalance here (29 percent positives) and was the selection score.\\ \hline
+Precision at three (P@3) & Share of the top three crops in each unseen district that it really grows. What the farmer sees first.\\ \hline
+Top-1 main crop & How often the first ranked crop is the district's largest crop.\\ \hline
+Calibration (ECE, Brier) & Expected calibration error over ten bins and Brier score; checks that predicted probabilities match observed shares.\\ \hline
+Median absolute percentage error & Typical yield error as a share of the true yield, not thrown off by a few extreme districts [20]; also the share within 20 percent and MAE in t/ha.\\ \hline
+RMSE skill over a normal year & For the forecast model: $1 - \text{RMSE}_{model}/\text{RMSE}_{normal}$, where the normal year predicts no anomaly. Positive means the weather adds information.\\ \hline
+Latency & Time for a field analysis, a text answer, a photo answer, and the start of a spoken answer.\\ \hline
+Test pass rate & Share of automated tests passing on every change.\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\sect{5.3 Working of the project}
+\subsect{5.3.1 Procedural Workflow}
+Figure~\ref{fig:workflow} shows the full procedure, from the first screen to an answer heard in the farmer's language.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  st/.style={draw, rounded corners=3pt, fill=blue!5, font=\fontsize{8}{9.5}\selectfont, align=center, text width=31mm, minimum height=10mm},
+  dec/.style={draw, diamond, aspect=2.2, fill=orange!8, font=\fontsize{7.5}{9}\selectfont, align=center, inner sep=1pt, text width=19mm},
+  term/.style={draw, rounded corners=8pt, fill=green!8, font=\fontsize{8}{9.5}\selectfont, align=center, text width=28mm, minimum height=8mm},
+  arr/.style={-{Stealth[length=2mm]}, thick}, yl/.style={font=\fontsize{7.5}{8}\selectfont}]
+\node[term] (s) at (0,0) {Open AgriSense, choose language};
+\node[st] (a) at (0,-1.3) {Find or draw the field};
+\node[dec] (b) at (0,-2.9) {Inside Punjab and $\le$ 200 acres?};
+\node[st] (c) at (0,-4.5) {Auto-fill season and water source};
+\node[st] (d) at (0,-5.8) {Stream analysis: place, soil, climate, forecast, NDVI, soil tests};
+\node[st] (e) at (0,-7.2) {Rank crops for the goal and today's date};
+\node[st] (f) at (5.4,-7.2) {Show top five, yield, profit, water, plan, alternatives};
+\node[dec] (g) at (5.4,-5.4) {Already sown?};
+\node[st] (h) at (5.4,-3.6) {Log in, save field with crop and sowing date};
+\node[st] (i) at (5.4,-2.3) {Crop diary: stage, next tasks, alerts};
+\node[st] (j) at (10.4,-2.3) {Ask by voice, photo or text};
+\node[st] (k) at (10.4,-3.7) {Build context: field facts, stage, weather, PAU chapter};
+\node[st] (l) at (10.4,-5.1) {Gemini answer in simple language, checked by schema};
+\node[st] (m) at (10.4,-6.5) {Save in chat; speak answer if asked by voice};
+\node[term] (n) at (10.4,-7.8) {Farmer reads and hears the answer};
+\node[st] (x) at (-3.6,-2.9) {Show message, ask to redraw};
+\draw[arr] (s) -- (a); \draw[arr] (a) -- (b); \draw[arr] (b) -- node[yl, right] {yes} (c);
+\draw[arr] (b) -- node[yl, above] {no} (x); \draw[arr] (x) |- (a);
+\draw[arr] (c) -- (d); \draw[arr] (d) -- (e); \draw[arr] (e) -- (f); \draw[arr] (f) -- (g);
+\draw[arr] (g) -- node[yl, right] {yes} (h); \draw[arr] (h) -- (i); \draw[arr] (i) -- (j);
+\draw[arr] (g.east) -- node[yl, above] {no} ++(0.6,0) |- (f.east);
+\draw[arr] (j) -- (k); \draw[arr] (k) -- (l); \draw[arr] (l) -- (m); \draw[arr] (m) -- (n);
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:workflow}{Procedural workflow of AgriSense}
+\end{minipage}\par\vspace{8pt}
+
+The procedure starts with the field. A farmer can search for the village, use the phone's location while standing in the field, draw the corners of the field on the satellite picture, or try a demo field. The polygon is checked against the Punjab boundary and a size limit of 200 acres, because the advice is built for a single farm and for Punjab's guidelines. The season is filled in from today's date (September to December is Rabi planning, January to April is the spring season, May to August is Kharif) and the water source from the district's irrigated share, so a first time user does not have to know these terms.
+
+The analysis is streamed. Each source appears on the screen with a tick and the time it took, which turned out to be important for trust: the farmer sees that the system is reading his soil and his weather rather than showing a fixed answer. The ranking then combines the model, the date and the goal (Algorithms~\ref{alg:rank} and \ref{alg:sow}). The result shows the five best crops as cards. Tapping any card changes everything below it: the yield and profit, the sowing window for today, the forecast card, the water-saving methods, the season plan, the twelve month plan and the alternatives.
+
+If the crop is already in the ground, the farmer picks the sowing date in the season plan and taps "Save to my crop diary". This logs him in if needed, saves the field and the planting, and opens the crop diary on the Ask tab. From then on the diary shows the day count, the growth stage, days to harvest, the next task from the PAU plan and the weather alerts, and the chat keeps every question and answer of the season. Questions can be spoken, typed or sent as a photo. The assistant builds its context from the saved field (Algorithm~\ref{alg:ask}), gets an answer from Gemini in the farmer's language, saves it, and, when the question was spoken, plays the answer aloud (Algorithm~\ref{alg:tts}).
+
+\subsect{5.3.2 Algorithmic Approaches Used}
+Chapter 3 described the core planning algorithms (Algorithms~\ref{alg:pipeline} to \ref{alg:water}). This section covers the four algorithms behind the forecast, the alternatives and the assistant.
+
+\B{Seasonal forecast effect.} SEAS5 gives monthly temperature, rain and sunshine anomalies for up to six months. We add these anomalies to the field's long term climate for the months the crop is in the field (the delta method), estimate the change in hot days and frost nights from the field's daily temperature distribution, and ask the weather to yield model how much the yield of a normal year would change (Algorithm~\ref{alg:fc}). The raw change is then multiplied by a calibration factor between 0 and 1: the share of the model's swing that held up in years it never saw. For Punjab the factor is taken from Punjab's own districts, and for wheat, cotton, maize and mustard it is zero, so the forecast cannot move their yield. The forecast still drives the water budget and warnings such as heat at grain filling.
+
+\begin{algorithm}[H]
+\caption{Calibrated seasonal forecast effect on yield}\label{alg:fc}
+\begin{algorithmic}[1]
+\Require crop $k$, months in field $W$, monthly normals $(T, P)$ at the field, SEAS5 anomalies $(\Delta T_m, \Delta P_m, \Delta S_m)$, daily temperature quantiles $Q$, calibration table $C$
+\Ensure expected yield change $e$
+\ForAll{month $m \in W$ covered by the forecast}
+  \State $\Delta$hot$_m$, $\Delta$frost$_m \gets$ change in days above 35 \textdegree C and below 2 \textdegree C when $Q_m$ is shifted by $\Delta T_m$
+\EndFor
+\State $x \gets$ anomaly features over $W$ (whole season, early part, late part); months not covered count as normal
+\State $x_0 \gets$ the same features for a normal year
+\State $r \gets f(x) - f(x_0)$ \Comment{weather to yield model on log yield}
+\State $c \gets C_{\text{Punjab}}[k]$ if the field is in Punjab and the crop is listed, else $C[k]$
+\State \Return $e = \exp(c \cdot r) - 1$
+\end{algorithmic}
+\end{algorithm}
+
+\B{Climate twins.} To suggest crops that the district model does not cover, we look for districts outside Punjab that are most similar to the field (Algorithm~\ref{alg:twins}). Each district is a vector of climate, soil and irrigation features, standardised and weighted. The eight nearest districts by weighted Euclidean distance are the twins, and a crop is supported if the twins grow it. Similarity is reported relative to a typical Indian district.
+
+\begin{algorithm}[H]
+\caption{Climate twins}\label{alg:twins}
+\begin{algorithmic}[1]
+\Require field vector $v$ (climate, soil, irrigation), district matrix $M$, means $\mu$, standard deviations $\sigma$, weights $w$
+\Ensure eight twin districts with similarity and crop mix
+\State $z \gets (v-\mu)/\sigma$, with unknown values set to 0 (average)
+\ForAll{district $j$} \State $d_j \gets \sqrt{\sum_f \big(w_f (M_{jf} - z_f)\big)^2}$ \EndFor
+\State twins $\gets$ the 8 districts outside Punjab with smallest $d_j$ that have crop statistics
+\State scale $\gets$ median$_j(d_j)$
+\ForAll{twin $j$} \State similarity$_j \gets \max(0, 1 - d_j/\text{scale})$; attach its crop shares and yields \EndFor
+\end{algorithmic}
+\end{algorithm}
+
+\B{Grounded answer generation.} Kisan Sahayak answers from the field's own facts and from PAU (Algorithm~\ref{alg:ask}). The crop's whole PAU chapter is sent, found by growing a block of pages around the page that mentions the crop most, because the spray tables that matter most name the disease and the product rather than the crop. The model returns a JSON object with a written answer, a spoken version about half as long, steps to take now, things to avoid, likely causes with confidence, urgency, whether to see an expert, a technical note for the KVK officer and its sources. The rules in the prompt require plain village language, doses only from PAU, and an immediate "call 108" answer for any sign of poisoning.
+
+\begin{algorithm}[H]
+\caption{Grounded answer generation (Kisan Sahayak)}\label{alg:ask}
+\begin{algorithmic}[1]
+\Require user $u$, field $f$, language $\ell$, question as text $q$ and/or audio $a$ and/or image $g$
+\Ensure saved structured answer with a signed audio link
+\If{$u$ does not own $f$ \textbf{or} $f$ has no active planting} \State \Return error \EndIf
+\If{$u$ asked more than 5 questions in the last minute or 60 today} \State \Return "try again in a minute" \EndIf
+\State facts $\gets$ crop, sowing date, days since sowing, FAO-56 stage, done and next plan steps, 7 day weather, alerts, nearby Soil Health Card shortages, soil
+\State pages $\gets$ crop's PAU chapter (pages around the best page while nearby pages mention the crop) plus up to 6 related pages
+\State history $\gets$ last 4 questions and answers on $f$
+\State parts $\gets$ [facts, pages, history] + audio $a$ + image $g$ + "reply in $\ell$" + $q$
+\State $R \gets$ Gemini(parts, system rules, JSON schema, thinking low, or medium if $g$ is given)
+\If{$R$ is not valid JSON} \State \Return "please try again" \EndIf
+\State save $R$ in the chat of $f$ under the active planting
+\State \Return $R$, signed speech link, speak $\gets$ (audio was given)
+\end{algorithmic}
+\end{algorithm}
+
+\B{Cached spoken answers.} The spoken version is turned into speech by ElevenLabs and streamed to the phone through our server, so it starts playing before the whole clip exists. Each clip is saved under a hash of the voice, model and text; a replay from the chat is served from disk and costs nothing (Algorithm~\ref{alg:tts}).
+
+\begin{algorithm}[H]
+\caption{Streaming text to speech with a disk cache}\label{alg:tts}
+\begin{algorithmic}[1]
+\Require signed token $t$
+\Ensure MP3 audio stream
+\State $q \gets$ question id from $t$; reject if the signature is invalid or older than 30 days
+\State text $\gets$ spoken version of the answer of $q$ (or the written answer for older entries)
+\State $\ell \gets$ language of the answer; voice and model for $\ell$ (Flash v2.5 for Hindi and English, v3 for Punjabi)
+\State $h \gets$ hash(voice, model, format, text)
+\If{file $h$.mp3 exists} \State stream it \Else
+  \State stream chunks from ElevenLabs to the phone while collecting them; save as $h$.mp3 when complete
+\EndIf
+\end{algorithmic}
+\end{algorithm}
+
+\subsect{5.3.3 Project Deployment}
+The application is packaged as one Flask server that serves both the API and the built React files, so it can run on a laptop for a demonstration or on a small cloud machine for a pilot (Figure~\ref{fig:deploy}). The repository also contains a Dockerfile and a docker compose file that run the same server under gunicorn. Secrets (the signing key and the two AI keys) are read from an environment file that is never committed.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  dev/.style={draw, thick, fill=gray!6, rounded corners=3pt, inner sep=6pt},
+  art/.style={draw, fill=white, font=\fontsize{8}{9.5}\selectfont, align=center, text width=26mm, minimum height=8mm},
+  ttl/.style={font=\bfseries\fontsize{8.5}{10}\selectfont, anchor=south west},
+  arr/.style={-{Stealth[length=2mm]}, thick}, fl/.style={font=\fontsize{7.5}{9}\selectfont, fill=white, inner sep=1pt}]
+\node[art] (br) at (0,0) {Browser: React build, service worker};
+\node[art] (mic) at (0,-1.1) {Microphone, camera, location};
+\begin{scope}[on background layer]\node[dev, fit=(br)(mic), label={[ttl]north west:Farmer's phone}] (ph) {};\end{scope}
+\node[art] (gun) at (5.2,0.4) {gunicorn + Flask app (API and static files)};
+\node[art] (mod) at (5.2,-0.7) {Model files, knowledge, PAU pages};
+\node[art] (db) at (5.2,-1.8) {SQLite database, disk cache, audio cache};
+\node[art] (env) at (8.6,-0.7) {.env.local: signing key, Gemini and ElevenLabs keys};
+\begin{scope}[on background layer]\node[dev, fit=(gun)(db)(env), label={[ttl]north west:Server (laptop, Docker container or small cloud VM)}] (sv) {};\end{scope}
+\node[art] (pub) at (2.2,-4.0) {Public data APIs};
+\node[art] (gm) at (5.6,-4.0) {Gemini API};
+\node[art] (el) at (9.0,-4.0) {ElevenLabs API};
+\draw[arr, <->] (ph.east) -- node[fl, above] {HTTPS} (sv.west);
+\draw[arr] (sv.south) ++(-2.5,0) -- (pub.north);
+\draw[arr] (sv.south) ++(0.4,0) -- (gm.north);
+\draw[arr] (sv.south) ++(3.0,0) -- (el.north);
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:deploy}{Deployment diagram}
+\end{minipage}\par\vspace{8pt}
+
+\subsect{5.3.4 System Screenshots}
+Figures~\ref{fig:s1} to \ref{fig:s10} show the working system on the demo field at Mohi, Ludhiana (4.33 acres), captured on 4 December 2026. Figure~\ref{fig:s1} shows the marked field with inputs filled in and Figure~\ref{fig:s2} the live analysis feed. Figures~\ref{fig:s3} and \ref{fig:s4} show the seasonal outlook, the forecast effect and the water-saving methods. Figure~\ref{fig:s5} is the season plan, Figure~\ref{fig:s6} the nearby soil tests and the alternatives, and Figure~\ref{fig:s7} the Detailed view. Figures~\ref{fig:s8} and \ref{fig:s9} show the two tabs of the crop diary, and Figure~\ref{fig:s10} the phone view.
+
+\fig[width=0.9\textwidth]{ui_field_drawn.jpg}{fig:s1}{Field marked on the map with season and water source filled in automatically}
+\fig[width=0.9\textwidth]{ui_analysis_feed.jpg}{fig:s2}{Live analysis feed: each data source with a tick and the time it took}
+\fig[width=0.9\textwidth]{ui_forecast.jpg}{fig:s3}{Seasonal outlook for the next six months, used for water and risk warnings}
+\fig[width=0.9\textwidth]{ui_water.jpg}{fig:s4}{Forecast effect on yield (zero for Punjab wheat) and water-saving methods with litres saved}
+\fig[width=0.9\textwidth]{ui_calendar.jpg}{fig:s5}{Season plan with dated fertiliser and irrigation steps and the "Already sown?" date picker}
+\fig[width=0.9\textwidth]{ui_alternatives.jpg}{fig:s6}{Nearby Soil Health Card results and the start of the alternatives section}
+\fig[width=0.9\textwidth]{ui_detailed.jpg}{fig:s7}{Detailed view: crop ranking with the score of each crop}
+\fig[width=0.9\textwidth]{ui_diary.jpg}{fig:s8}{Crop diary, My crop tab: day count, growth stage, days to harvest and the next task}
+\fig[width=0.9\textwidth]{ui_chat.jpg}{fig:s9}{Crop diary, Ask tab: a Punjabi voice question answered in Punjabi with steps and warnings}
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\includegraphics[width=0.36\textwidth]{ui_mobile_diary.jpg}\hspace{0.05\textwidth}\includegraphics[width=0.36\textwidth]{ui_mobile_chat.jpg}
+\end{center}
+\vspace{-8pt}\fcap{fig:s10}{Phone view of the crop diary and the Ask tab in Hindi}
+\end{minipage}\par\vspace{8pt}
+
+\sect{5.4 Testing Process}
+\subsect{5.4.1 Test Plan}
+Testing aimed to show that every rule gives the published answer, every route is safe, every user's data stays private, and the system behaves sensibly when an outside service fails. Automated tests run on every change (locally and through a GitHub Actions workflow) with an isolated database and a fake Gemini client, so they use no quota and no network. Browser checks were run on desktop and phone sizes after each interface change, and assistant answers were checked manually against PAU pages.
+
+\subsect{5.4.2 Features to be tested}
+Field capture and the Punjab geolock; automatic inputs; the analysis stream; model output ranges and feature consistency; sowing window status for different dates; FAO-56 water amounts; economics; forecast calibration; climate twins and price statistics; accounts, PIN lockout and token checks; per user privacy of fields, diaries and chats; the assistant's context, media handling, rate limits and error mapping; spoken answer links; the disk cache and its stale fallback.
+
+\subsect{5.4.3 Test Strategy}
+We tested bottom up. Unit tests cover pure functions such as the water budget, the sowing status and the economics, where the expected answer can be worked out by hand. Integration tests call the Flask routes through its test client with a real SQLite database in a temporary folder. External services are replaced by fakes at the module boundary (the Gemini client, ElevenLabs streaming and the weather functions), so that a test checks our logic and not someone else's server. Finally, end to end checks were done in a real browser with Playwright.
+
+\subsect{5.4.4 Test Techniques}
+\begin{itemize}
+\item \B{Equivalence partitioning and boundary values}: dates before, inside, after and far after a sowing window; fields just inside and outside Punjab; sowing dates in the future or more than 13 months old.
+\item \B{Negative testing}: forged tokens, deleted accounts, other users' field ids, wrong file types, empty questions.
+\item \B{Property checks}: SHAP values add up to the model output (maximum error $1.6\times10^{-14}$); model outputs stay in range for all crops.
+\item \B{Fault injection}: a data service raising an error after a good response, to check the stale fallback; Gemini returning a quota error.
+\item \B{Regression testing}: the full suite runs after every change.
+\end{itemize}
+
+\subsect{5.4.5 Test Cases}
+Table~\ref{tab:testcases} lists twenty representative test cases drawn from the automated suite, with the expected result of each.
+\par\penalty0
+\begin{singlespace}
+\fontsize{10}{12}\selectfont\renewcommand{\arraystretch}{1.2}
+\refstepcounter{table}\label{tab:testcases}\addcontentsline{lot}{tabx}{Table \thetable & \raggedright Selected test cases}
+\begin{longtable}{|p{26pt}|p{1.65in}|p{1.75in}|p{1.3in}|}
+\multicolumn{4}{c}{\fontsize{10}{12}\selectfont TABLE \thetable: Selected test cases}\\[4pt]
+\hline
+\B{ID} & \B{Test case} & \B{Expected result} & \B{Result}\\ \hline
+\endfirsthead
+\hline
+\B{ID} & \B{Test case} & \B{Expected result} & \B{Result}\\ \hline
+\endhead
+TC1 & Analyse a field in Delhi & Refused with the Punjab message & Pass\\ \hline
+TC2 & Sowing status on 5 November and 4 December 2026 & Wheat open on 5 November; on 4 December wheat late with PBW 771 and a penalty above 3 q/acre, mustard missed, rice upcoming from 20 June 2027 & Pass\\ \hline
+TC3 & Water budget for wheat and paddy with known ET$_0$ and rain & PAU stage irrigations on days 22 and 52 included; 3 to 7 wheat irrigations; paddy needs far more water than wheat & Pass\\ \hline
+TC4 & Forecast effect with a warm, dry forecast & Effect equals the raw effect times the calibration factor; the Punjab factor (zero for wheat) is used for Punjab fields & Pass\\ \hline
+TC5 & Model scores for all 20 crops at a Punjab point & Probabilities in [0, 1], yields positive and finite & Pass\\ \hline
+TC6 & SHAP additivity & Sum of contributions equals the model output within $10^{-12}$ & Pass\\ \hline
+TC7 & Register with a 3 digit PIN or a bad phone number & Rejected with a clear message & Pass\\ \hline
+TC8 & Five wrong PINs & Number locked for ten minutes & Pass\\ \hline
+TC9 & Tampered or expired token & 401, session expired & Pass\\ \hline
+TC10 & User B opens user A's field, diary or chat & 404, no data returned & Pass\\ \hline
+TC11 & Ask without login or without a sowing date & 401, or 400 asking for the sowing date & Pass\\ \hline
+TC12 & Ask with a voice note and a photo & Audio and image parts reach Gemini with the right types; facts and PAU pages in the prompt & Pass\\ \hline
+TC13 & Seventh question within a minute & 429 with "try again in a minute" & Pass\\ \hline
+TC14 & Gemini returns a quota error & 429 shown to the farmer, no crash & Pass\\ \hline
+TC15 & Voice question & speak is true; the signed link streams MP3; a forged link is refused & Pass\\ \hline
+TC16 & No ElevenLabs key & speech link is empty; the browser voice is used & Pass\\ \hline
+TC17 & PAU pages for wheat & The chapter includes the yellow rust spray table (propiconazole) & Pass\\ \hline
+TC18 & Data service fails after one good answer & Last good answer served, marked stale & Pass\\ \hline
+TC19 & Price statistics for a crop with official monthly data & Official Agmarknet series preferred over sampled data & Pass\\ \hline
+TC20 & Climate twins for a Punjab field & Twins lie outside Punjab and are ranked by similarity; support counts only real districts & Pass\\ \hline
+\end{longtable}
+\end{singlespace}
+
+\subsect{5.4.6 Test Results}
+All 60 automated tests pass (Table~\ref{tab:testresults}). The browser checks found and led to fixes for several interface problems, among them a map that did not draw later corners while tiles were loading, a navigation bar that overflowed at tablet width, Punjabi labels that broke under wide letter spacing, and an assistant answer that was cut off because the model's thinking used up the output limit.
+\begin{tbl}
+\tcap{tab:testresults}{Automated test results}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.6in}|X|c|c|}
+\hline
+\B{Test file} & \B{Area} & \B{Tests} & \B{Passed}\\ \hline
+test\_planner.py & Sowing windows, water budget, economics, forecast calibration, year plan, water saving & 17 & 17\\ \hline
+test\_assistant.py & PAU pages, stages, field facts, media, rate limit, diary, privacy, spoken answers & 16 & 16\\ \hline
+test\_api.py & Health, model card, accounts, lockout, tokens, privacy, Soil Health Card, geolock & 14 & 14\\ \hline
+test\_model.py & Feature consistency, output ranges, SHAP additivity & 6 & 6\\ \hline
+test\_alternatives.py & Climate twins, GAEZ lookup, price statistics & 5 & 5\\ \hline
+test\_cache.py & Disk cache and stale fallback & 2 & 2\\ \hline
+\B{Total} & & \B{60} & \B{60}\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\sect{5.5 Results and Discussions}
+\subh{5.5.1 Model comparison}
+Figure~\ref{fig:cmp} compares the suitability models on unseen districts. The two tree ensembles are tied at the top, followed closely by k-nearest neighbours and the multilayer perceptron. Logistic regression is clearly weaker, because the effect of temperature and rain on a crop is not linear: wheat needs a cool winter, paddy needs heat and water. The national baseline is the floor; the same-state baseline is strong, because neighbouring districts grow similar crops, and the best models beat it by about six points of average precision.
+
+\fig[width=0.92\textwidth]{chart_model_comparison.png}{fig:cmp}{Suitability models on unseen districts: average precision and precision at three}
+
+Yield is harder (Figure~\ref{fig:ycmp}). The same-state median is the best single predictor, with a median error of 14.3 percent across India and 5.1 percent in Punjab, where yields are uniformly high. Climate and soil alone do not capture the effect of irrigation, seed and management, which is shared within a state. This is the main reason the served yield model takes the state median as an input, and why every yield is shown as a range rather than a single number.
+
+\fig[width=0.92\textwidth]{chart_yield_comparison.png}{fig:ycmp}{Yield models on unseen districts: median absolute error}
+
+\subh{5.5.2 What the model relies on}
+The ablation (Figure~\ref{fig:abl}) shows that climate carries most of the signal: twelve climate features alone reach an average precision of 0.877, close to the 0.879 of all agro-climate features. Soil alone reaches 0.786 and the irrigated share alone 0.636. The global SHAP values (Figure~\ref{fig:shap}) agree: after the crop itself, annual rain, soil CEC, humidity, sunshine and temperature in the season matter most.
+
+\fig[width=0.78\textwidth]{chart_ablation.png}{fig:abl}{Ablation: average precision with groups of features}
+\fig[width=0.72\textwidth]{chart_shap.png}{fig:shap}{Global feature importance (mean absolute SHAP value)}
+
+\subh{5.5.3 Can the probabilities be trusted?}
+The served model is well calibrated (Figure~\ref{fig:cal}): its expected calibration error is 0.006 and its Brier score 0.087, against 0.208 for a constant prediction. When it says a crop has a 70 percent chance of being established practice for a set of conditions, that is close to what the statistics show. Accuracy varies by crop (Figure~\ref{fig:pcauc}): wheat and guar are near perfect (AUC 0.98 and 0.99), while sunflower and moong are the hardest (0.80 and 0.82), because they are grown in small areas spread over very different regions. In a time transfer test, a model trained on 2012 to 2018 scored an AUC of 0.924 on 2018 to 2024, while only 6.8 percent of district labels changed between the two periods.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\includegraphics[width=0.42\textwidth]{chart_calibration.png}
+\end{center}
+\vspace{-8pt}\fcap{fig:cal}{Reliability diagram of the served model}
+\end{minipage}\par\vspace{8pt}
+\fig[width=0.92\textwidth]{chart_per_crop_auc.png}{fig:pcauc}{ROC AUC by crop on unseen districts}
+
+\subh{5.5.4 Does the seasonal forecast help?}
+The weather to yield model was trained on 94,385 district, crop and year records. Its skill over a normal year is small (Figure~\ref{fig:fcskill}): 1.7 percent forward in time, 1.6 percent on left out years and 12.0 percent on left out districts. For Punjab districts it is negative (minus 0.7 and minus 10.7 percent), because assured irrigation removes most of the effect of rain and moderate heat. This is the key negative result of the project. Instead of showing a forecast based yield change that would be false precision, we calibrated the effect to zero for Punjab wheat, cotton, maize and mustard, kept a reduced effect for rice (0.293) and sugarcane (0.854), and used the forecast for what it does well in Punjab: water need and warnings. For the demo field, the seasonal forecast shows March 1.2 \textdegree C warmer than normal, which triggers a heat at grain filling warning, and lowers the irrigation need from 337 mm in a normal year to 325 mm.
+
+\fig[width=0.8\textwidth]{chart_forecast_skill.png}{fig:fcskill}{Skill of the weather to yield model over a normal year forecast}
+
+\subh{5.5.5 Advice on the demo field}
+For the demo field at Mohi, Ludhiana (4.33 acres, tubewell irrigation, balanced goal), on 4 December 2026 the system ranked wheat first, followed by sugarcane, mustard, barley and gram. Wheat could still be sown late until 28 December with the PAU late varieties PBW 771 and PBW 752, at an expected loss of about 4.1 quintal per acre against on time sowing. The expected yield was 13 to 23 quintal per acre (most likely 17.6), or 57 to 101 quintal on the field, with a profit of about Rs. 32,342 per acre at MSP. The crop needs about 56.9 lakh litres of irrigation on the field; bed planting would save 10.3 to 11.4 lakh litres and 25 to 28 hours of a 10 HP motor. In the alternatives, 75 percent wheat with 25 percent green peas gave Rs. 1,86,935 against Rs. 1,86,454 in a typical year and saved 2.5 lakh litres of water, but earned less in a bad year (Rs. 1,10,408 against Rs. 1,36,732), which the screen shows plainly.
+
+\subh{5.5.6 Assistant results}
+We checked the assistant on real questions with the live Gemini model and verified every dose against the PAU text (Table~\ref{tab:askresults}). Text and voice answers arrived in about 8 to 12 seconds and photo answers in about 17 seconds (Figure~\ref{fig:lat}); the spoken Hindi answer started about half a second after the text. A field analysis takes about 5.2 seconds when the data sources are cached.
+\begin{tbl}
+\tcap{tab:askresults}{Assistant answers checked against PAU}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.6in}|X|>{\raggedright\arraybackslash}p{1.05in}|}
+\hline
+\B{Question} & \B{Answer given (summary)} & \B{Check}\\ \hline
+Punjabi voice note: yellow stripes with powder on wheat leaves & Yellow rust, high urgency; Tilt 200 mL, Nativo 120 g or Taqat 300 g in 200 L water per acre; spot spray first; cover face and hands & Doses match PAU Rabi p27 to 28\\ \hline
+Photo only, rusted leaf (Hindi) & Yellow rust likely, brown rust less likely; a rub test to confirm; same doses; spray on the dry day in the forecast & Doses match PAU\\ \hline
+Hindi: much gulli danda in wheat & Topik 160 g, Axial 400 mL or Leader 13 g in 150 L water per acre, 30 to 35 days after sowing, on a clear day & Doses match PAU Rabi p21 to 22\\ \hline
+Hindi: lower leaves yellow after first irrigation & Wait 4 to 5 days after the urea already given; drain standing water; if it continues, 3 percent urea spray (9 kg in 300 L per acre) & Matches PAU Rabi p19\\ \hline
+English: brother unwell after spraying chlorpyriphos & Medical emergency, call 108 or go to hospital, wash, take the bottle to the doctor & Safety rule followed\\ \hline
+English: who will win the next cricket match & Politely declines, offers help with the crop & Scope rule followed\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\fig[width=0.78\textwidth]{chart_latency.png}{fig:lat}{Measured response times}
+
+\subh{5.5.7 Comparison with related work}
+Table~\ref{tab:sota} places AgriSense next to typical published work. A direct accuracy comparison is not meaningful, because the studies use different data and, most importantly, different splits: a random split of a district panel lets the model see a district's neighbours and even the same district in another year. Our numbers are lower than many published accuracies but they are measured on districts the model never saw, which is the situation a new farmer is in.
+\begin{tbl}
+\tcap{tab:sota}{Comparison with related work}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.25in}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}p{1.25in}|>{\raggedright\arraybackslash}p{1.2in}|}
+\hline
+\B{Work} & \B{Approach} & \B{Evaluation} & \B{Beyond prediction}\\ \hline
+Pudumalar \textit{et al.} [44] & Ensemble of classifiers on soil attributes, one recommended crop & Same data distribution & None\\ \hline
+Kumar \textit{et al.} [45] & Crop sequencing to maximise yield rate & Case study & Season sequence\\ \hline
+Studies in the review of van Klompenburg \textit{et al.} [6] & Mostly neural networks and tree ensembles for yield & Mostly random splits & Rarely\\ \hline
+\B{AgriSense} & Gradient boosting on 664 districts, plus PAU rules, FAO-56 water, seasonal forecast and a grounded assistant & Nested CV on unseen districts against baselines; calibration; forecast tested before use & Yield range, profit, water, sowing date, alternatives, voice assistant, crop diary\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\sect{5.6 Inferences Drawn}
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+\item Climate and soil data predict which crops suit a location well (AUC 0.94, P@3 0.93 on unseen districts), and tree ensembles are clearly better than linear models for this task.
+\item Yield at district level is driven more by state level practice than by climate and soil; a simple state median is hard to beat, so yields must be shown as ranges with a stated basis.
+\item Weather explains little of the year to year change in irrigated Punjab yields. The honest use of the seasonal forecast in Punjab is for water and risk advice, not for changing the yield.
+\item The date matters as much as the location: the same field gets different advice in November and in late December because of sowing windows and late sowing losses.
+\item Grounding a language model in the full PAU chapter, not a few keyword matched pages, was necessary for correct doses; with it, every dose we checked matched PAU.
+\item Simple language and spoken answers change who can use the system. Answers had to be rewritten for the ear, with technical details moved out of the main text.
+\end{enumerate}
+
+\sect{5.7 Validation of Objectives}
+Table~\ref{tab:validation} gives the status of each objective with the evidence for it.
+\begin{tbl}
+\tcap{tab:validation}{Validation of objectives}
+\noindent\begin{tabularx}{\textwidth}{|c|>{\raggedright\arraybackslash}p{0.95in}|X|}
+\hline
+\B{No.} & \B{Status} & \B{Evidence}\\ \hline
+O1 & Achieved & Section 2.1.3 and 5.5: district data supports suitability and yield ranges, not field level yield claims; the system says so and adds field context (soil grid, soil tests, NDVI) as supporting evidence.\\ \hline
+O2 & Achieved & Table~\ref{tab:data}: every dataset fetched by script from its official source with provenance, including Punjab specific Soil Health Card, Agmarknet and PAU data.\\ \hline
+O3 & Achieved & District model on 664 districts compared with national and state comparators and four other model families under nested grouped cross-validation (Tables~\ref{tab:clfcompare} and \ref{tab:regcompare}).\\ \hline
+O4 & Achieved in a changed form & Calibrated probabilities (ECE 0.006), yield ranges from out-of-fold errors, a low signal warning when no crop fits, and the forecast effect set to zero where it has no skill. Conformal intervals from the mid-semester plan were replaced by these simpler error bands.\\ \hline
+O5 & Achieved & Sowing windows, fertiliser, water and economics are deterministic rules with PAU, FAO-56 and MSP references, covered by 17 planner tests.\\ \hline
+O6 & Achieved in a changed form & Map first interface with automatic inputs, a five crop picker, a twelve month plan and an intercrop row pattern. A drawn spatial layout of mixed crops was replaced by the part of field split in the alternatives, which farmers can act on more easily.\\ \hline
+O7 & Partly achieved & No farmer study or agronomist review was possible within the semester. Advice was validated against PAU guidance instead, and every assistant dose was checked against the PAU text. A field study remains the first item of future work.\\ \hline
+O8 & Achieved & Recommendations change with the date (Algorithm~\ref{alg:sow}); the seasonal forecast is used for water and warnings and, only where calibrated, for yield (Section 5.5.4).\\ \hline
+O9 & Achieved & FAO-56 water need in litres, water-saving methods with litres and pump hours saved, and alternatives tested against 72 months of official prices (Section 5.5.5).\\ \hline
+O10 & Achieved & Kisan Sahayak with voice, photo and text in Punjabi, Hindi and English, grounded in field facts and the PAU chapter, spoken answers, and a saved chat per field (Table~\ref{tab:askresults}).\\ \hline
+\end{tabularx}
+\end{tbl}

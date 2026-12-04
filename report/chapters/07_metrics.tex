@@ -1,0 +1,145 @@
+%================== CHAPTER 7 : PROJECT METRICS ==================
+\chapterpage{7 -PROJECT METRICS}{PROJECT METRICS}
+\vspace{-14pt}
+\sect{7.1 Challenges Faced}
+Table~\ref{tab:challenges} lists the main challenges we met and how we handled each.
+\begin{tbl}
+\tcap{tab:challenges}{Challenges faced and how we handled them}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.8in}|X|}
+\hline
+\B{Challenge} & \B{How we handled it}\\ \hline
+District names differ across APY, ICRISAT, GADM and NASA POWER, and many districts were split or renamed & Normalised names, fuzzy matching at 0.8 similarity, manual aliases for states; 664 districts matched\\ \hline
+Units differ (cotton lint in bales, milled rice) & Converted to seed cotton and paddy so yields match MSP products\\ \hline
+Optimistic accuracy from random splits & Grouped cross-validation by district for every score, nested tuning and baselines\\ \hline
+The seasonal forecast showed no skill for irrigated Punjab yields & Calibrated its yield effect to zero where it has no skill and used it for water and warnings\\ \hline
+Daily mandi data from data.gov.in was rate limited and incomplete & Switched to the official Agmarknet 2.0 monthly state report: 72 complete months\\ \hline
+Public services fail or slow down during demos & Disk cache with stale fallback for every connector\\ \hline
+Assistant answers missed the spray doses & Sent the crop's whole PAU chapter instead of keyword matched pages; checked doses against the book\\ \hline
+Answers were too technical for farmers and too long to listen to & Rewrote the instructions for simple village language, added a spoken version about half as long, moved technical details to a note for the KVK officer\\ \hline
+The language model's thinking used up the output limit and cut answers off & Raised the output limit and set the thinking level by input type\\ \hline
+Punjabi and Hindi text broke under the interface's letter spacing and fonts & Language specific styles and Noto Gurmukhi and Devanagari fonts\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\sect{7.2 Relevant Subjects}
+Table~\ref{tab:subjects} maps the subjects we studied to where they were used.
+\begin{tbl}
+\tcap{tab:subjects}{Subjects applied in the project}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.9in}|X|}
+\hline
+\B{Subject} & \B{Where it was used}\\ \hline
+Machine Learning & Gradient boosting, random forests, k-nearest neighbours, MLP, nested cross-validation, calibration, SHAP\\ \hline
+Artificial Intelligence & Grounded language model assistant, structured outputs, safety rules\\ \hline
+Probability and Statistics & Error measures, calibration, anomaly modelling, price statistics, bad year estimates\\ \hline
+Data Structures and Algorithms & Water budget simulation, window search, nearest neighbour search for climate twins, caching\\ \hline
+Database Management Systems & Relational schema for users, fields, plantings and chats; per user scoping\\ \hline
+Software Engineering & Requirements specification, modular design, test plan, version control, continuous testing\\ \hline
+Computer Networks and Web Technologies & REST API, streaming responses, HTTPS services, service worker\\ \hline
+Information Security & Hashed PINs, signed tokens, rate limiting, secret management\\ \hline
+Human Computer Interaction & Interface for first time users, multilingual text, voice input and output, phone layout\\ \hline
+Environmental Science & Groundwater depletion, crop water needs, climate risk\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\sect{7.3 Interdisciplinary Knowledge Sharing}
+The project sits between computer science, agronomy, climate science, remote sensing and economics. None of us had studied agronomy, so we learnt it from the PAU Package of Practices and FAO-56, and each member who read a part of the agronomy explained it to the others before it was coded. Yuvraj worked through FAO-56 and the sowing windows and turned them into rules the planner could use. Aagam learnt how satellite and soil data are distributed and read. Abhiveer studied how mandi prices are reported and how retrieval grounding works for language models. Kunsh brought the machine learning evaluation together and explained to the team why random splits mislead. Shubham connected all of this in the API and the interface and learnt how voice input and speech output behave on phones. Weekly reviews with our mentor added the discipline of checking every claim against data.
+
+\sect{7.4 Peer Assessment Matrix}
+Each member rated the contribution of every member, including themselves, on a scale of 1 (minimum) to 5 (maximum).
+\begin{center}
+\begin{singlespace}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\cline{3-7}
+\multicolumn{2}{c|}{} & \multicolumn{5}{c|}{Evaluation of}\\ \hline
+\multirow{5}{*}{\begin{tabular}{@{}c@{}}Evaluation\\By\end{tabular}} & S1 & 5 & 5 & 4 & 4 & 4\\ \cline{2-7}
+ & S2 & 5 & 5 & 4 & 4 & 4\\ \cline{2-7}
+ & S3 & 5 & 5 & 4 & 4 & 4\\ \cline{2-7}
+ & S4 & 4 & 5 & 4 & 4 & 4\\ \cline{2-7}
+ & S5 & 4 & 5 & 4 & 4 & 4\\ \hline
+\end{tabular}
+\end{singlespace}
+\end{center}
+\begin{singlespace}
+\noindent Here:\\
+S1- Kunsh Garg (102303604)\\
+S2- Shubham Goyal (102303849)\\
+S3- Yuvraj Goyal (102303851)\\
+S4- Aagam Jain (102315168)\\
+S5- Abhiveer Kansal (102315016)
+\end{singlespace}
+
+\sect{7.5 Role Playing and Work Schedule}
+Table~\ref{tab:roles} gives each member's role and Figure~\ref{fig:gantt} the schedule we followed from July to December 2026.
+\begin{tbl}
+\tcap{tab:roles}{Roles of team members}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.25in}|>{\raggedright\arraybackslash}p{1.25in}|X|}
+\hline
+\B{Member} & \B{Role} & \B{Responsibilities}\\ \hline
+Kunsh Garg (leader) & Team lead, ML lead & Planning and reviews with the mentor, district and forecast models, nested comparison, evaluation, assistant grounding\\ \hline
+Shubham Goyal & Full stack lead & Flask API, React interface, crop diary and chat, voice input and output, deployment, integration of all modules\\ \hline
+Yuvraj Goyal & Agronomy and planner & PAU sowing windows and fertiliser plans, FAO-56 water budget, water-saving catalogue, interface text in Punjabi and Hindi\\ \hline
+Aagam Jain & Data engineer & Fetch scripts for APY, ICRISAT, NASA POWER, SoilGrids, Soil Health Card and GADM; district matching; caching\\ \hline
+Abhiveer Kansal & Alternatives and QA & Climate twins, GAEZ yields, Agmarknet price statistics, test cases, documentation\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[x=1.95cm, y=0.62cm, font=\fontsize{8}{9.5}\selectfont]
+\foreach \m [count=\i] in {Jul,Aug,Sep,Oct,Nov,Dec} \node at (\i+0.5, 0.7) {\B{\m}};
+\foreach \i in {1,...,7} \draw[gray!40] (\i,0.3) -- (\i,-9.6);
+\foreach \y/\t/\a/\b in {
+  0/{Problem study and literature}/1/1.8,
+  1/{Data foundation and provenance}/1.4/2.9,
+  2/{District model and evaluation}/2.2/3.8,
+  3/{Mid-semester report and review}/2.5/2.95,
+  4/{Planner: sowing, water, economics}/3.2/4.6,
+  5/{Interface and languages}/3.6/6.3,
+  6/{Forecast model and alternatives}/4.6/5.9,
+  7/{Kisan Sahayak and crop diary}/5.7/6.6,
+  8/{Testing, report, poster, video}/5.9/7} {
+  \node[anchor=east] at (0.95, -\y-0.3) {\t};
+  \fill[green!55!black, rounded corners=1.5pt] (\a, -\y-0.05) rectangle (\b, -\y-0.55);
+}
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:gantt}{Work schedule, July to December 2026}
+\end{minipage}\par\vspace{8pt}
+
+\clearpage
+\sect{7.6 Student Outcomes Description and Performance Indicators (A-K Mapping)}
+Table~\ref{tab:so} maps the course student outcomes to what this project achieved.
+\par\penalty0
+\begin{singlespace}
+\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.2}
+\refstepcounter{table}\label{tab:so}\addcontentsline{lot}{tabx}{Table \thetable & \raggedright SO1-SO7 Mapping for the course `UCS797- Capstone Project'}
+\begin{longtable}{|>{\centering\arraybackslash}p{26pt}|p{2.3in}|p{2.45in}|}
+\multicolumn{3}{c}{\B{Table \thetable: SO1-SO7 Mapping for the course `UCS797- Capstone Project'}}\\[4pt]
+\hline
+\rowcolor{yellow}\B{SO} & \B{SO Description} & \centering\B{Outcome}\tabularnewline \hline
+\endfirsthead
+\hline
+\rowcolor{yellow}\B{SO} & \B{SO Description} & \centering\B{Outcome}\tabularnewline \hline
+\endhead
+1.1 & Ability to identify and formulate problems related to computational domain & Identified the lack of field specific, date aware and honestly validated crop advice for Punjab, and formulated it as ranking, yield estimation and grounded question answering.\\ \hline
+1.2 & Apply engineering, science, and mathematics body of knowledge to obtain analytical, numerical, and statistical solutions to solve engineering problems. & Applied FAO-56 water balance equations, statistical learning, calibration measures and anomaly modelling to produce and check the advice.\\ \hline
+2.1 & Design computing system(s) to address needs in different problem domains and build prototypes, simulations, proof of concepts, wherever necessary, that meet design and implementation specifications. & Designed and built a working three tier system with a REST API, a React interface, ML models and an AI assistant that meets the SRS in Chapter 2.\\ \hline
+2.2 & Ability to analyze the economic trade-offs in computing systems. & Compared model families by accuracy and serving cost, used free tiers and caching to control AI costs, and analysed profit and risk trade-offs for farmers.\\ \hline
+3.1 & Prepare and present variety of documents such as project or laboratory reports according to computing standards and protocols. & Prepared this report following the department format, an SRS following IEEE 830, a model card, a poster, a presentation and a demonstration video.\\ \hline
+3.3 & Able to communicate effectively with peers in well organized and logical manner using adequate technical knowledge to solve computational domain problems and issues. & Held weekly reviews with the mentor and team, shared work through version control and tests, and explained domain topics to each other.\\ \hline
+4.1 & Aware of ethical and professional responsibilities while designing and implementing computing solutions and innovations. & Reported negative results honestly, limited pesticide advice to PAU doses, kept personal data minimal and protected, and added safety rules for poisoning.\\ \hline
+4.3 & Evaluate computational engineering solutions considering environmental, societal, and economic contexts. & Evaluated advice for its effect on groundwater, farm income and usability by farmers with little schooling (Section 6.2).\\ \hline
+5.1 & Participate in the development and selection of ideas to meet established objective and goals. & Took part in choosing the forecast use, the alternatives approach and the assistant design through critic reviews against the objectives.\\ \hline
+5.2 & Able to plan, share and execute task responsibilities to function effectively by creating collaborative and inclusive environment in a team. & Divided the work into eight packages with owners and a schedule (Section 3.3 and 7.5) and met every milestone.\\ \hline
+6.1 & Ability to perform experimentations and further analyze the obtained results. & Ran the nested model comparison, ablation, calibration, time transfer and forecast skill experiments and analysed the results.\\ \hline
+6.2 & Ability to analyze and interpret data, make necessary judgement(s) and draw conclusion(s). & Concluded that climate predicts suitability but not yield, and that the forecast should not change Punjab wheat yield; changed the design accordingly.\\ \hline
+7.1 & Able to explore and utilize resources to enhance self-learning. & Learnt agronomy from PAU and FAO documents, satellite and soil data formats, and language model and speech APIs on our own.\\ \hline
+\end{longtable}
+\end{singlespace}
+
+\sect{7.7 Brief Analytical Assessment}
+Measured against its objectives, the project delivered a complete and working system: seven of the ten objectives were met in full, two were met in a changed form that we judged more useful, and one, the farmer study (O7), is only partly met and is the first item of future work. The strongest parts are the honesty of the evaluation, the integration of agronomy rules with the model and the date, and an assistant that farmers with little schooling can use by voice. The weakest part is yield at field level, which district data cannot support; we chose to show ranges and say so rather than claim precision we do not have. In terms of effort, about a third of the work went into data and evaluation, a third into the planner and interface, and a third into the assistant, testing and documentation. If we started again, we would test the seasonal forecast's value earlier and begin the farmer study at the start of the semester.

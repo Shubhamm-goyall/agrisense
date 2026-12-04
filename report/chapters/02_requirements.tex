@@ -1,0 +1,204 @@
+%================== CHAPTER 2 : REQUIREMENT ANALYSIS ==================
+\chapterpage{2 - REQUIREMENT ANALYSIS}{REQUIREMENT ANALYSIS}
+\vspace{-14pt}
+\sect{2.1 Literature Survey}
+\subsect{2.1.1 Related Work}
+Work related to AgriSense falls into five areas: machine learning for crop and yield prediction, the learning algorithms themselves, climate and remote sensing inputs, crop water requirements, and language models used as assistants.
+
+\B{Machine learning for crops.} The systematic review by van Klompenburg, Kassahun and Catal [6] covered fifty yield prediction studies and found temperature, rainfall and soil type to be the most used features and neural networks and tree ensembles the most used models. Liakos \textit{et al.} [7] and Kamilaris and Prenafeta-Boldú [8] surveyed machine learning and deep learning in agriculture more broadly and pointed to small datasets and weak evaluation as common problems. Crop recommendation systems for India, such as those of Pudumalar \textit{et al.} [44] and Kumar \textit{et al.} [45], map soil and weather attributes to a single crop and are evaluated on the same data distribution they were trained on.
+
+\B{Learning algorithms.} Random forests [2] average many decorrelated trees and are strong on tabular data. Gradient boosting [3] builds trees in sequence to correct residual errors, and the histogram based form introduced in LightGBM [4] makes it fast on large tables. Ridge regression [21], k-nearest neighbours [22] and multilayer perceptrons trained by backpropagation [23] are the standard linear, instance based and neural comparators, all available in scikit-learn [5]. SHAP [9] explains the prediction of any of these models as additive feature contributions. Roberts \textit{et al.} [19] showed that cross-validation on spatially or temporally structured data must hold out whole blocks, and Willmott and Matsuura [20] argued for absolute rather than squared error when reporting average model performance.
+
+\B{Climate and remote sensing.} ERA5 [11] provides hourly reanalysis weather since 1940, which we use for recent climate normals through Open-Meteo [31]. SEAS5 [10] is ECMWF's operational seasonal forecast with 51 ensemble members. Lobell \textit{et al.} [12] linked warming since 1980 to measurable losses in wheat and maize. Sentinel-2 [13] gives 10 m multispectral images every five days, from which NDVI [14] shows whether a field is green. SoilGrids 2.0 [15] maps soil properties at 250 m globally with uncertainty, and the FAO and IIASA GAEZ v4 database [24] gives attainable yields for crops under defined inputs. Rodell \textit{et al.} [16] measured groundwater depletion over northwest India from the GRACE satellites.
+
+\B{Crop water.} FAO Irrigation and Drainage Paper 56 [1] is the accepted method for computing crop evapotranspiration from ET$_0$ with stage wise crop coefficients and for scheduling irrigation from a daily soil water balance.
+
+\B{Language models.} Retrieval augmented generation [17] grounds a language model's answer in documents fetched at question time, which reduces unsupported claims. Ji \textit{et al.} [18] surveyed hallucination in natural language generation and showed that fluent but false output remains common without grounding.
+
+Table~\ref{tab:litsurvey} lists the twenty works surveyed by the team, four per member, with the findings we carried into the project.
+
+\begin{singlespace}
+\fontsize{10}{11.5}\selectfont
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{3pt}
+\refstepcounter{table}\label{tab:litsurvey}\addcontentsline{lot}{tabx}{Table \thetable & \raggedright Literature survey by team members}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{18pt}|>{\raggedright\arraybackslash}p{46pt}|>{\raggedright\arraybackslash}p{40pt}|>{\raggedright\arraybackslash}p{80pt}|>{\raggedright\arraybackslash}p{50pt}|>{\raggedright\arraybackslash}p{77pt}|>{\raggedright\arraybackslash}p{57pt}|}
+\multicolumn{7}{c}{\fontsize{10}{12}\selectfont TABLE \thetable: Literature survey by team members}\\[4pt]
+\hline
+\B{S. No.} & \B{Roll Number} & \B{Name} & \B{Paper Title} & \B{Tools/ Technology} & \B{Findings} & \B{Citation}\\ \hline
+\endfirsthead
+\hline
+\B{S. No.} & \B{Roll Number} & \B{Name} & \B{Paper Title} & \B{Tools/ Technology} & \B{Findings} & \B{Citation}\\ \hline
+\endhead
+1 & 102303604 & Kunsh Garg & Random forests & Bagged decision trees & Strong on tabular data with little tuning; averaging reduces variance. Used as a comparator. & Breiman [2]\\ \hline
+2 & 102303604 & Kunsh Garg & Greedy function approximation: a gradient boosting machine & Gradient boosting & Sequential trees fit residuals; shrinkage and shallow trees control overfitting. Basis of our final model. & Friedman [3]\\ \hline
+3 & 102303604 & Kunsh Garg & LightGBM: a highly efficient gradient boosting decision tree & Histogram boosting & Binning features into histograms makes boosting fast and handles categorical inputs. & Ke \textit{et al.} [4]\\ \hline
+4 & 102303604 & Kunsh Garg & Scikit-learn: machine learning in Python & Python ML library & Consistent estimator interface allowed all five model families to share one evaluation loop. & Pedregosa \textit{et al.} [5]\\ \hline
+5 & 102303849 & Shubham Goyal & Crop yield prediction using machine learning: a systematic literature review & Review of 50 studies & Temperature, rainfall and soil are key features; most studies lack location level validation. & van Klompenburg \textit{et al.} [6]\\ \hline
+6 & 102303849 & Shubham Goyal & Machine learning in agriculture: a review & Review & ML is used for yield, disease and soil tasks; small datasets limit generalisation. & Liakos \textit{et al.} [7]\\ \hline
+7 & 102303849 & Shubham Goyal & Deep learning in agriculture: a survey & CNNs, survey & Deep models excel on images but need large labelled data; tabular district data suits trees better. & Kamilaris and Prenafeta-\allowbreak Boldú [8]\\ \hline
+8 & 102303849 & Shubham Goyal & A unified approach to interpreting model predictions & SHAP & Additive, consistent feature attributions for any model. Used for the "why this crop" view. & Lundberg and Lee [9]\\ \hline
+9 & 102303851 & Yuvraj Goyal & Crop evapotranspiration: guidelines for computing crop water requirements & FAO-56 method & Crop coefficient curves and daily soil water balance give irrigation need and dates. & Allen \textit{et al.} [1]\\ \hline
+10 & 102303851 & Yuvraj Goyal & SEAS5: the new ECMWF seasonal forecast system & Ensemble climate model & 51 member monthly forecasts up to seven months; skill varies by region and season. & Johnson \textit{et al.} [10]\\ \hline
+11 & 102303851 & Yuvraj Goyal & The ERA5 global reanalysis & Reanalysis & Consistent hourly weather since 1940; source of our recent climate normals. & Hersbach \textit{et al.} [11]\\ \hline
+12 & 102303851 & Yuvraj Goyal & Climate trends and global crop production since 1980 & Panel regression & Warming has reduced wheat and maize yields; trends must be separated from weather effects. & Lobell \textit{et al.} [12]\\ \hline
+13 & 102315168 & Aagam Jain & Sentinel-2: ESA's optical high-resolution mission & Optical satellite & 10 m bands every five days, free; suitable for field level vegetation checks. & Drusch \textit{et al.} [13]\\ \hline
+14 & 102315168 & Aagam Jain & Red and photographic infrared linear combinations for monitoring vegetation & NDVI & NDVI tracks green biomass; thresholds separate bare soil, young and full crop. & Tucker [14]\\ \hline
+15 & 102315168 & Aagam Jain & SoilGrids 2.0: producing soil information for the globe with quantified spatial uncertainty & Digital soil mapping & Global soil properties with uncertainty; topsoil pH, texture and carbon used as features. & Poggio \textit{et al.} [15]\\ \hline
+16 & 102315168 & Aagam Jain & Satellite-based estimates of groundwater depletion in India & GRACE gravimetry & About 4 cm per year water loss over northwest India; motivates water-aware advice. & Rodell \textit{et al.} [16]\\ \hline
+17 & 102315016 & Abhiveer Kansal & Retrieval-\allowbreak augmented generation for knowledge-\allowbreak intensive NLP tasks & RAG & Supplying retrieved documents at answer time improves factual accuracy. Basis of our PAU grounding. & Lewis \textit{et al.} [17]\\ \hline
+18 & 102315016 & Abhiveer Kansal & Survey of hallucination in natural language generation & LLM evaluation & Fluent but false output is common; grounding and verification are needed. & Ji \textit{et al.} [18]\\ \hline
+19 & 102315016 & Abhiveer Kansal & Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure & Blocked CV & Random splits leak information in structured data; hold out whole blocks. Basis of district folds. & Roberts \textit{et al.} [19]\\ \hline
+20 & 102315016 & Abhiveer Kansal & Advantages of the mean absolute error over the root mean square error & Error metrics & Absolute error is a clearer measure of average performance. Used for yield scoring. & Willmott and Matsuura [20]\\ \hline
+\end{longtable}
+\end{singlespace}
+
+\subsect{2.1.2 Research Gaps of Existing Literature}
+The survey confirmed the gaps listed in Section 1.3. First, evaluation is usually done on random splits, so reported accuracy says little about a new village or district [6][19]. Second, studies predict either suitability or yield but rarely combine them with cost, price and water into a decision. Third, seasonal forecasts [10] are freely available but are not used in crop choice, and where weather is used its effect on irrigated yields is assumed rather than tested. Fourth, water requirement methods [1] exist but are not connected to recommendations, even in a state facing severe groundwater loss [16]. Fifth, language models can explain advice in any language, but without grounding in local guidance they can be wrong in ways that matter [18]. Sixth, the farmer's own language and literacy are rarely considered in system design.
+
+\subsect{2.1.3 Detailed Problem Analysis}
+We broke the problem into the questions a farmer actually asks and checked what each needs.
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+\item \B{"What can I grow here?"} needs the field's climate, soil and water and a model of which crops succeed in such conditions. A field polygon is converted to a centroid and the soil, climate and irrigation features the district model was trained on.
+\item \B{"Can I still sow it now?"} needs the date. PAU publishes optimum, late and very late windows for each crop; we encode them with the yield penalty for late sowing (for wheat, 1.5 quintal per acre per week of delay).
+\item \B{"How much will I get and earn?"} needs a yield estimate with a range, a cost of cultivation and a price. We use the district yield model, the spread of its out-of-fold errors, MSP and official mandi prices.
+\item \B{"How much water, and can I use less?"} needs an FAO-56 water budget from ET$_0$ and rainfall, and a catalogue of methods with published savings.
+\item \B{"What will this season's weather do?"} needs the seasonal forecast and an honest estimate of how much weather moves yield.
+\item \B{"Something is wrong with my crop. What do I do?"} needs the crop's stage, the recent weather, the local guidance and the ability to understand speech and photos, then an answer the farmer can follow by ear.
+\end{enumerate}
+The analysis also showed where the data stops. District statistics cannot tell two neighbouring fields apart, so the system does not claim field level yield accuracy; it presents district grounded estimates with ranges and adds field level context (soil grid, soil tests, NDVI) as supporting evidence.
+
+\subsect{2.1.4 Survey of Tools and Technologies Used}
+Table~\ref{tab:toolsurvey} compares each tool we chose with the alternatives we considered.
+\begin{tbl}
+\tcap{tab:toolsurvey}{Survey of tools and technologies}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.25in}|>{\raggedright\arraybackslash}p{1.35in}|>{\raggedright\arraybackslash}X|}
+\hline
+\B{Need} & \B{Chosen} & \B{Alternatives considered and reason for choice}\\ \hline
+Tabular ML & scikit-learn HistGradientBoosting [4][5] & XGBoost and LightGBM give similar accuracy; scikit-learn avoids extra dependencies and supports categorical crops and missing values natively.\\ \hline
+Explanations & SHAP [9] & Permutation importance gives global ranks only; SHAP gives per-prediction contributions shown to the user.\\ \hline
+Backend & Python 3.12, Flask & FastAPI was considered; Flask was simpler for streaming NDJSON and serving the built frontend.\\ \hline
+Frontend & React 19, Vite, Tailwind CSS & Plain HTML would not support the interactive map and multilingual state cleanly.\\ \hline
+Maps & MapLibre GL with Esri imagery & Google Maps needs a paid key; MapLibre is open source and supports drawing and masking the Punjab boundary.\\ \hline
+Climate data & NASA POWER [30], Open-Meteo (ERA5, forecast, SEAS5) [31] & Direct ECMWF and Copernicus access needs accounts and large downloads; Open-Meteo gives the same data through simple APIs.\\ \hline
+Soil & SoilGrids 2.0 [15], Soil Health Card [32] & Bhuvan soil maps are coarser and not machine readable; Soil Health Card gives real village lab results.\\ \hline
+Prices & Agmarknet 2.0 [33] & data.gov.in daily records were rate limited and incomplete; the official monthly state report gives 72 complete months.\\ \hline
+Language model & Google Gemini 4 Hydrogen [34] & Chosen for native audio and image input, a free tier and long context; it reads voice notes and photos in one call.\\ \hline
+Voice output & ElevenLabs Flash v2.5 and v3 [35] & Browser voices lack natural Hindi and Punjabi; ElevenLabs streams natural Hindi in under a second and supports Punjabi.\\ \hline
+Storage & SQLite & PostgreSQL is unnecessary at this scale; SQLite needs no server and keeps the deployment simple.\\ \hline
+Testing & pytest & Standard for Python; fixtures isolate the database and replace Gemini with a fake client.\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\subsect{2.1.5 Summary}
+Earlier work gives us proven parts: gradient boosting for tabular prediction [3][4], FAO-56 for water [1], SEAS5 and ERA5 for weather [10][11], Sentinel-2 and SoilGrids for the field [13][15], and retrieval grounding for language models [17]. Our work builds on these but differs in four ways. We validate on unseen districts against baselines rather than on random splits. We combine suitability, yield, profit, water and the date into one decision. We test whether the seasonal forecast helps before letting it change yield. And we extend the decision into the season with a grounded, voice first assistant that speaks the farmer's language.
+
+\sect{2.3 Software Requirements Specification}
+\subsect{2.3.1 Introduction}
+\subsubsect{2.3.1.1 Purpose}
+This specification describes the functional and non-functional requirements of AgriSense, a web based decision support system for crop planning and in-season advice for farmers in Punjab. It is the reference for the design in Chapter 4 and the tests in Section 5.4.
+
+\subsubsect{2.3.1.2 Intended Audience and Reading Suggestions}
+The document is meant for the project mentor and evaluation panel, the development team, and anyone who will extend the system, such as an agricultural extension organisation. Readers interested in the product should read Sections 2.2.2 and 2.2.3; developers should read all sections together with Chapter 4.
+
+\subsubsect{2.3.1.3 Project Scope}
+AgriSense lets a user mark a field in Punjab, receive a ranked list of suitable crops with yield, profit, water and a dated plan, explore alternative crops on part of the field, save the field with a sowing date, and ask questions about the sown crop by voice, photo or text in Punjabi, Hindi or English. Field trials, hardware control and services outside Punjab are not in scope.
+
+\subsect{2.3.2 Overall Description}
+\subsubsect{2.3.2.1 Product Perspective}
+AgriSense is a self-contained application made of a React single page interface, a Flask API, a SQLite database, trained model files and a set of cached connectors to public data services (Open-Meteo, NASA POWER, SoilGrids, Sentinel-2 tiles, data.gov.in, Nominatim) and two AI services (Gemini for answers, ElevenLabs for speech). It replaces nothing the farmer uses today; it adds a field specific layer on top of PAU guidance and public data.
+
+\subsubsect{2.3.2.2 Product Features}
+Table~\ref{tab:features} lists the functional requirements of the system.
+\begin{tbl}
+\tcap{tab:features}{Functional requirements}
+\noindent\begin{tabularx}{\textwidth}{|c|>{\raggedright\arraybackslash}p{1.45in}|X|}
+\hline
+\B{ID} & \B{Feature} & \B{Requirement}\\ \hline
+F1 & Field capture & The user can search a village, use the phone location, or draw a field on satellite imagery. Fields outside Punjab or larger than 200 acres are refused with a message.\\ \hline
+F2 & Automatic inputs & Season and water source are filled in automatically from the date and the district irrigation share; the user can change them.\\ \hline
+F3 & Field analysis & The system reads place, soil, climate, forecast, NDVI and Soil Health Card data and streams progress to the screen.\\ \hline
+F4 & Crop ranking & The system ranks crops by the chosen goal (balanced, profit, water, low cost) and shows the top five as cards the user can open.\\ \hline
+F5 & Crop details & For the chosen crop: yield range, profit at MSP, irrigations, sowing status for today, forecast effects and warnings, water-saving methods, a dated season plan and nearby soil test results.\\ \hline
+F6 & Twelve month plan & A rotation for the next twelve months built from crops whose sowing windows can still be met.\\ \hline
+F7 & Alternatives & Alternative crops with climate twins, FAO attainable yield, official price history, and good year and bad year profit for a chosen share of the field.\\ \hline
+F8 & Accounts & Registration and login with phone number and a 4 to 6 digit PIN; saved fields; history of advice.\\ \hline
+F9 & Crop diary & A saved field with a recorded crop and sowing date shows the day count, stage, days to harvest, next tasks and weather alerts.\\ \hline
+F10 & Ask (assistant) & On a field with a sowing date, the user asks by voice, photo or text; the answer appears in a saved chat in simple language.\\ \hline
+F11 & Spoken answers & A question asked by voice is answered by voice automatically; any answer can be played with a Listen button.\\ \hline
+F12 & Languages & All farmer facing text in Punjabi, Hindi and English.\\ \hline
+F13 & Reports & Share on WhatsApp and print a field report.\\ \hline
+F14 & Model card & A Lab page showing the data, baselines, validation results and experiments.\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\subsect{2.3.3 External Interface Requirements}
+\subsubsect{2.3.3.1 User Interfaces}
+The interface is map first. The landing page shows a globe that flies to Punjab; a guide card explains the three steps in the chosen language with a Listen button. Results open in a side panel on desktop and a bottom sheet on phones, with a Simple view (one crop, three large numbers) and a Detailed view for examiners. The crop diary has two tabs, My crop and Ask. The Ask tab is a chat with a large microphone button, suggested questions and answer cards with a play button. All touch targets are at least 44 pixels, and Gurmukhi and Devanagari text uses Noto fonts.
+
+\subsubsect{2.3.3.2 Hardware Interfaces}
+No special hardware is needed. The client needs a smartphone or computer with a modern browser; the microphone and camera are used through the browser's media APIs when the user asks by voice or photo. The phone's location service is used only when the user taps "Use my location". The server runs on any machine with Python 3.12 and about 2 GB of memory.
+
+\subsubsect{2.3.3.3 Software Interfaces}
+The system depends on the outside services in Table~\ref{tab:swinterfaces}.
+\begin{tbl}
+\tcap{tab:swinterfaces}{External software interfaces}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.6in}|X|}
+\hline
+\B{Service} & \B{Use}\\ \hline
+Open-Meteo forecast, archive and seasonal APIs [31] & 7 day forecast, ERA5 climate normals, ECMWF SEAS5 monthly anomalies, daily temperature extremes.\\ \hline
+NASA POWER [30] & 30 year monthly climatology at the field, the same source used for training.\\ \hline
+SoilGrids 2.0 (ISRIC) [15] & Topsoil pH, organic carbon, nitrogen, clay, sand, silt, CEC and bulk density read from cloud optimised rasters.\\ \hline
+Sentinel-2 [13] & NDVI time series for the field from public imagery.\\ \hline
+Nominatim (OpenStreetMap) & Place search and reverse geocoding, bounded to Punjab.\\ \hline
+data.gov.in (Agmarknet) & Daily mandi prices for the price line.\\ \hline
+Google Gemini API [34] & Answers to farmer questions from text, audio and images with a JSON schema.\\ \hline
+ElevenLabs API [35] & Streaming text to speech for spoken answers.\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\subsect{2.3.4 Other Non-functional Requirements}
+\subsubsect{2.3.4.1 Performance Requirements}
+A field analysis should complete within 15 seconds on a 4G connection and within about 5 seconds when the data sources are cached. A typed or spoken question should be answered within 15 seconds, and a spoken answer should start playing within 1 second of the written answer for Hindi. The interface should load in under 3 seconds on a mid range phone and remain usable at a 375 pixel wide screen.
+
+\subsubsect{2.3.4.2 Safety Requirements}
+Advice must never put a farmer or the crop at risk. Pesticide and fertiliser products and doses are given only when they appear in the PAU Package of Practices; anything else is marked as general advice to confirm with the KVK. Banned or home mixed chemicals are never suggested. A question that suggests pesticide poisoning is answered first with "stop, wash, call 108 or go to hospital". Every recommendation shows its basis and a note to confirm with the KVK or PAU before sowing.
+
+\subsubsect{2.3.4.3 Security Requirements}
+PINs are stored as salted scrypt hashes; five wrong PINs lock the number for ten minutes. Sessions use signed tokens that expire after thirty days and are rejected if the account no longer exists. Every database query is scoped to the logged in user, so one farmer can never read another's fields or chat. Audio links for spoken answers are signed. API keys live only in a local environment file that is excluded from version control. All location based routes refuse coordinates outside Punjab.
+
+\sect{2.4 Cost Analysis}
+The project was built with free and open tools and public data. Table~\ref{tab:cost} lists the costs of development and an estimate for running a pilot.
+\begin{tbl}
+\tcap{tab:cost}{Cost analysis}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.7in}|>{\raggedright\arraybackslash}X|>{\raggedleft\arraybackslash}p{1.05in}|}
+\hline
+\B{Item} & \B{Basis} & \B{Cost (Rs.)}\\ \hline
+Development hardware & Team members' own laptops & 0\\ \hline
+Software and libraries & Python, Flask, React, scikit-learn, MapLibre and TinyTeX are open source & 0\\ \hline
+Data & APY, ICRISAT, NASA POWER, SoilGrids, Open-Meteo, Agmarknet, Soil Health Card and PAU documents are free public sources & 0\\ \hline
+Language model & Gemini API free tier during development and evaluation & 0\\ \hline
+Voice output & ElevenLabs subscription for the demonstration period & about 450 per month\\ \hline
+Pilot hosting (estimate) & One small cloud virtual machine with 2 GB memory and a domain name & about 1,000 per month\\ \hline
+Paid AI at pilot scale (estimate) & Billed per token on a paid Gemini tier; measured use is about 23,000 input and 2,000 output tokens per question, plus one cached voice clip of about 300 characters per answer & pay per use\\ \hline
+\end{tabularx}
+\end{tbl}
+The dominant running cost at scale is the assistant. Caching of data sources and spoken answers, short spoken summaries and the per user rate limit keep it predictable.
+
+\sect{2.5 Risk Analysis}
+Table~\ref{tab:risk} lists the main risks with their likelihood, impact and mitigation.
+\begin{tbl}
+\tcap{tab:risk}{Risk analysis}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.45in}|c|c|X|}
+\hline
+\B{Risk} & \B{Likelihood} & \B{Impact} & \B{Mitigation}\\ \hline
+A public data service is down or slow & Medium & High & Disk cache for every connector; the last good response is served with a "stale since" note.\\ \hline
+AI gives a wrong or unsafe answer & Medium & High & Grounding in the field facts and the crop's PAU chapter; doses only from PAU; JSON schema; safety rules; doses spot checked against PAU pages; KVK note on every answer.\\ \hline
+Free tier rate limits reached & Medium & Medium & Per user limits of 5 questions per minute and 60 per day; clear "try again in a minute" message.\\ \hline
+Model overstates confidence & Low & High & Grouped validation, baselines, calibration check (ECE 0.006), yield ranges from out-of-fold errors.\\ \hline
+Seasonal forecast misleads & Medium & Medium & Forecast effect on yield calibrated and set to zero where it has no skill; used mainly for water and risk warnings.\\ \hline
+Farmer enters a wrong sowing date & Medium & Low & Date limited to the last 13 months; the satellite note prompts a check; the date can be changed with "New sowing".\\ \hline
+Personal data exposure & Low & High & Minimal data, hashed PINs, signed tokens, per user scoping, secrets outside source control.\\ \hline
+Cost growth of AI services & Low & Medium & Cached voice clips, rate limits, short spoken summaries, a model choice that can be changed by configuration.\\ \hline
+\end{tabularx}
+\end{tbl}

@@ -1,0 +1,250 @@
+%================== CHAPTER 3 : METHODOLOGY ADOPTED ==================
+\chapterpage{3 -METHODOLOGY ADOPTED}{METHODOLOGY ADOPTED}
+\vspace{-14pt}
+\tikzset{
+  box/.style={draw, rounded corners=3pt, align=center, font=\fontsize{9}{10.5}\selectfont, inner sep=4pt, fill=white},
+  inbox/.style={box, fill=green!6},
+  procbox/.style={box, fill=blue!5},
+  outbox/.style={box, fill=orange!8},
+  aibox/.style={box, fill=violet!6},
+  arr/.style={-{Stealth[length=2.2mm]}, thick},
+  lbl/.style={font=\fontsize{8}{9}\selectfont, midway, fill=white, inner sep=1pt}
+}
+\sect{3.1 Investigative Techniques}
+\B{Investigative technique involved: EXPERIMENTAL.}
+
+AgriSense is an experimental project. Its central claims are hypotheses that we tested with controlled comparisons rather than assumed. The first hypothesis was that the climate, soil and irrigation of a location predict which crops are established practice there and what yield they reach. We tested it against two control conditions, the national and the same state prevalence of each crop, which use no information about the location beyond its state. The second hypothesis was that the seasonal weather forecast improves yield prediction. We tested it against a normal year control. In both experiments the independent variables are the agro-climatic inputs (twelve climate features, eight soil features and the irrigated share) and the dependent variables are the establishment label and the yield. Every result is measured on districts or years that the model never saw, which is the experimental equivalent of testing on a fresh sample. This is why the experimental technique fits our project better than the descriptive or comparative ones: the work is organised around hypotheses, control groups and measured outcomes, and several design decisions were reversed when the measurements did not support them.
+
+The method had five stages. In the first stage we assembled the data with full provenance: every file is downloaded by a script from its official source, so that every number can be regenerated. In the second stage we defined the controls and the evaluation protocol before training any model. The protocol uses grouped cross-validation by district [19], so that no district appears in both the training and the test set, and reports ranking quality (precision at three, top-1) along with probability quality (ROC AUC, average precision, calibration).
+
+In the third stage we ran the model experiment. Five model families were trained under identical folds, with hyperparameters chosen inside each training fold only (nested cross-validation), and compared with the controls. We also ran an ablation experiment, removing groups of features to measure what each contributes, and a time transfer experiment, training on 2012 to 2018 and testing on 2018 to 2024.
+
+In the fourth stage we ran the forecast experiment. A separate model was trained to predict the yield anomaly of a district and crop from that season's weather anomalies, using 94,385 district, crop and year records from 1997 to 2023. It was tested forward in time, on left out years and on left out districts. Because the measured skill for irrigated Punjab crops was close to zero, the forecast's effect on yield was calibrated down, to zero for wheat, and its use was moved to water and risk advice.
+
+In the fifth stage we tested the complete system: unit and integration tests for every rule and route, end to end checks in the browser on desktop and phone, and a manual check of every pesticide dose given by the assistant against the PAU text.
+
+\sect{3.2 Proposed Solution}
+The proposed solution is a pipeline that turns a field outline into a decision and then supports the farmer through the season. Figure~\ref{fig:block} shows its blocks.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}
+\tikzset{bw/.style={text width=33mm, minimum height=21mm}}
+\node[inbox, bw] (in) at (0,0) {\B{Farmer input}\\field polygon on the map, today's date, goal, language};
+\node[procbox, bw] (reader) at (4.7,0) {\B{Field reader}\\place, soil, 30 year climate, 7 day and 6 month forecast, NDVI, Soil Health Card};
+\node[procbox, bw] (model) at (9.4,0) {\B{District model}\\gradient boosting: suitability and yield, SHAP reasons};
+\node[procbox, bw] (planner) at (9.4,-3.2) {\B{Planner}\\PAU sowing window for today, forecast effect, FAO-56 water, MSP economics};
+\node[outbox, bw] (out) at (4.7,-3.2) {\B{Advice}\\top five crops, yield, profit, water, season and 12 month plan};
+\node[procbox, bw] (alt) at (0,-3.2) {\B{Alternatives}\\climate twins, FAO GAEZ, Agmarknet prices, part of field split};
+\node[inbox, bw] (save) at (0,-6.4) {\B{Save field}\\with the crop and the sowing date};
+\node[outbox, bw] (diary) at (4.7,-6.4) {\B{Crop diary}\\day count, stage, next tasks, alerts, saved chat};
+\node[aibox, bw] (ai) at (9.4,-6.4) {\B{Kisan Sahayak}\\Gemini answers voice, photo, text from field facts and PAU; ElevenLabs voice};
+\draw[arr] (in) -- (reader);
+\draw[arr] (reader) -- (model);
+\draw[arr] (model) -- (planner);
+\draw[arr] (planner) -- (out);
+\draw[arr] (out) -- (alt);
+\draw[arr] (out.south) -- ++(0,-0.55) -| (save.north);
+\draw[arr] (save) -- (diary);
+\draw[arr] (diary) -- (ai);
+\draw[arr, dashed] (planner.south) -- node[lbl, right] {field facts} (ai.north);
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-6pt}\fcap{fig:block}{Block diagram of the proposed solution}
+\end{minipage}\par\vspace{8pt}
+
+\subh{3.2.1 Field analysis pipeline}
+When the farmer taps "Check my field", the server starts every data request at once and streams each result to the screen as it arrives, so the farmer sees progress rather than a blank wait. Each connector keeps a disk copy of its last good answer. If a public service fails, the old answer is used and marked with the date it was fetched (Algorithm~\ref{alg:pipeline}).
+
+\begin{algorithm}[H]
+\caption{Streaming field analysis with cached connectors}\label{alg:pipeline}
+\begin{algorithmic}[1]
+\Require field polygon $G$, season $s$, irrigation $r$, goal $o$
+\Ensure stream of stage events, then the ranked plan
+\If{$G$ is outside the Punjab boundary \textbf{or} area$(G) > 200$ acres} \State \Return error message \EndIf
+\State $c \gets$ centroid$(G)$
+\State start in parallel: place$(c)$, soil$(c)$, climate normals$(c)$, POWER climatology$(c)$, forecast$(c)$, seasonal outlook$(c)$, NDVI$(G)$, Soil Health Card$(c)$
+\ForAll{request $q$ as it completes}
+  \State $v \gets$ result of $q$
+  \If{$q$ failed \textbf{and} a cached value exists} \State $v \gets$ cached value, marked stale since its date \EndIf
+  \State cache $v$ on disk; emit event($q$, done, $v$, elapsed time)
+\EndFor
+\State $P \gets$ \Call{RankCrops}{$c, s, r, o$, today, outlook} \Comment{Algorithm~\ref{alg:rank}}
+\State emit event(model, done, $P$)
+\end{algorithmic}
+\end{algorithm}
+
+\subh{3.2.2 Model selection by nested grouped cross-validation}
+To pick the learning algorithm fairly, every model family was tuned and scored under the same rules (Algorithm~\ref{alg:nested}). The outer loop holds out one fifth of the districts for testing. The inner loop chooses hyperparameters using only the training districts, so the test districts never influence a setting. The classification task is "is this crop established in this district" and is scored by average precision; the regression task is the median yield and is scored by median absolute percentage error, following Willmott and Matsuura [20].
+
+\begin{algorithm}[H]
+\caption{Nested grouped cross-validation for model selection}\label{alg:nested}
+\begin{algorithmic}[1]
+\Require data $D$ of district and crop rows, model families $M$ with grids $H_m$
+\Ensure out-of-district predictions and chosen settings for each family
+\State split districts of $D$ into 5 groups $\{T_1,\dots,T_5\}$ \Comment{GroupKFold by district}
+\ForAll{model family $m \in M$}
+  \For{$k = 1$ \textbf{to} $5$}
+    \State $A \gets D \setminus T_k$ \Comment{training districts}
+    \State split districts of $A$ into 3 inner groups
+    \ForAll{setting $h \in H_m$}
+      \State score$(h) \gets$ mean inner validation score of $m(h)$ over the 3 inner splits
+    \EndFor
+    \State $h^* \gets \arg\max_h$ score$(h)$
+    \State fit $m(h^*)$ on $A$; predict $T_k$; store predictions and $h^*$
+  \EndFor
+  \State report ROC AUC, AP, P@3, top-1 (or median error) over all out-of-district predictions
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+The search space for each family is listed in Table~\ref{tab:hpspace}, the settings chosen in each outer fold in Table~\ref{tab:hpchosen}, and the full gradient boosting grid in Table~\ref{tab:hpgrid}. Tables~\ref{tab:clfcompare} and \ref{tab:regcompare} give the final comparison on unseen districts.
+
+\input{chapters/gen_ml}
+
+For suitability, gradient boosting and random forest are tied at the top with an average precision of 0.883, and both are far ahead of the national baseline (0.581) and logistic regression (0.639). Gradient boosting has the best ROC AUC (0.940) and precision at three (0.934). We kept gradient boosting for the served model because it handles missing values and the crop category natively, is several times faster to train and to serve than a 300 tree forest, and gives the same accuracy. The served model adds the same state prior as an input; it gives a slightly higher Punjab precision at three (0.981) at a small cost elsewhere, which matters because Punjab is where the application is used.
+
+For yield the picture is different and we report it as it is. None of the agro-climate models beats the simple same-state median, which has a median error of 14.3 percent across India and 5.1 percent in Punjab. District yields depend heavily on irrigation infrastructure, seed and management practices that are shared within a state and are not visible in climate and soil. The served yield model therefore takes the state median as an input; with it the median error falls to 14.5 percent overall and 8.0 percent in Punjab, and the yield is always shown as a range taken from the spread of the out-of-fold errors.
+
+\subh{3.2.3 Crop ranking}
+The planner turns model outputs into a ranked list for the farmer's goal (Algorithm~\ref{alg:rank}). Suitability combines "does the land suit it" (agro-climate model) with "is it common here" (model with state prior). Profit is compared per month of land use so that an eleven month sugarcane crop is not compared with a four month crop as if they were equal. Each component is scaled between the worst and best candidate, and the goal decides the weights: balanced uses 0.40 suitability, 0.30 profit and 0.30 water; the profit goal uses 0.30 and 0.70; the water goal uses 0.30, 0.20 and 0.50; the low cost goal uses 0.30 suitability, 0.20 profit and 0.50 cost.
+
+\begin{algorithm}[H]
+\caption{Date aware crop ranking (RankCrops)}\label{alg:rank}
+\begin{algorithmic}[1]
+\Require location $c$, season $s$, irrigation $r$, goal $o$, date $t$, seasonal outlook $F$
+\Ensure crops sorted for the farmer
+\ForAll{crop $k$ of season $s$}
+  \State $(p_{land}, p_{local}, \hat y, y_{lo}, y_{hi}) \gets$ district model$(c, r, k)$
+  \State $w \gets$ \Call{SowingStatus}{$k, t$} \Comment{Algorithm~\ref{alg:sow}}
+  \State $e \gets$ calibrated forecast effect$(k, F)$ \Comment{zero for Punjab wheat}
+  \State $\hat y \gets \hat y \cdot (1+e) - w.\text{penalty}$ \Comment{PAU late sowing loss}
+  \State $W \gets$ \Call{WaterBudget}{$k$, ET$_0$, rain, $w$.date} \Comment{Algorithm~\ref{alg:water}}
+  \State profit $\gets$ MSP $\cdot\,\hat y -$ cost of cultivation
+  \State suit$_k \gets 0.6\,p_{land} + 0.4\,p_{local}$
+\EndFor
+\State scale profit per month, irrigation (inverted) and cost (inverted) to $[0,1]$ across candidates
+\State score$_k \gets \sum_j$ weight$_j(o) \cdot$ component$_{j,k}$
+\State \Return crops sorted by (window missed last, then score descending)
+\end{algorithmic}
+\end{algorithm}
+
+\subh{3.2.4 Sowing window status for today's date}
+PAU publishes an optimum window, and for some crops a late and a very late window with their own varieties. The planner finds the window that applies to today and labels it (Algorithm~\ref{alg:sow}). For wheat, PAU reports a loss of about 1.5 quintal per acre for each week of delay after the optimum window, and this loss is applied to the expected yield.
+
+\begin{algorithm}[H]
+\caption{Sowing window status (SowingStatus)}\label{alg:sow}
+\begin{algorithmic}[1]
+\Require crop $k$, date $t$
+\Ensure status, sowing date, deadline, varieties, yield penalty
+\ForAll{PAU window $w$ of $k$, in the previous, current and next year}
+  \If{last day of $w < t$} \State \textbf{continue} \EndIf
+  \If{$t <$ start$(w)$} \State status $\gets$ upcoming; date $\gets$ optimum start
+  \ElsIf{$t \le$ end$(w)$} \State status $\gets$ open; date $\gets t$
+  \ElsIf{$t \le$ late end$(w)$} \State status $\gets$ late; date $\gets t$
+  \Else \State status $\gets$ very late; date $\gets t$ \EndIf
+  \If{status is upcoming \textbf{and} start is more than 240 days away} \State status $\gets$ missed \EndIf
+  \State penalty $\gets$ weeks after optimum end $\times$ PAU loss per week
+  \State keep the first window that is sowable now, else the earliest one ahead
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+\subh{3.2.5 FAO-56 water budget}
+Water need follows FAO-56 [1]. A daily crop coefficient curve is built from the four growth stages; daily crop evapotranspiration is the coefficient times the monthly ET$_0$ spread over the days; effective rain uses the USDA-SCS formula that FAO CROPWAT uses by default. An irrigation is scheduled whenever the soil water deficit reaches about 75 mm, or on the days PAU fixes for wheat, and none in the last 15 days before harvest (Algorithm~\ref{alg:water}).
+
+\begin{algorithm}[H]
+\caption{FAO-56 daily water budget (WaterBudget)}\label{alg:water}
+\begin{algorithmic}[1]
+\Require crop $k$ with $(K_{c,ini}, K_{c,mid}, K_{c,end})$ and stage lengths $(a,b,c,d)$, monthly ET$_0$ and rain, sowing date
+\Ensure irrigation need (mm), irrigation days
+\State $K_c[\cdot] \gets$ $a$ days at $K_{c,ini}$, linear rise over $b$ days, $c$ days at $K_{c,mid}$, linear fall over $d$ days
+\State deficit $\gets 0$; ETc $\gets 0$; Peff $\gets 0$
+\For{day $i = 1$ \textbf{to} $a+b+c+d$}
+  \State $m \gets$ month of day $i$
+  \State $e \gets K_c[i]\cdot$ ET$_0[m]$ / days$(m)$; \quad $p \gets$ effrain$($rain$[m])$ / days$(m)$
+  \State ETc $\gets$ ETc $+ e$; \quad Peff $\gets$ Peff $+ p$; \quad deficit $\gets \max(0, \text{deficit} + e - p)$
+  \If{$i$ is a PAU fixed irrigation day \textbf{or} (deficit $\ge 75$ mm \textbf{and} $i <$ harvest $-15$)}
+    \State record irrigation on day $i$; deficit $\gets 0$
+  \EndIf
+\EndFor
+\State \Return $\max(0, \text{ETc} - \text{Peff})$, irrigation days
+\end{algorithmic}
+\end{algorithm}
+
+\sect{3.3 Work Breakdown Structure}
+The work was divided into eight packages (Figure~\ref{fig:wbs}). Table~\ref{tab:wbs} lists the main tasks and owners.
+
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  wb/.style={draw, rounded corners=2pt, fill=green!6, font=\fontsize{8}{9.5}\selectfont, align=center, text width=24mm, minimum height=9mm},
+  wt/.style={font=\fontsize{7.5}{9}\selectfont, align=left, text width=24mm, anchor=north}]
+\node[draw, rounded corners=2pt, fill=blue!8, font=\bfseries\fontsize{9}{10}\selectfont] (root) at (4.725,0) {AgriSense};
+\draw[thick] (root.south) -- (4.725,-4.0);
+\draw[thick] (0,-0.75) -- (9.45,-0.75);
+\draw[thick] (0,-4.0) -- (9.45,-4.0);
+\foreach \i/\name/\items in {
+  0/{1. Data foundation}/{APY, ICRISAT\\POWER, SoilGrids\\SHC, GADM\\Agmarknet},
+  1/{2. Models}/{district model\\forecast model\\nested comparison},
+  2/{3. Agronomy}/{PAU windows\\FAO-56 water\\fertiliser plans},
+  3/{4. Alternatives}/{climate twins\\GAEZ yields\\price statistics}} {
+  \node[wb] (w\i) at (\i*3.15,-1.5) {\name};
+  \node[wt] at (\i*3.15,-2.05) {\items};
+  \draw[thick] (\i*3.15,-0.75) -- (w\i.north);
+}
+\foreach \i/\name/\items in {
+  0/{5. Backend API}/{Flask routes\\cache, accounts\\geolock},
+  1/{6. Frontend}/{map, results\\diary, languages\\phone layout},
+  2/{7. Assistant}/{Gemini grounding\\voice and photo\\ElevenLabs voice},
+  3/{8. Testing and docs}/{60 tests\\report, poster\\video}} {
+  \node[wb] (v\i) at (\i*3.15,-4.75) {\name};
+  \node[wt] at (\i*3.15,-5.3) {\items};
+  \draw[thick] (\i*3.15,-4.0) -- (v\i.north);
+}
+\end{tikzpicture}
+\end{adjustbox}
+\end{center}
+\vspace{-4pt}\fcap{fig:wbs}{Work breakdown structure}
+\end{minipage}\par\vspace{8pt}
+
+\begin{tbl}
+\tcap{tab:wbs}{Work packages and owners}
+\noindent\begin{tabularx}{\textwidth}{|c|>{\raggedright\arraybackslash}p{1.35in}|X|>{\raggedright\arraybackslash}p{1.05in}|}
+\hline
+\B{WP} & \B{Package} & \B{Main tasks} & \B{Owner}\\ \hline
+1 & Data foundation & Scripts to fetch APY, ICRISAT, NASA POWER, SoilGrids, Soil Health Card, GADM boundaries and Agmarknet prices; provenance and caching & Aagam Jain\\ \hline
+2 & Models & District model, forecast anomaly model, nested comparison, SHAP, calibration, ablation & Kunsh Garg\\ \hline
+3 & Agronomy & PAU sowing windows and fertiliser steps, FAO-56 water budget, water-saving catalogue & Yuvraj Goyal\\ \hline
+4 & Alternatives & Climate twins, GAEZ attainable yields, price statistics, part of field economics & Abhiveer Kansal\\ \hline
+5 & Backend API & Flask routes, streaming analysis, disk cache, accounts, Punjab geolock & Shubham Goyal\\ \hline
+6 & Frontend & Map, results views, crop picker, crop diary, Punjabi and Hindi text, phone layout & Shubham Goyal, Yuvraj Goyal\\ \hline
+7 & Assistant & Gemini grounding with PAU pages, voice and photo input, ElevenLabs speech, chat storage & Kunsh Garg, Shubham Goyal\\ \hline
+8 & Testing and documentation & 60 automated tests, browser checks, report, poster and video & All members\\ \hline
+\end{tabularx}
+\end{tbl}
+
+\sect{3.4 Tools and Technologies Used}
+Table~\ref{tab:tools} lists the tools and technologies used in each layer of the system.
+\begin{tbl}
+\tcap{tab:tools}{Tools and technologies}
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.3in}|>{\raggedright\arraybackslash}p{1.75in}|X|}
+\hline
+\B{Layer} & \B{Tool} & \B{Use}\\ \hline
+Language & Python 3.12, JavaScript (ES2023) & Backend, data and models; frontend\\ \hline
+Machine learning & scikit-learn 1.x, NumPy, pandas, SHAP & Models, nested cross-validation, explanations\\ \hline
+Geospatial & rasterio, pyproj, shapely, Turf.js & Reading soil rasters, projections, boundary checks, field area\\ \hline
+Backend & Flask, flask-cors, httpx, itsdangerous, werkzeug & API, streaming responses, outbound requests, signed tokens, PIN hashing\\ \hline
+Database & SQLite & Users, fields, plantings, analyses, questions\\ \hline
+Frontend & React 19, Vite, Tailwind CSS, Framer Motion & Single page interface and animation\\ \hline
+Maps & MapLibre GL, Esri World Imagery tiles & Satellite map, drawing, Punjab mask\\ \hline
+AI services & Google Gemini API (gemini-4-hydrogen), ElevenLabs API & Answers from voice, photo and text; spoken answers\\ \hline
+Data services & Open-Meteo, NASA POWER, ISRIC SoilGrids, Nominatim, data.gov.in, Agmarknet 2.0 & Live inputs and prices\\ \hline
+Testing & pytest, Playwright & Unit and integration tests; browser checks and screenshots\\ \hline
+Documents & LaTeX (TinyTeX), matplotlib & This report and its charts\\ \hline
+Version control & Git, GitHub Actions & Source history and a test workflow\\ \hline
+\end{tabularx}
+\end{tbl}
