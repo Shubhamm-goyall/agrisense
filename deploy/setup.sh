@@ -22,7 +22,9 @@ User=agrisense
 WorkingDirectory=/opt/agrisense/backend
 EnvironmentFile=/etc/agrisense.env
 Environment=AGRISENSE_DB=/var/lib/agrisense/agrisense.db AGRISENSE_CACHE=/var/lib/agrisense/cache
-ExecStart=/opt/agrisense/venv/bin/gunicorn --worker-class gthread --threads 8 -w 1 -b 127.0.0.1:5055 --timeout 120 --keep-alive 75 app:app
+# dates (sowing windows, days left, season) follow India time, not the server's UTC clock
+Environment=TZ=Asia/Kolkata
+ExecStart=/opt/agrisense/venv/bin/gunicorn --worker-class gthread --threads 8 -w 1 -b 127.0.0.1:5055 --timeout 120 --keep-alive 75 --max-requests 2000 --max-requests-jitter 200 app:app
 Restart=always
 RestartSec=3
 [Install]
@@ -31,6 +33,13 @@ UNIT
 cat > /etc/caddy/Caddyfile <<CADDY
 $HOST {
     encode gzip
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        X-Content-Type-Options nosniff
+        Referrer-Policy strict-origin-when-cross-origin
+        X-Frame-Options SAMEORIGIN
+        -Server
+    }
     reverse_proxy 127.0.0.1:5055 {
         flush_interval -1
         transport http {

@@ -125,3 +125,29 @@ def test_punjab_geolock(client):
     r = client.post("/api/analyze", json={"geometry": haryana})
     first = r.get_data(as_text=True).splitlines()[0]
     assert '"error"' in first and "Punjab" in first
+
+
+# ---- bad requests get a clear 400, never a server error
+@pytest.mark.parametrize("path,body", [
+    ("/api/analyze", {}),
+    ("/api/analyze", {"geometry": {"type": "Point", "coordinates": [75.8, 30.8]}}),
+    ("/api/plan", {}),
+    ("/api/yearplan", {"lat": "x", "lon": 75}),
+    ("/api/alerts", {}),
+    ("/api/alternatives", {"lat": 95, "lon": 75}),
+    ("/api/prefill", {"lon": 75}),
+])
+def test_bad_input_is_400(client, path, body):
+    r = client.post(path, json=body)
+    assert r.status_code == 400
+    assert r.get_json()["error"]
+
+
+def test_analyze_refuses_huge_outline(client):
+    d = 0.3  # a whole district, far beyond one field
+    geom = {"type": "Polygon", "coordinates": [[[75.5, 30.6], [75.5 + d, 30.6], [75.5 + d, 30.6 + d], [75.5, 30.6 + d], [75.5, 30.6]]]}
+    lines = [l for l in client.post("/api/analyze", json={"geometry": geom}).get_data(as_text=True).splitlines() if l.strip()]
+    import json as _json
+    first = _json.loads(lines[0])
+    assert first["stage"] == "field" and first["status"] == "error" and "acres" in first["data"]["message"]
+    assert len(lines) == 1

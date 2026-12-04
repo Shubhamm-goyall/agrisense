@@ -9,6 +9,15 @@ const FieldDiary = lazy(() => import('./pages/FieldDiary.jsx'))
 import { LangProvider } from './lib/i18n.jsx'
 import { AuthProvider } from './lib/auth.jsx'
 
+// After an update, a page opened earlier may ask for a code file that no longer exists: reload once to pick up the new version.
+window.addEventListener('vite:preloadError', (e) => {
+  if (sessionStorage.getItem('agrisense.reloaded')) return
+  sessionStorage.setItem('agrisense.reloaded', '1')
+  e.preventDefault()
+  window.location.reload()
+})
+window.addEventListener('load', () => setTimeout(() => sessionStorage.removeItem('agrisense.reloaded'), 10000))
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <LangProvider>

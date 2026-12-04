@@ -57,6 +57,43 @@ def bad_request(_e):
 @app.errorhandler(500)
 def server_error(_e):
     return jsonify({"error": "Something went wrong on our side. Please try again."}), 500
+
+
+class BadInput(Exception):
+    """A request that is missing a field or has an impossible value: answered with 400 and a plain message."""
+
+
+@app.errorhandler(BadInput)
+def bad_input(e):
+    return jsonify({"error": str(e)}), 400
+
+
+MAX_FIELD_ACRES = 200  # same limit as the map; also keeps one request from tying up the server
+
+
+def _json() -> dict:
+    b = request.get_json(force=True, silent=True)
+    if not isinstance(b, dict):
+        raise BadInput("The request could not be read.")
+    return b
+
+
+def _latlon(b: dict) -> tuple[float, float]:
+    try:
+        lat, lon = float(b["lat"]), float(b["lon"])
+    except (KeyError, TypeError, ValueError):
+        raise BadInput("A location (lat and lon) is needed.") from None
+    if not (-90 <= lat <= 90 and -180 <= lon <= 180):
+        raise BadInput("That location is not on the map.")
+    return lat, lon
+
+
+def _opts(b: dict, season_default=None) -> tuple[str, str, str]:
+    """Season, water source and goal, with anything unknown replaced by the default."""
+    season = b.get("season") if b.get("season") in weather.SEASONS else (season_default or weather.current_season())
+    irrigation = b.get("irrigation") if b.get("irrigation") in planner.IRRIGATION_RATIO else "assured"
+    objective = b.get("objective") if b.get("objective") in planner.OBJECTIVES else "balanced"
+    return season, irrigation, objective
 POOL = ThreadPoolExecutor(max_workers=12)
 store.init()
 if "pytest" not in sys.modules:  # load SHAP and the models in the background (dev server and gunicorn alike)
@@ -329,10 +366,11 @@ def _outside(lat, lon):
 @app.post("/api/alerts")
 def weather_alerts():
     """Rule-based 7-day weather alerts for a location and crop."""
-    b = request.get_json(force=True)
-    if (bad := _outside(b["lat"], b["lon"])):
+    b = _json()
+    lat, lon = _latlon(b)
+    if (bad := _outside(lat, lon)):
         return bad
-    return jsonify(market.alerts(weather.forecast(float(b["lat"]), float(b["lon"])), b.get("crop"), b.get("season")))
+    return jsonify(market.alerts(weather.forecast(lat, lon), b.get("crop"), b.get("season")))
 
 
 @app.get("/api/search")
@@ -396,11 +434,11 @@ def _plan(lat, lon, state, season, irrigation, objective, normals, place=None, o
 @app.post("/api/analyze")
 def analyze():
     """Field polygon -> NDJSON stream of live analysis stages."""
-    body = request.get_json(force=True)
-    geom = body["geometry"]
-    season = body.get("season") or weather.current_season()
-    irrigation = body.get("irrigation", "assured")
-    objective = body.get("objective", "balanced")
+    body = _json()
+    geom = body.get("geometry")
+    if not isinstance(geom, dict) or geom.get("type") != "Polygon":
+        raise BadInput("Send the field outline as a polygon.")
+    season, irrigation, objective = _opts(body)
 
     def event(stage, status, data=None, ms=None):
         return json.dumps({"stage": stage, "status": status, "data": data, "ms": ms}) + "\n"
@@ -409,8 +447,11 @@ def analyze():
         t0 = time.time()
         try:
             g = geo.field_geometry(geom)
-        except Exception as e:
-            yield event("field", "error", {"message": str(e)})
+        except Exception:
+            yield event("field", "error", {"message": "Field outline is not a valid polygon. Please draw it again."})
+            return
+        if g["area_acre"] > MAX_FIELD_ACRES:
+            yield event("field", "error", {"message": f"That outline is {g['area_acre']:,.0f} acres. Please mark one field (up to {MAX_FIELD_ACRES} acres)."})
             return
         lon, lat = g["centroid"]
         if not region.field_inside(geom):
@@ -479,28 +520,28 @@ def analyze():
 @app.post("/api/plan")
 def replan():
     """Re-plan an analysed field for another season / water source / goal."""
-    b = request.get_json(force=True)
-    lat, lon = float(b["lat"]), float(b["lon"])
+    b = _json()
+    lat, lon = _latlon(b)
     if (bad := _outside(lat, lon)):
         return bad
     normals = weather.climate_normals(lat, lon)
-    place = b.get("place") or {"state": b.get("state")}
-    rec = _plan(lat, lon, _state(place), b.get("season") or weather.current_season(),
-                b.get("irrigation", "assured"), b.get("objective", "balanced"), normals, place, _outlook(lat, lon))
+    place = b.get("place") if isinstance(b.get("place"), dict) else {"state": b.get("state")}
+    season, irrigation, objective = _opts(b)
+    rec = _plan(lat, lon, _state(place), season, irrigation, objective, normals, place, _outlook(lat, lon))
     return jsonify(rec)
 
 
 @app.post("/api/yearplan")
 def yearplan():
     """Dated 12-month rotation for a field from today (PAU sowing windows + model ranking per season)."""
-    b = request.get_json(force=True)
-    lat, lon = float(b["lat"]), float(b["lon"])
+    b = _json()
+    lat, lon = _latlon(b)
     if (bad := _outside(lat, lon)):
         return bad
     normals = weather.climate_normals(lat, lon)
-    place = b.get("place") or {"state": "Punjab"}
-    return jsonify(planner.year_plan(lat, lon, _state(place), b.get("season") or planning_season(),
-                                     b.get("irrigation", "assured"), b.get("objective", "balanced"),
+    place = b.get("place") if isinstance(b.get("place"), dict) else {"state": "Punjab"}
+    season, irrigation, objective = _opts(b, planning_season())
+    return jsonify(planner.year_plan(lat, lon, _state(place), season, irrigation, objective,
                                      [m["et0"] for m in normals["months"]], [m["rain"] for m in normals["months"]],
                                      _outlook(lat, lon), [m["temp"] for m in normals["months"]]))
 
@@ -509,14 +550,14 @@ def yearplan():
 def alternatives_route():
     """Alternatives to wheat/paddy for a field: climate twins, FAO GAEZ suitability, mandi price history, economics."""
     from services import alternatives
-    b = request.get_json(force=True)
-    lat, lon = float(b["lat"]), float(b["lon"])
+    b = _json()
+    lat, lon = _latlon(b)
     if (bad := _outside(lat, lon)):
         return bad
     normals = weather.climate_normals(lat, lon)
-    place = b.get("place") or {"state": "Punjab"}
-    return jsonify(alternatives.build(round(lat, 4), round(lon, 4), _state(place), b.get("irrigation", "assured"),
-                                      b.get("objective", "balanced"),
+    place = b.get("place") if isinstance(b.get("place"), dict) else {"state": "Punjab"}
+    _, irrigation, objective = _opts(b)
+    return jsonify(alternatives.build(round(lat, 4), round(lon, 4), _state(place), irrigation, objective,
                                       json.dumps({k: place.get(k) for k in ("district", "village", "state")}, sort_keys=True),
                                       tuple(m["et0"] for m in normals["months"]), tuple(m["rain"] for m in normals["months"]),
                                       tuple(m["temp"] for m in normals["months"]), alternatives.prices_version()))
@@ -538,8 +579,8 @@ def planning_season(today=None) -> str:
 def prefill():
     """Auto-detect the farmer's inputs for a field point: planning season and water source (district irrigated share)."""
     import math
-    b = request.get_json(force=True)
-    lat, lon = float(b["lat"]), float(b["lon"])
+    b = _json()
+    lat, lon = _latlon(b)
     if (bad := _outside(lat, lon)):
         return bad
 
