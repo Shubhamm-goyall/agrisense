@@ -98,10 +98,13 @@ export default function Toolbar(p) {
   const locate = () => {
     if (!navigator.geolocation || !window.isSecureContext) { p.onNotice('locUnavailable'); return }
     setLocating(true)
-    navigator.geolocation.getCurrentPosition(
-      (pos) => { setLocating(false); p.onPlace({ lat: pos.coords.latitude, lon: pos.coords.longitude, mine: true }) },
-      (err) => { setLocating(false); p.onNotice(err.code === 1 ? 'locDenied' : 'locFailed') },
-      { enableHighAccuracy: true, timeout: 15000, maximumAge: 60000 })
+    const found = (pos) => { setLocating(false); p.onPlace({ lat: pos.coords.latitude, lon: pos.coords.longitude, mine: true }) }
+    const failed = (err) => { setLocating(false); p.onNotice(err.code === 1 ? 'locDenied' : 'locFailed') }
+    // GPS first; laptops have no GPS and can time out, so try once more with Wi-Fi positioning
+    navigator.geolocation.getCurrentPosition(found,
+      (err) => err.code === 1 ? failed(err)
+        : navigator.geolocation.getCurrentPosition(found, failed, { enableHighAccuracy: false, timeout: 20000, maximumAge: 600000 }),
+      { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 })
   }
 
   return (

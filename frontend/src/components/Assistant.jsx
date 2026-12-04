@@ -99,7 +99,10 @@ function useRecorder(onDone) {
       r.onstop = () => {
         stream.getTracks().forEach((t) => t.stop())
         const blob = new Blob(chunks, { type: r.mimeType || type || 'audio/webm' })
-        if (!cancelled.current && blob.size > 800) onDone(blob)
+        if (cancelled.current) return
+        // a tap that records nothing used to vanish without a word: say so instead
+        if (blob.size > 800) onDone(blob)
+        else setError('micShort')
       }
       r.start()
       mr.current = r

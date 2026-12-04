@@ -34,7 +34,7 @@ const PIPE = [
   { icon: Pentagon, t: 'Field polygon', d: 'Farmer marks the plot on satellite imagery' },
   { icon: CloudSun, t: 'NASA POWER', d: '30-yr climate for the months the crop is in the field' },
   { icon: Layers, t: 'SoilGrids 1 km', d: 'pH, carbon, N, texture, CEC — same layer as training' },
-  { icon: Brain, t: 'District model', d: 'Gradient boosting on 700+ districts of Govt. statistics' },
+  { icon: Brain, t: 'District model', d: 'Gradient boosting on 664 districts of Govt. statistics' },
   { icon: Droplets, t: 'FAO-56 water', d: 'Crop coefficients × your field ET₀ − effective rain' },
   { icon: Coins, t: 'MSP economics', d: '2026-27 MSP, cost from official margins' },
   { icon: Scale, t: 'Your goal', d: 'Balanced · profit · save water · low cost' },
@@ -318,7 +318,7 @@ export default function Lab() {
           <div className="kicker">Model lab · trained on Government of India statistics</div>
           <h1 className="display mt-4 text-[clamp(56px,8vw,120px)]">An honest <span className="italic text-leaf">baseline.</span></h1>
           <p className="mt-5 max-w-[66ch] text-[15.5px] leading-relaxed text-bone/60">
-            AgriSense learns from what Indian farmers actually grow: {m ? m.data.districts : '700+'} districts of official Area-Production-Yield
+            AgriSense learns from what Indian farmers actually grow: {m ? m.data.districts : 664} districts of official Area-Production-Yield
             statistics, joined with 30-year NASA climate and global soil maps. Every score below is measured on districts the model never saw
             during training, next to simple baselines it has to beat.
           </p>

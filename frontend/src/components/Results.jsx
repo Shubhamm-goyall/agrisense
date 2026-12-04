@@ -311,6 +311,9 @@ function Ranking({ rec, selected, onSelect }) {
       <div className="mt-3 flex flex-wrap gap-3 px-1 text-[10.5px] text-bone/45">
         {COMP.map(([k, l, col]) => rec.weights[k] > 0 && <span key={k} className="flex items-center gap-1.5"><i className="h-2 w-2 rounded-sm" style={{ background: col }} />{l} ×{rec.weights[k]}</span>)}
       </div>
+      {rec.ranked.some((c) => c.sowing?.status === 'missed') && (
+        <p className="mt-2 px-1 text-[10.5px] leading-snug text-bone/40">Crops that can still be sown this season come first, then the rest by score.</p>
+      )}
     </LayoutGroup>
   )
 }
