@@ -22,7 +22,7 @@ User=agrisense
 WorkingDirectory=/opt/agrisense/backend
 EnvironmentFile=/etc/agrisense.env
 Environment=AGRISENSE_DB=/var/lib/agrisense/agrisense.db AGRISENSE_CACHE=/var/lib/agrisense/cache
-ExecStart=/opt/agrisense/venv/bin/gunicorn --worker-class gthread --threads 8 -w 1 -b 127.0.0.1:5055 --timeout 120 app:app
+ExecStart=/opt/agrisense/venv/bin/gunicorn --worker-class gthread --threads 8 -w 1 -b 127.0.0.1:5055 --timeout 120 --keep-alive 75 app:app
 Restart=always
 RestartSec=3
 [Install]
@@ -33,6 +33,9 @@ $HOST {
     encode gzip
     reverse_proxy 127.0.0.1:5055 {
         flush_interval -1
+        transport http {
+            keepalive 30s
+        }
     }
 }
 CADDY
