@@ -45,13 +45,13 @@ export default function Hero({ onStart }) {
         </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0, transition: { delay: 1.35, duration: 0.9 } }}
-          className="pointer-events-auto flex flex-wrap items-center gap-3"
+          className="pointer-events-auto flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center"
         >
-          <button onClick={onStart} className="btn-primary group text-[15px]">
+          <button onClick={onStart} className="btn-primary group w-full justify-center py-4 text-[16px] sm:w-auto sm:py-3 sm:text-[15px]">
             {t('findField')} <ArrowRight size={17} className="transition-transform group-hover:translate-x-1" />
           </button>
-          <Link to="/lab" className="btn-ghost">{t('howModel')}</Link>
-          <LangSwitch className="sm:hidden" />
+          <Link to="/lab" className="btn-ghost w-full justify-center sm:w-auto">{t('howModel')}</Link>
+          <LangSwitch className="self-center sm:hidden" />
         </motion.div>
       </div>
 

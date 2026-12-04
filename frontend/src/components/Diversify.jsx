@@ -44,8 +44,8 @@ function Bar({ label, a, b, fmtv, better }) {
   const good = better === 'up' ? b >= a : b <= a
   return (
     <div className="text-[12.5px]">
-      <div className="mb-1 flex justify-between text-bone/60"><span>{label}</span>
-        <span className={`num ${good ? 'text-leaf' : 'text-ember'}`}>{fmtv(b)} <span className="text-bone/40">vs {fmtv(a)}</span></span></div>
+      <div className="mb-1 flex flex-col gap-0.5 text-bone/60 sm:flex-row sm:justify-between sm:gap-3"><span className="leading-snug">{label}</span>
+        <span className={`num whitespace-nowrap ${good ? 'text-leaf' : 'text-ember'}`}>{fmtv(b)} <span className="text-bone/40">vs {fmtv(a)}</span></span></div>
       <div className="space-y-1">
         <div className="h-1.5 rounded-full bg-white/[0.06]"><div className="h-full rounded-full bg-white/25" style={{ width: `${Math.max(2, (Math.abs(a) / max) * 100)}%` }} /></div>
         <motion.div className="h-1.5 rounded-full bg-white/[0.06]"><motion.div className={`h-full rounded-full ${good ? 'bg-leaf' : 'bg-ember'}`} animate={{ width: `${Math.max(2, (Math.abs(b) / max) * 100)}%` }} transition={{ duration: 0.4 }} /></motion.div>
@@ -102,23 +102,24 @@ export default function Diversify({ data, acres }) {
           return (
             <button key={o.id} onClick={() => setPick(o.id)} disabled={o.profit_acre == null}
               className={`w-full rounded-2xl border p-3.5 text-left transition ${sel ? 'border-leaf/50 bg-leaf/[0.07]' : 'border-white/[0.07] bg-ink-900/60 hover:border-white/20'} ${o.profit_acre == null ? 'opacity-60' : ''}`}>
-              <div className="flex items-center gap-3">
-                <span className="flex w-9 justify-center"><CropIcon crop={o} size={28} /></span>
+              <div className="flex items-start gap-3">
+                <span className="flex w-8 shrink-0 justify-center pt-0.5"><CropIcon crop={o} size={26} /></span>
                 <div className="min-w-0 flex-1">
-                  <div className="text-[16px] text-bone">{cropName(o)}</div>
-                  <div className="num text-[11.5px] text-bone/50">
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="text-[16px] leading-snug text-bone">{cropName(o)}</div>
+                    {o.profit_acre != null && (
+                      <div className="shrink-0 text-right">
+                        <div className={`num text-[15px] ${dv >= 0 ? 'text-leaf' : 'text-ember'}`}>{dv >= 0 ? '+' : '−'}{inr(Math.abs(dv))}</div>
+                        <div className="text-[10.5px] text-bone/40">{t('vsBaseAcre')}</div>
+                      </div>
+                    )}
+                  </div>
+                  <div className="num mt-0.5 text-[11.5px] text-bone/50">
                     {o.yield_q_acre ? `${fmt(o.yield_q_acre, 1)} q/acre` : '—'}
                     {o.price ? ` · ${inr(o.price.typical)}/q (${o.price.years})` : ''}
                     {o.months ? ` · ${fmt(o.months, 1)} ${t('monthsShort')}` : ''}
                   </div>
-                </div>
-                <div className="text-right">
-                  {o.profit_acre != null ? (
-                    <>
-                      <div className={`num text-[15px] ${dv >= 0 ? 'text-leaf' : 'text-ember'}`}>{dv >= 0 ? '+' : '−'}{inr(Math.abs(dv))}</div>
-                      <div className="text-[10.5px] text-bone/40">{t('vsBaseAcre')}</div>
-                    </>
-                  ) : <div className="max-w-[120px] text-[11px] leading-tight text-bone/45">{o.gross_acre ? `${t('grossOnly')} ${inr(o.gross_acre)}` : !o.yield_q_acre ? t('notEnoughData') : t('noPriceYet')}</div>}
+                  {o.profit_acre == null && <div className="mt-1 text-[11.5px] leading-snug text-bone/45">{o.gross_acre ? `${t('grossOnly')} ${inr(o.gross_acre)}` : !o.yield_q_acre ? t('notEnoughData') : t('noPriceYet')}</div>}
                 </div>
               </div>
               <div className="mt-2 flex flex-wrap gap-1.5 text-[11px]">
@@ -135,9 +136,9 @@ export default function Diversify({ data, acres }) {
 
       {opt && mix && (
         <div className="rounded-2xl border border-leaf/25 bg-ink-900/70 p-4">
-          <div className="flex items-center justify-between gap-3 text-[14px]">
-            <span className="text-bone/80"><b className="text-bone">{100 - share}%</b> {cropName(base)} + <b className="text-leaf">{share}%</b> {cropName(opt)}</span>
-            <span className="num text-[12px] text-bone/45">{fmt(a * share / 100, 2)} {t('acres')}</span>
+          <div className="flex items-start justify-between gap-3 text-[14px]">
+            <span className="leading-snug text-bone/80"><b className="text-bone">{100 - share}%</b> {cropName(base)} + <b className="text-leaf">{share}%</b> {cropName(opt)}</span>
+            <span className="num shrink-0 whitespace-nowrap text-[12px] text-bone/45">{fmt(a * share / 100, 2)} {t('acres')}</span>
           </div>
           <input type="range" min="0" max="100" step="5" value={share} onChange={(e) => setShare(+e.target.value)}
             className="mt-3 w-full accent-[#c8f169]" aria-label="share" />
@@ -150,7 +151,7 @@ export default function Diversify({ data, acres }) {
           {opt.follow && <p className="mt-2 text-[12.5px] text-leaf/85">{opt.follow[lang] || opt.follow.en}</p>}
           {opt.price?.series && (
             <div className="mt-3">
-              <div className="flex justify-between text-[11px] text-bone/45"><span>{t('priceHistory')} · {opt.price.commodity}</span><span className="num">{inr(opt.price.low)}–{inr(opt.price.high)}/q</span></div>
+              <div className="flex justify-between gap-3 text-[11px] text-bone/45"><span>{t('priceHistory')} · {opt.price.commodity}</span><span className="num shrink-0 whitespace-nowrap">{inr(opt.price.low)}–{inr(opt.price.high)}/q</span></div>
               <Spark series={opt.price.series} msp={opt.msp} />
             </div>
           )}

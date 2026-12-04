@@ -338,3 +338,23 @@ How: soil read from a local Punjab clip of SoilGrids (identical pixels), SHAP re
 and remembered per input row, both Sentinel-2 bands read in parallel without rasterio's slow boundless mode,
 one shared fetch when several requests need the same uncached data, the model warmed at start, the Lab and crop
 diary pages loaded on demand, and hashed build files cached by the browser for a year.
+
+## Deployment
+
+Live at **https://agrisense-punjab.malaysiawest.cloudapp.azure.com**
+
+One small Ubuntu 24.04 server (2 vCPU, 1 GB memory plus 2 GB swap) runs the Flask app with gunicorn behind
+Caddy, which gets and renews the HTTPS certificate on its own. The server sits in Malaysia because the Gemini API
+does not serve requests from Hong Kong and the hosting plan offers no Indian region. data.gov.in refuses
+connections from servers outside India, so when the live daily mandi feed cannot be reached the app shows the
+latest official Agmarknet monthly average for Punjab instead, labelled as such.
+
+- `deploy/setup.sh` prepares a fresh server once: swap, Python packages, the `agrisense` service, Caddy, a
+  nightly database backup kept for 14 days, and automatic security updates. API keys live only in
+  `/etc/agrisense.env` on the server (readable by root only), never in this repository.
+- `deploy/redeploy.sh` sends the current code and built frontend to the server and restarts the app.
+- `deploy/requirements-server.txt` lists only what the running app needs (no training packages).
+
+Checked on the live site: 32 of 32 end-to-end checks (pages, field analysis, plans, alternatives, accounts,
+crop diary, Kisan Sahayak in Punjabi, Hindi and English with spoken answers). A new field is analysed in
+3 to 5 s, the same field again in under 0.3 s, and 30 visitors at once are served in about 0.7 s each.

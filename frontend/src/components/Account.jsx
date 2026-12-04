@@ -10,8 +10,9 @@ export function AccountButton() {
   const { user, setOpen } = useAuth()
   const { t } = useLang()
   return (
-    <button onClick={() => setOpen(true)} className="flex items-center gap-2 rounded-full glass px-3.5 py-2 text-[13px] text-bone/85 hover:text-bone">
-      <UserRound size={15} className="text-leaf" /> {user ? user.name.split(' ')[0] : t('login')}
+    <button onClick={() => setOpen(true)} aria-label={user ? user.name : t('login')}
+      className="flex h-10 items-center gap-2 rounded-full glass px-3 text-[13px] text-bone/85 hover:text-bone sm:px-3.5">
+      <UserRound size={16} className="text-leaf" /> <span className="max-w-[9ch] truncate">{user ? user.name.split(' ')[0] : t('login')}</span>
     </button>
   )
 }

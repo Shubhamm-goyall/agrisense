@@ -68,6 +68,29 @@ def price(crop: str, state: str = "Punjab") -> dict | None:
     }
 
 
+_MONTHLY = None
+
+
+def monthly(crop: str, state: str = "Punjab") -> dict:
+    """Latest official monthly average (Agmarknet 2.0, bundled) for when the live daily feed is down or
+    unreachable (data.gov.in refuses connections from servers outside India)."""
+    global _MONTHLY
+    if _MONTHLY is None:
+        import json
+        from pathlib import Path
+        p = Path(__file__).resolve().parents[2] / "data" / "features" / "mandi_monthly_agmarknet.json"
+        _MONTHLY = json.loads(p.read_text()) if p.exists() else {}
+    rec = _MONTHLY.get(COMMODITY.get(crop, ""))
+    if not rec or state != rec.get("state") or not rec.get("monthly"):
+        return {"crop": crop, "available": False, "error": "Mandi price service did not respond"}
+    month = max(rec["monthly"])
+    import datetime as dt
+    label = dt.date(int(month[:4]), int(month[5:7]), 1).strftime("%b %Y")
+    return {"crop": crop, "available": True, "monthly": True, "scope": rec["state"], "n": 0,
+            "modal_median": round(rec["monthly"][month]), "date": label, "markets": [],
+            "source": "Agmarknet 2.0, state monthly average"}
+
+
 def alerts(forecast: dict, crop: str | None, season: str | None) -> list[dict]:
     """Rule-based alerts for the next 7 days. Each has a key the UI translates, plus the numbers behind it."""
     if not forecast or not forecast.get("days"):

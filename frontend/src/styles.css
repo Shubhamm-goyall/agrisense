@@ -34,7 +34,10 @@ body {
 }
 .hairline { border-color: var(--line); }
 .num { font-family: 'JetBrains Mono Variable', 'Noto Sans Gurmukhi', 'Noto Sans Devanagari', monospace; font-feature-settings: 'zero', 'tnum'; }
-.kicker { @apply font-mono text-[10.5px] uppercase tracking-[0.22em] text-bone/50; }
+.kicker { @apply font-mono text-[10.5px] uppercase tracking-[0.14em] text-bone/50 sm:tracking-[0.22em]; }
+/* horizontal card rails: swipe, no scrollbar */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
 /* Gurmukhi / Devanagari break under wide letter-spacing and have no monospace glyphs */
 html:lang(pa) .kicker, html:lang(hi) .kicker { font-family: inherit; font-size: 12px; letter-spacing: 0.01em; text-transform: none; }
 .display { @apply font-serif leading-[0.92] tracking-[-0.01em]; }

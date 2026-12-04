@@ -307,9 +307,12 @@ def mandi():
 
     def one(c):
         try:
-            return c, market.price(c, state)
-        except Exception as e:
-            return c, {"crop": c, "available": False, "error": "Mandi price service did not respond"}
+            p = market.price(c, state)
+            if p and not p.get("available"):
+                p = market.monthly(c, state)
+            return c, p
+        except Exception:
+            return c, market.monthly(c, state)
     return jsonify(dict(POOL.map(one, crops)))
 
 

@@ -13,7 +13,7 @@ export function Segmented({ value, options, onChange, size = 'md' }) {
         <button
           key={o.value}
           onClick={() => onChange(o.value)}
-          className={`relative z-10 flex-1 rounded-lg px-2 ${size === 'sm' ? 'py-1.5 text-[12.5px]' : 'py-2.5 text-[14px]'} leading-tight transition-colors ${value === o.value ? 'text-ink-950' : 'text-bone/65 hover:text-bone'}`}
+          className={`relative z-10 min-w-0 flex-1 rounded-lg px-1.5 sm:px-2 ${size === 'sm' ? 'py-2 text-[12.5px] sm:py-1.5' : 'py-2.5 text-[14px]'} leading-tight transition-colors ${value === o.value ? 'text-ink-950' : 'text-bone/65 hover:text-bone'}`}
         >
           {value === o.value && <motion.span layoutId={`seg-${id}`} className="absolute inset-0 -z-10 rounded-lg bg-leaf" transition={{ type: 'spring', stiffness: 500, damping: 38 }} />}
           <span className="font-medium">{o.label}</span>
@@ -112,7 +112,7 @@ export default function Toolbar(p) {
       className="scroll-slim absolute bottom-3 left-3 right-3 z-20 max-h-[62vh] overflow-y-auto rounded-3xl glass p-5 md:bottom-auto md:right-auto md:top-24 md:max-h-[calc(100vh-7rem)] md:w-[390px] md:p-6"
     >
       <div className="kicker flex items-center justify-between gap-2">
-        <span className="flex items-center gap-2"><span className="text-leaf">01</span> {t('locate')} · {t('punjabOnly')}</span>
+        <span className="flex min-w-0 items-center gap-2"><span className="text-leaf">01</span> <span className="truncate">{t('locate')}<span className="hidden sm:inline"> · {t('punjabOnly')}</span></span></span>
         <button onClick={() => setGuide(!guide)} className="flex items-center gap-1 rounded-full px-2 py-1 text-bone/55 hover:bg-white/5 hover:text-bone" aria-label={t('howTo')}>
           <HelpCircle size={15} /> <span className="normal-case tracking-normal">{t('help')}</span>
         </button>
@@ -214,7 +214,7 @@ export default function Toolbar(p) {
               ))}
             </div>
           </div>
-          <div className="sticky -bottom-5 z-10 -mx-5 bg-gradient-to-t from-ink-900 via-ink-900/95 to-transparent px-5 pb-5 pt-4 md:static md:mx-0 md:bg-none md:p-0">
+          <div className="sticky -bottom-5 z-10 -mx-5 border-t border-white/[0.06] bg-ink-900/95 px-5 pb-5 pt-3 backdrop-blur-md md:static md:mx-0 md:border-0 md:bg-transparent md:p-0 md:backdrop-blur-none">
             <button onClick={p.onAnalyze} className="btn-primary group w-full justify-center py-4 text-[16px] shadow-lg">
               <Radar size={18} className="transition-transform group-hover:rotate-45" /> {t('analyse')}
             </button>

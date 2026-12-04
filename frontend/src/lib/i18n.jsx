@@ -59,6 +59,7 @@ const S = {
   fertNote: { en: 'PAU dose for medium soils without a soil test. Follow your Soil Health Card if you have one.', pa: 'ਮਿੱਟੀ ਟੈਸਟ ਤੋਂ ਬਿਨਾਂ ਦਰਮਿਆਨੀ ਜ਼ਮੀਨ ਲਈ PAU ਮਾਤਰਾ। ਜੇ ਸੋਇਲ ਹੈਲਥ ਕਾਰਡ ਹੈ ਤਾਂ ਉਸ ਅਨੁਸਾਰ ਪਾਓ।', hi: 'मिट्टी जाँच के बिना मध्यम ज़मीन के लिए PAU मात्रा। सॉयल हेल्थ कार्ड हो तो उसके अनुसार डालें।' },
   ricePaani: { en: 'Keep standing water for the first two weeks after transplanting, then irrigate two days after the water soaks in (PAU).', pa: 'ਲੁਆਈ ਤੋਂ ਬਾਅਦ ਪਹਿਲੇ ਦੋ ਹਫ਼ਤੇ ਪਾਣੀ ਖੜ੍ਹਾ ਰੱਖੋ, ਫਿਰ ਪਾਣੀ ਜ਼ੀਰਨ ਤੋਂ ਦੋ ਦਿਨ ਬਾਅਦ ਪਾਣੀ ਲਾਓ (PAU)।', hi: 'रोपाई के बाद पहले दो हफ़्ते पानी खड़ा रखें, फिर पानी सूखने के दो दिन बाद सिंचाई करें (PAU)।' },
   mandiToday: { en: 'Mandi price today', pa: 'ਅੱਜ ਦਾ ਮੰਡੀ ਭਾਅ', hi: 'आज का मंडी भाव' },
+  mandiMonthly: { en: 'Mandi price, monthly average', pa: 'ਮੰਡੀ ਭਾਅ, ਮਹੀਨੇ ਦੀ ਔਸਤ', hi: 'मंडी भाव, महीने का औसत' },
   inPunjab: { en: 'in Punjab mandis', pa: 'ਪੰਜਾਬ ਦੀਆਂ ਮੰਡੀਆਂ ਵਿੱਚ', hi: 'पंजाब की मंडियों में' },
   inIndia: { en: 'across India (no Punjab arrivals today)', pa: 'ਪੂਰੇ ਭਾਰਤ ਵਿੱਚ (ਅੱਜ ਪੰਜਾਬ ਵਿੱਚ ਆਮਦ ਨਹੀਂ)', hi: 'पूरे भारत में (आज पंजाब में आवक नहीं)' },
   vsMsp: { en: 'MSP', pa: 'MSP', hi: 'MSP' },
@@ -68,8 +69,8 @@ const S = {
   al_heat: { en: 'Very hot days ahead — irrigate in the evening and avoid spraying at midday.', pa: 'ਬਹੁਤ ਗਰਮ ਦਿਨ ਆ ਰਹੇ ਹਨ — ਸ਼ਾਮ ਨੂੰ ਪਾਣੀ ਲਾਓ ਅਤੇ ਦੁਪਹਿਰੇ ਛਿੜਕਾਅ ਨਾ ਕਰੋ।', hi: 'बहुत गर्म दिन आ रहे हैं — शाम को सिंचाई करें और दोपहर में छिड़काव न करें।' },
   al_wind: { en: 'Strong wind — avoid spraying and heavy irrigation today.', pa: 'ਤੇਜ਼ ਹਵਾ — ਅੱਜ ਛਿੜਕਾਅ ਅਤੇ ਭਾਰੀ ਪਾਣੀ ਤੋਂ ਬਚੋ।', hi: 'तेज़ हवा — आज छिड़काव और भारी सिंचाई से बचें।' },
   al_calm: { en: 'No weather risk in the next 7 days.', pa: 'ਅਗਲੇ 7 ਦਿਨ ਮੌਸਮ ਦਾ ਕੋਈ ਖ਼ਤਰਾ ਨਹੀਂ।', hi: 'अगले 7 दिन मौसम का कोई खतरा नहीं।' },
-  share: { en: 'Share on WhatsApp', pa: 'ਵਟਸਐਪ ਤੇ ਭੇਜੋ', hi: 'व्हाट्सऐप पर भेजें' },
-  print: { en: 'Print / PDF report', pa: 'ਰਿਪੋਰਟ ਛਾਪੋ / PDF', hi: 'रिपोर्ट प्रिंट / PDF' },
+  share: { en: 'WhatsApp', pa: 'ਵਟਸਐਪ', hi: 'व्हाट्सऐप' },
+  print: { en: 'Print / PDF', pa: 'ਛਾਪੋ / PDF', hi: 'प्रिंट / PDF' },
   // toolbar
   locate: { en: 'Locate your farm', pa: 'ਆਪਣਾ ਖੇਤ ਲੱਭੋ', hi: 'अपना खेत खोजें' },
   whereFarm: { en: 'Where do you farm?', pa: 'ਤੁਹਾਡਾ ਖੇਤ ਕਿੱਥੇ ਹੈ?', hi: 'आपका खेत कहाँ है?' },

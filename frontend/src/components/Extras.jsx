@@ -164,11 +164,13 @@ export function MandiLine({ price, msp }) {
     <div className="flex items-center gap-3 rounded-2xl border border-white/[0.08] bg-ink-900/70 p-4">
       <Store size={22} className="shrink-0 text-wheat" />
       <div className="min-w-0 flex-1">
-        <div className="text-[12.5px] text-bone/55">{t('mandiToday')} · {price.scope === 'Punjab' ? t('inPunjab') : t('inIndia')}</div>
-        <div className="num text-[19px]">{inr(price.modal_median)}<span className="text-[12px] text-bone/45"> /q</span>
-          {msp && <span className="ml-2 text-[12px] text-bone/45">{t('vsMsp')} {inr(msp)}</span>}</div>
+        <div className="text-[12.5px] leading-snug text-bone/55">{t(price.monthly ? 'mandiMonthly' : 'mandiToday')} · {price.scope === 'Punjab' ? t('inPunjab') : t('inIndia')}</div>
+        <div className="mt-0.5 flex flex-wrap items-baseline gap-x-2">
+          <span className="num text-[20px] text-bone">{inr(price.modal_median)}<span className="text-[12px] text-bone/45"> /q</span></span>
+          {msp && <span className="text-[12px] text-bone/45">{t('vsMsp')} {inr(msp)}</span>}
+        </div>
+        <div className="num mt-0.5 text-[10.5px] text-bone/35">{price.date}</div>
       </div>
-      <span className="num text-[10.5px] text-bone/35">{price.date}</span>
     </div>
   )
 }
@@ -180,14 +182,16 @@ export function MandiCard({ price, msp }) {
     <div>
       <MandiLine price={price} msp={msp} />
       <div className="mt-3 space-y-1">
-        {price.markets.map((m) => (
+        {(price.markets || []).map((m) => (
           <div key={m.market + m.variety} className="flex justify-between text-[12px]">
             <span className="text-bone/65">{m.market} <span className="text-bone/35">· {m.district}{m.variety ? ` · ${m.variety}` : ''}</span></span>
             <span className="num text-bone/80">{inr(m.modal)}</span>
           </div>
         ))}
       </div>
-      <p className="mt-2 text-[11px] text-bone/40">{price.source} · median of {price.n} latest record(s){price.scope !== 'Punjab' ? ' · no Punjab arrivals today, showing all-India' : ''}.</p>
+      <p className="mt-2 text-[11px] text-bone/40">{price.monthly
+        ? `${price.source}. The live daily feed did not respond, so this is the latest official monthly average.`
+        : `${price.source} · median of ${price.n} latest record(s)${price.scope !== 'Punjab' ? ' · no Punjab arrivals today, showing all-India' : ''}.`}</p>
     </div>
   )
 }
@@ -197,8 +201,10 @@ export function ShareBar({ text, onPrint }) {
   const { t } = useLang()
   return (
     <div className="grid grid-cols-2 gap-2">
-      <a href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noreferrer" className="btn-ghost justify-center py-3"><Share2 size={15} /> {t('share')}</a>
-      <button onClick={onPrint} className="btn-ghost justify-center py-3"><Printer size={15} /> {t('print')}</button>
+      <a href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noreferrer"
+        className="flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.05] px-3 py-3 text-center text-[13px] leading-tight text-bone/85 transition hover:border-white/35"><Share2 size={15} className="shrink-0 text-leaf" /> {t('share')}</a>
+      <button onClick={onPrint}
+        className="flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.05] px-3 py-3 text-center text-[13px] leading-tight text-bone/85 transition hover:border-white/35"><Printer size={15} className="shrink-0 text-leaf" /> {t('print')}</button>
     </div>
   )
 }

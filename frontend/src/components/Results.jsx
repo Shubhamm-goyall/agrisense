@@ -30,7 +30,7 @@ const card = {
 
 function Section({ i, icon: Icon, kicker, title, right, children }) {
   return (
-    <motion.section custom={i} variants={card} initial="hidden" animate="show" className="rounded-2xl border border-white/[0.07] bg-white/[0.025] p-5">
+    <motion.section custom={i} variants={card} initial="hidden" animate="show" className="rounded-2xl border border-white/[0.07] bg-white/[0.025] p-4 sm:p-5">
       <div className="mb-4 flex items-start justify-between gap-3">
         <div>
           <div className="kicker flex items-center gap-2">{Icon && <Icon size={12} className="text-leaf" />}{kicker}</div>
@@ -91,23 +91,23 @@ function CropPicker({ items, pick, onPick, bestId }) {
         <span className="kicker">{t('pickCrop')}</span>
         <span className="text-[11px] text-bone/40">{t('tapToSee')}</span>
       </div>
-      <div className="scroll-slim -mx-1 flex snap-x gap-2 overflow-x-auto px-1 pb-1 pt-2.5">
+      <div className="no-scrollbar -mx-3 flex snap-x snap-mandatory scroll-px-3 gap-2 overflow-x-auto px-3 pb-1 pt-2.5 sm:-mx-1 sm:scroll-px-1 sm:px-1">
         {items.map((c) => {
           const sel = c.id === pick
           const sp = c.sowing || {}
           const now = ['open', 'late', 'very_late'].includes(sp.status)
           return (
             <button key={c.id} onClick={() => onPick(c.id)} aria-pressed={sel}
-              className={`relative w-[132px] shrink-0 snap-start rounded-2xl border p-3 text-left transition ${sel ? 'border-leaf bg-leaf/[0.1] ring-1 ring-leaf/40' : 'border-white/[0.08] bg-ink-900/60 hover:border-white/25'} ${sp.status === 'missed' && !sel ? 'opacity-70' : ''}`}>
+              className={`relative flex w-[150px] shrink-0 snap-start flex-col rounded-2xl border p-3 text-left transition ${sel ? 'border-leaf bg-leaf/[0.1] ring-1 ring-leaf/40' : 'border-white/[0.08] bg-ink-900/60 hover:border-white/25'} ${sp.status === 'missed' && !sel ? 'opacity-70' : ''}`}>
               {c.id === bestId && <span className="absolute -top-2 left-2 rounded-full bg-leaf px-2 py-0.5 text-[10px] font-semibold text-ink-950">{t('bestMatch')}</span>}
-              <div className="mt-1 flex items-center gap-2">
+              <div className="mt-1 flex min-h-[38px] items-center gap-2">
                 <CropIcon crop={c} size={26} />
-                <span className="truncate text-[14.5px] leading-tight text-bone">{cropName(c)}</span>
+                <span className="line-clamp-2 text-[14px] leading-tight text-bone">{cropName(c)}</span>
               </div>
               <div className="num mt-2 text-[15px] text-wheat">{c.econ ? inr(c.econ.profit_acre) : '—'}</div>
               <div className="text-[10.5px] text-bone/45">{c.econ ? `${t('perAcre')} · ${Math.round(c.months)} ${t('monthsShort')}` : t('noMsp')}</div>
-              <div className="num mt-1.5 flex items-center gap-1 text-[11.5px] text-bone/65"><Droplets size={11} className="text-sky" /> {c.water.irrigations} {t(c.water.irrigations === 1 ? 'irrigation1' : 'irrigations')}</div>
-              <div className={`mt-1.5 truncate text-[11px] ${now ? 'text-leaf' : sp.status === 'missed' ? 'text-bone/45' : 'text-sky'}`}>
+              <div className="num mt-1.5 flex items-center gap-1 whitespace-nowrap text-[11.5px] text-bone/65"><Droplets size={11} className="text-sky" /> {c.water.irrigations} {t(c.water.irrigations === 1 ? 'irrigation1' : 'irrigations')}</div>
+              <div className={`mt-auto truncate pt-1.5 text-[11px] ${now ? 'text-leaf' : sp.status === 'missed' ? 'text-bone/45' : 'text-sky'}`}>
                 {now ? t('sow_open') : sp.status === 'missed' ? `${t('sowNext')} ${shortDate(sp.date, lang, true)}` : `${t('sowFrom')} ${shortDate(sp.date, lang)}`}</div>
             </button>
           )
@@ -150,23 +150,33 @@ function SimpleView({ rec, events, season, alerts, mandi, onPrint, script, acres
         <div className="text-[14px] text-bone/65">
           {top.id === best.id ? `${t('bestFor')} ${t(season)} ${t('season')}` : <>{t('yourPick')} · <button onClick={() => onPick(best.id)} className="underline decoration-leaf/50 underline-offset-2 hover:text-bone">{t('bestMatch')}: {cropName(best)}</button></>}
         </div>
-        <div className="mt-3 flex items-center gap-5">
-          <CropOrb crop={top} size={118} />
+        <div className="mt-3 flex items-center gap-4 sm:gap-5">
+          <div className="sm:hidden"><CropOrb crop={top} size={76} /></div>
+          <div className="hidden sm:block"><CropOrb crop={top} size={118} /></div>
           <div className="min-w-0">
             <AnimatePresence mode="wait">
               <motion.h2 key={top.id + lang} initial={{ opacity: 0, y: 14, filter: 'blur(6px)' }} animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-                className={`${lang === 'en' ? 'display' : 'font-semibold'} text-[clamp(40px,4.4vw,58px)] leading-none`}>{cropName(top)}</motion.h2>
+                className={`${lang === 'en' ? 'display' : 'font-semibold'} text-[clamp(38px,4.4vw,58px)] leading-none`}>{cropName(top)}</motion.h2>
             </AnimatePresence>
             {lang !== 'en' && <div className="mt-2 text-[14px] text-bone/50">{top.name}</div>}
-            <div className="mt-3 flex flex-wrap gap-1.5">
-              {top.p_local > 0.5 && <span className="chip border-leaf/30 text-leaf">{t('commonHere')}</span>}
-              {top.p_land > 0.5 && <span className="chip">{t('suitsLand')}</span>}
+            <div className="hidden sm:block">
+              <div className="mt-3 flex flex-wrap gap-1.5">
+                {top.p_local > 0.5 && <span className="chip border-leaf/30 text-leaf">{t('commonHere')}</span>}
+                {top.p_land > 0.5 && <span className="chip">{t('suitsLand')}</span>}
+              </div>
+              <WhyChips crop={top} />
             </div>
-            <WhyChips crop={top} />
           </div>
         </div>
+        <div className="sm:hidden">
+          <div className="mt-3 flex flex-wrap gap-1.5">
+            {top.p_local > 0.5 && <span className="chip border-leaf/30 text-leaf">{t('commonHere')}</span>}
+            {top.p_land > 0.5 && <span className="chip">{t('suitsLand')}</span>}
+          </div>
+          <WhyChips crop={top} />
+        </div>
 
-        <div className="mt-6 grid grid-cols-3 gap-1.5 sm:gap-2">
+        <div className="mt-5 grid grid-cols-3 gap-1.5 sm:mt-6 sm:gap-2">
           <BigTile icon={Wheat} label={t('expectedYield')} value={qRange(top)} unit={t('qPerAcre')} />
           <BigTile icon={Coins} tone="wheat" label={t('profitAcre')} value={top.econ ? inr(top.econ.profit_acre) : '—'} unit={top.econ ? t('perAcre') : t('noMsp')} />
           <BigTile icon={Droplets} tone="sky" label={t('waterNeed')} value={top.water.irrigations} unit={t(top.water.irrigations === 1 ? 'irrigation1' : 'irrigations')} />
@@ -602,26 +612,27 @@ export default function Results({ rec, events, area, season, irrigation, objecti
       initial={{ opacity: 0, x: 60, filter: 'blur(12px)' }}
       animate={{ opacity: 1, x: 0, filter: 'blur(0px)', transition: { duration: 0.9, ease } }}
       exit={{ opacity: 0, x: 40, transition: { duration: 0.4 } }}
-      className="scroll-slim absolute inset-x-2 bottom-2 top-[22vh] z-20 flex flex-col overflow-y-auto overscroll-contain rounded-3xl glass md:inset-x-auto md:bottom-4 md:right-4 md:top-20 md:w-[min(60vw,900px)] md:overflow-hidden"
+      className="scroll-slim absolute inset-x-0 bottom-0 top-[30vh] z-20 flex flex-col overflow-y-auto overscroll-contain rounded-t-[28px] glass shadow-[0_-12px_40px_rgba(0,0,0,.45)] md:inset-x-auto md:bottom-4 md:right-4 md:top-20 md:w-[min(60vw,900px)] md:overflow-hidden md:rounded-3xl md:shadow-none"
     >
-      <div className="border-b border-white/[0.07] px-5 pb-4 pt-5">
-        <div className="flex flex-wrap items-start justify-between gap-3">
+      <div className="border-b border-white/[0.07] px-4 pb-4 pt-2.5 md:px-5 md:pt-5">
+        <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-white/25 md:hidden" aria-hidden />
+        <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <div className="flex items-center gap-1.5 text-[12px] text-bone/50"><MapPin size={12} className="text-leaf" />{place.state}</div>
-            <h1 className="mt-1 truncate text-[22px] font-medium tracking-tight">{[place.village, place.district].filter(Boolean).join(', ') || 'Your field'}</h1>
+            <h1 className="mt-1 truncate text-[21px] font-medium tracking-tight md:text-[22px]">{[place.village, place.district].filter(Boolean).join(', ') || 'Your field'}</h1>
             <div className="num mt-0.5 text-[11.5px] text-bone/45">{area?.acre.toFixed(2)} {t('acres')} · {area?.kanal.toFixed(1)} {t('kanal')}</div>
           </div>
-          <div className="flex shrink-0 flex-col items-start gap-2 sm:items-end">
+          <div className="shrink-0">
             <Segmented size="sm" value={mode} onChange={setMode} options={[{ value: 'simple', label: t('simple') }, { value: 'detailed', label: t('detailed') }]} />
-            <div className="flex gap-1.5">
-              <button onClick={saveField} disabled={saving || savedFieldId} className={`chip hover:border-white/25 ${savedFieldId ? 'border-leaf/40 text-leaf' : ''}`}>
-                {savedFieldId ? <Check size={12} /> : <BookmarkPlus size={12} />} {savedFieldId ? t('saved') : t('saveField')}
-              </button>
-              <button onClick={onNewField} className="chip hover:border-white/25"><Plus size={12} /> {t('newField')}</button>
-            </div>
           </div>
         </div>
-        <div className="mt-4 grid grid-cols-2 gap-2">
+        <div className="mt-3 flex gap-2">
+          <button onClick={saveField} disabled={saving || savedFieldId} className={`chip flex-1 justify-center py-2 text-[12.5px] hover:border-white/25 sm:flex-none sm:py-1 sm:text-[11.5px] ${savedFieldId ? 'border-leaf/40 text-leaf' : ''}`}>
+            {savedFieldId ? <Check size={13} /> : <BookmarkPlus size={13} />} {savedFieldId ? t('saved') : t('saveField')}
+          </button>
+          <button onClick={onNewField} className="chip flex-1 justify-center py-2 text-[12.5px] hover:border-white/25 sm:flex-none sm:py-1 sm:text-[11.5px]"><Plus size={13} /> {t('newField')}</button>
+        </div>
+        <div className="mt-3 grid gap-2 sm:grid-cols-2">
           <Segmented size="sm" value={season} onChange={onSeason} options={Object.keys(SEASONS).map((k) => ({ value: k, label: t(k) }))} />
           <Segmented size="sm" value={irrigation} onChange={onIrrigation} options={['rainfed', 'partial', 'assured'].map((k) => ({ value: k, label: t(k) }))} />
         </div>
@@ -630,7 +641,7 @@ export default function Results({ rec, events, area, season, irrigation, objecti
         </div>
       </div>
 
-      <div ref={scroller} className={`scroll-slim relative space-y-3 p-4 transition-opacity md:flex-1 md:overflow-y-auto md:p-5 ${busy ? 'opacity-50' : ''}`} lang={lang}>
+      <div ref={scroller} className={`scroll-slim relative space-y-3 px-3 py-4 transition-opacity sm:p-4 md:flex-1 md:overflow-y-auto md:p-5 ${busy ? 'opacity-50' : ''}`} lang={lang}>
         {lowSignal && (
           <div className="flex gap-2.5 rounded-xl border border-wheat/25 bg-wheat/[0.06] p-3 text-[12px] leading-relaxed text-wheat/90">
             <TriangleAlert size={15} className="mt-0.5 shrink-0" />

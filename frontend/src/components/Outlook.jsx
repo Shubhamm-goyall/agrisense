@@ -32,9 +32,10 @@ export function YieldCard({ crop, acres, compact = false }) {
       </div>
       <div className="num mt-1.5 flex justify-between text-[11px] text-bone/45">
         <span>{fmt(crop.yield_lo_q_acre, 1)} q/acre</span>
-        <span className="text-bone/75">{t('likely')}: {fmt(mid, 0)} q · {fmt(crop.yield_q_acre, 1)} q/acre</span>
+        <span className="hidden text-bone/75 sm:inline">{t('likely')}: {fmt(mid, 0)} q · {fmt(crop.yield_q_acre, 1)} q/acre</span>
         <span>{fmt(crop.yield_hi_q_acre, 1)} q/acre</span>
       </div>
+      <div className="mt-2 text-[13px] text-bone/75 sm:hidden">{t('likely')}: <span className="num text-bone">{fmt(mid, 0)} q</span> <span className="num text-bone/45">({fmt(crop.yield_q_acre, 1)} q/acre)</span></div>
       {!compact && <div className="mt-1 text-[11px] text-bone/40">{t('yieldRangeNote')}</div>}
       <div className="mt-3 flex flex-wrap items-center gap-2 text-[12.5px]">
         {ch != null && (

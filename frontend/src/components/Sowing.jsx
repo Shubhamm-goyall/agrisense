@@ -50,8 +50,9 @@ export function SowNow({ crop }) {
             <div className="mt-1.5 text-[13px] text-bone/75">≈ <span className="num">{fmt(s.penalty_q_acre, 1)}</span> {t('lessYield')}</div>
           )}
           {s.note && <div className="mt-1 text-[12px] text-bone/55">{s.note}</div>}
+          {s.ref && <div className="num mt-2 text-[10px] text-bone/35 sm:hidden">Source: {s.ref.replace('PAU-R', 'PAU Rabi').replace('PAU-K', 'PAU Kharif')}</div>}
         </div>
-        {s.ref && <span className="num shrink-0 text-[10px] text-bone/35">{s.ref.replace('PAU-R', 'PAU R').replace('PAU-K', 'PAU K')}</span>}
+        {s.ref && <span className="num hidden shrink-0 text-[10px] text-bone/35 sm:inline">{s.ref.replace('PAU-R', 'PAU R').replace('PAU-K', 'PAU K')}</span>}
       </div>
     </div>
   )

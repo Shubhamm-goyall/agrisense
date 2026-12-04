@@ -92,7 +92,7 @@ export default function Experience() {
   // A searched place or the farmer's GPS position: only inside Punjab
   const goTo = (p) => {
     if (!stage.current.inRegion(p.lon, p.lat)) { setNotice({ key: 'outsidePunjab', tone: 'warn' }); return }
-    stage.current.flyTo({ center: [p.lon, p.lat], zoom: p.mine ? 17.2 : p.bbox ? 15.5 : 16.5, duration: 3800, pitch: 0 })
+    stage.current.flyTo({ center: [p.lon, p.lat], zoom: p.mine ? 17.2 : p.bbox ? 15.5 : 16.5, duration: 3800, pitch: 0, ...sheetPad(0.4) })
     if (p.mine) setNotice({ key: 'locFound', tone: 'ok' })
     if (phase === 'explore') setPhase('draw')
     lockSoon()
@@ -114,7 +114,7 @@ export default function Experience() {
     setVertices(DEMO_FIELD); setClosed(true); setPhase('draw')
     lockSoon()
     const b = turfBbox({ type: 'Polygon', coordinates: [[...DEMO_FIELD, DEMO_FIELD[0]]] })
-    stage.current.flyTo({ center: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], zoom: 16.6, duration: 4200, pitch: 30, bearing: -8 })
+    stage.current.flyTo({ center: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], zoom: 16.6, duration: 4200, pitch: 30, bearing: -8, ...sheetPad() })
   }
 
   const run = useCallback(async () => {
@@ -166,7 +166,7 @@ export default function Experience() {
     setEvents({}); setRec(null); setError(null)
     setVertices(ring); setClosed(true); setSavedFieldId(f.id); setPhase('draw')
     const b = turfBbox(f.geometry)
-    stage.current.flyTo({ center: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], zoom: 16.4, duration: 3600, pitch: 30 })
+    stage.current.flyTo({ center: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], zoom: 16.4, duration: 3600, pitch: 30, ...sheetPad() })
     lockSoon()
   }
 
@@ -284,8 +284,15 @@ export default function Experience() {
   )
 }
 
+/** On a phone the bottom sheet covers the lower part of the map: keep the field in the visible strip above it. */
+function sheetPad(share = 0.58) {
+  if (window.innerWidth >= 768) return {}
+  return { padding: { top: 64, bottom: Math.round(window.innerHeight * share), left: 0, right: 0 } }
+}
+
 function padFor(phase) {
   const w = window.innerWidth
+  if (w < 768) return { top: 72, bottom: phase === 'results' ? window.innerHeight * 0.7 + 16 : window.innerHeight * 0.62, left: 40, right: 40 }
   if (w < 900) return { top: 70, bottom: phase === 'results' ? window.innerHeight * 0.8 : 260, left: 30, right: 30 }
   return phase === 'results'
     ? { top: 120, bottom: 120, left: 60, right: Math.min(900, w * 0.6) + 50 }
